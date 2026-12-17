@@ -1,0 +1,44 @@
+---
+import ExactContentPage from '../../../components/ExactContentPage.astro';
+import raw from '../../../../content/pages/forum/cloud-dma-single-pc.md?raw';
+import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../../config/media';
+import { breadcrumbSchema, discussionForumPostingSchema } from '../../../utils/schema';
+import { parseExactFrontmatter, parseExactArticle } from '../../../lib/exactPageContent';
+
+const path = '/forum/threads/cloud-dma-single-pc/';
+const fm = parseExactFrontmatter(raw);
+const article = parseExactArticle(raw);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Forum', path: '/forum/' },
+  { name: 'Cloud DMA setup', path },
+];
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  columns={2}
+  hideBuy={true}
+  shots={[
+    {
+      src: TARKOV_PRODUCT_IMAGES.gameplayMenu.src,
+      alt: 'Cloud DMA setup discussion interface.',
+    },
+    {
+      src: TARKOV_PRODUCT_IMAGES.heroArt.src,
+      alt: 'Hyper-V Cloud DMA community thread thumbnail.',
+    },
+  ]}
+  jsonLd={[
+    discussionForumPostingSchema({
+      name: 'Does Cloud DMA Need a Second PC?',
+      text: article.leadText || fm.description,
+      url: path,
+      author: 'Tarkov Hacks Community',
+      comments: 0,
+    }),
+    breadcrumbSchema(crumbs),
+  ]}
+/>

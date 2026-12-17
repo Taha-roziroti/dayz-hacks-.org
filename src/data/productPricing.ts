@@ -1,5 +1,5 @@
 /**
- * Listed Destiny 2 plan prices from the Zadeyo product duration picker.
+ * Listed Destiny 2 plan prices from the merchant product duration picker.
  * Always remind users to verify live checkout totals.
  */
 import { checkoutPath } from '../config/checkout';

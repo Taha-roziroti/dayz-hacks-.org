@@ -1,8 +1,5 @@
 /**
- * Destiny 2 product facts sourced from the Zadeyo Destiny 2 listing and Cloud DMA page.
- * Do not invent features, prices, or detection claims beyond these references.
- * Product: https://zadeyo.com/products/destiny-2-cheats
- * Cloud DMA: https://zadeyo.com/products/cloud-dma
+ * Legacy Destiny 2 product facts (editorial reference — not shown on-site).
  */
 
 export const BODYCAM_PRODUCT_NAME = 'Destiny 2 Cheats';

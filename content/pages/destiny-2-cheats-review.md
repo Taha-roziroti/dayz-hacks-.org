@@ -1,42 +1,33 @@
 ---
-title: "Destiny 2 Cheats Review | Features & Pricing"
-description: "Review Destiny 2 cheat features, listed prices, PC requirements and dependencies. Compare the facts before visiting the merchant."
+title: "Product Review | Features & Pricing"
+description: "Placeholder review of features, pricing, and requirements. Replace with final copy."
 slug: "/destiny-2-cheats-review/"
 ---
 
-# Destiny 2 Cheats Review: Features, Pricing and Limitations
+# Product Review
 
-This Destiny 2 cheats review summarizes listed features, prices, and dependencies so you can compare facts before opening checkout. It is editorial guidance based on the merchant listing—not a guarantee of detection status or uptime after patches.
+Placeholder review. Summarize trade-offs, listed features, and pricing once final copy is ready.
 
-## Destiny 2 Cheats: Feature Overview
+## Features Snapshot
 
-The product lists aimbot controls, ESP and wallhack-style overlays, 2D radar, recoil/spread helpers, full bright, custom crosshair, stream-proof overlay, and config save/load for the official PC client.
+Placeholder: primary assist, visual overlays, radar, misc helpers, stream-safe options.
 
-Full module context: [View Destiny 2 cheats](/).
+## Pricing Snapshot
 
-## Aimbot, ESP, Wallhack and Customization
+- Monthly: $35 / 30 days
+- Lifetime: $150
+- Cloud DMA: separate (~$50) when required
 
-Aimbot options include FOV, smoothness, bone selection, and visible check. ESP options include boxes, skeletons, health, names, distance, and weapon info with distance caps.
+Verify live totals at checkout.
 
-Customization is a strength of the listing—you are not locked to a single preset. Crowded overlays still hurt readability, so start conservative.
+## Who This Fits
 
-## Monthly vs. Lifetime Pricing
+Placeholder audience notes. Replace with final positioning.
 
-Listed main-license prices are $35 for 30 days and $150 lifetime with the same feature set. Cloud DMA adds $50 lifetime plus GREENWARD, Static Server, and AWS.
+[Open checkout](AFFILIATE_LINK_PLACEHOLDER)
 
-Side-by-side numbers: [Compare Destiny 2 prices](/destiny-2-cheats-price/).
+## Related Pages
 
-## System Requirements and Cloud DMA Dependencies
-
-Windows 10/11, HVCI, Core Isolation, TPM, Secure Boot, and Hyper-V virtualization all matter when Cloud DMA is required. Skipping the checklist is a common failure mode.
-
-Compatibility details: [Review system requirements](/destiny-2-cheat-system-requirements/).
-
-## What to Consider Before Purchasing
-
-- Confirm live build support after every Destiny 2 patch.
-- Budget Cloud DMA and its three services, not only the main license.
-- Third-party tools can violate platform rules—account loss is possible.
-- Verify refund and support terms on the merchant checkout page.
-
-If those constraints are acceptable and your PC matches the listing, use Buy now to open the product chooser and continue on Zadeyo.
+- [Pricing](/destiny-2-cheats-price/)
+- [Setup](/destiny-2-cheat-setup/)
+- [Policy notes](/destiny-2-cheat-ban-policy/)

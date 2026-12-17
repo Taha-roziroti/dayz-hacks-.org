@@ -1,0 +1,53 @@
+---
+import ExactContentPage from '../../components/ExactContentPage.astro';
+import raw from '../../../content/pages/blog/what-is-cloud-dma.md?raw';
+import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../config/media';
+import { articleSchema, breadcrumbSchema } from '../../utils/schema';
+import { parseExactFrontmatter } from '../../lib/exactPageContent';
+
+const path = '/blog/what-is-cloud-dma/';
+const fm = parseExactFrontmatter(raw);
+const published = '2026-12-17';
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Blog', path: '/blog/' },
+  { name: 'What Is Cloud DMA?', path },
+];
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  ogType="article"
+  articlePublishedTime={published}
+  articleModifiedTime={published}
+  columns={2}
+  hideBuy={true}
+  shots={[
+    {
+      src: TARKOV_PRODUCT_IMAGES.gameplayMenu.src,
+      alt: 'Cloud DMA Hyper-V virtual environment illustration.',
+    },
+    {
+      src: TARKOV_PRODUCT_IMAGES.heroArt.src,
+      alt: 'Single-PC Cloud DMA setup diagram.',
+    },
+    {
+      src: TARKOV_PRODUCT_IMAGES.menuMisc.src,
+      alt: 'Cloud DMA product walkthrough visual.',
+    },
+  ]}
+  jsonLd={[
+    articleSchema({
+      name: fm.title,
+      headline: 'What Is Cloud DMA?',
+      description: fm.description,
+      url: path,
+      image: SEO_MEDIA.heroPoster,
+      datePublished: published,
+      type: 'BlogPosting',
+    }),
+    breadcrumbSchema(crumbs),
+  ]}
+/>

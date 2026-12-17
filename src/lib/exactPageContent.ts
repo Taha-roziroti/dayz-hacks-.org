@@ -5,19 +5,17 @@ import { checkoutPath } from '../config/checkout';
 /** Marker in authored markdown; replaced at render with the page product checkout path. */
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
-type AffiliateProduct = 'destiny' | 'cloud-dma' | 'hwid-spoofer';
+type AffiliateProduct = 'tarkov' | 'cloud-dma' | 'hwid-spoofer' | 'skin-changer';
 
 function affiliateProductForSlug(slug: string): AffiliateProduct {
   const normalized = slug.trim() || '/';
-  // Cloud DMA product + system-requirements pages check out to Cloud DMA.
-  if (normalized.includes('cloud-dma') || normalized.includes('system-requirements')) {
-    return 'cloud-dma';
-  }
+  if (normalized.includes('cloud-dma')) return 'cloud-dma';
   if (normalized.includes('hwid')) return 'hwid-spoofer';
-  return 'destiny';
+  if (normalized.includes('skin-changer')) return 'skin-changer';
+  return 'tarkov';
 }
 
-/** Resolve in-article CTAs to the matching /go/ hop (seamless 302 to Zadeyo). */
+/** Resolve in-article CTAs to the matching /go/ hop (same-tab redirect to checkout). */
 export function resolveAffiliateHrefForSlug(slug: string): string {
   return checkoutPath(affiliateProductForSlug(slug));
 }
@@ -31,7 +29,8 @@ export function resolveMerchantAffiliateHrefForSlug(slug: string): string {
   const product = affiliateProductForSlug(slug);
   if (product === 'cloud-dma') return affiliateLinks.cloudDMA;
   if (product === 'hwid-spoofer') return affiliateLinks.hwidSpoofer;
-  return affiliateLinks.destiny;
+  if (product === 'skin-changer') return affiliateLinks.skinChanger;
+  return affiliateLinks.tarkov;
 }
 
 marked.setOptions({
@@ -68,19 +67,30 @@ export function stripFrontmatter(raw: string): string {
 /** Keep article body; omit implementer-only image alt suggestion blocks from HTML output. */
 export function articleMarkdownOnly(raw: string): string {
   const body = stripFrontmatter(raw);
-  const marker = '\n### Image alt-text suggestions';
-  const idx = body.indexOf(marker);
-  return (idx === -1 ? body : body.slice(0, idx)).trim() + '\n';
+  // Strip authoring comments + ##/### Image alt-text suggestions (keep trailing CTAs).
+  return (
+    body
+      .replace(/<!--[\s\S]*?-->/g, '')
+      .replace(
+        /\n#{2,3}\s*Image alt-text suggestions\s*(?:\n(?:-\s+"[^"]+"\s*)+)?(?=\n#{1,3}\s|\n\[|$)/i,
+        '\n',
+      )
+      .replace(/\n{3,}/g, '\n\n')
+      .trim() + '\n'
+  );
 }
 
 /** Extract suggested image alts from the supplied markdown (not shown on-page). */
 export function extractImageAltSuggestions(raw: string): string[] {
   const body = stripFrontmatter(raw);
-  const marker = '### Image alt-text suggestions';
-  const idx = body.indexOf(marker);
-  if (idx === -1) return [];
-  const section = body.slice(idx + marker.length);
-  return [...section.matchAll(/^-\s+"([^"]+)"/gm)].map((m) => m[1]!);
+  const match = body.match(/#{2,3}\s*Image alt-text suggestions\s*\n([\s\S]*?)(?=\n#{1,3}\s|\n\[|$)/i);
+  if (!match) return [];
+  const section = match[1] ?? '';
+  const quoted = [...section.matchAll(/^-\s+"([^"]+)"/gm)].map((m) => m[1]!);
+  if (quoted.length) return quoted;
+  const comment = section.match(/<!--([\s\S]*?)-->/);
+  if (!comment) return [];
+  return [...comment[1]!.matchAll(/^\s*\d+\.\s+(.+)$/gm)].map((m) => m[1]!.trim());
 }
 
 export function renderExactMarkdown(raw: string): string {

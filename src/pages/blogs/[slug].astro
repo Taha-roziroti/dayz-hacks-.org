@@ -1,9 +1,3 @@
 ---
-import { getCommercialBlogPosts } from '../../data/blogs/posts';
-
-export function getStaticPaths() {
-  return getCommercialBlogPosts().map((post) => ({ params: { slug: post.slug } }));
-}
-
-return Astro.redirect('/', 301);
+return Astro.redirect('/blog/', 301);
 ---

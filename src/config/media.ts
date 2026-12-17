@@ -1,80 +1,117 @@
 /**
- * Destiny 2 product imagery — hero key art + menu/gameplay shots under /images/destiny/.
+ * Escape from Tarkov product imagery under /images/tarkov/.
  * Logical paths end with .webp so ResponsiveImage emits {base}-{width}.webp variants.
  */
-const base = '/images/destiny';
+const base = '/images/tarkov';
+
+export const TARKOV_IMAGES = {
+  heroRaid: `${base}/hero-raid.webp`,
+  espPlayer: `${base}/esp-player.webp`,
+  espLoot: `${base}/esp-loot.webp`,
+  espRadar: `${base}/esp-radar.webp`,
+  menuAimbot: `${base}/menu-aimbot.webp`,
+  menuWorld: `${base}/menu-world.webp`,
+  menuWeapon: `${base}/menu-weapon.webp`,
+  menuMisc: `${base}/menu-misc.webp`,
+  gameplayEsp: `${base}/gameplay-esp.webp`,
+  gameplayMenu: `${base}/gameplay-menu.webp`,
+  gameplayScope: `${base}/gameplay-scope.webp`,
+  raidCorridor: `${base}/raid-corridor.webp`,
+  raidWarehouse: `${base}/raid-warehouse.webp`,
+} as const;
 
 export const SEO_MEDIA = {
-  /** Full-bleed Destiny 2 key art for heroes / OG */
-  heroArt: `${base}/hero-art.webp`,
-  heroPoster: `${base}/hero-art-1200.webp`,
-  /** Gameplay ESP stills */
-  heroOperations: `${base}/gameplay-esp-cover.webp`,
-  espTactical: `${base}/menu-visuals.webp`,
-  aimbotHud: `${base}/menu-aimbot.webp`,
-  wallhackLayout: `${base}/menu-world.webp`,
-  lootIntel: `${base}/menu-visuals.webp`,
-  nightRaid: `${base}/gameplay-esp-lane.webp`,
-  chamsPreview: `${base}/gameplay-aimbot.webp`,
-  chamsAlt: `${base}/gameplay-scope.webp`,
-  dmaSetup: `${base}/menu-misc.webp`,
-  mwTitle6: `${base}/menu-visuals.webp`,
-  mwTitle3: `${base}/menu-world.webp`,
-  mwTitle2: `${base}/menu-aimbot.webp`,
-  mwTitle1: `${base}/menu-misc.webp`,
-  gameplayEsp: `${base}/gameplay-esp-fight.webp`,
-  gameplayScope: `${base}/gameplay-scope.webp`,
+  heroArt: TARKOV_IMAGES.heroRaid,
+  heroPoster: `${base}/hero-raid-960.webp`,
+  heroOperations: TARKOV_IMAGES.gameplayEsp,
+  espTactical: TARKOV_IMAGES.espPlayer,
+  aimbotHud: TARKOV_IMAGES.menuAimbot,
+  wallhackLayout: TARKOV_IMAGES.menuWorld,
+  lootIntel: TARKOV_IMAGES.espLoot,
+  nightRaid: TARKOV_IMAGES.raidWarehouse,
+  chamsPreview: TARKOV_IMAGES.gameplayScope,
+  chamsAlt: TARKOV_IMAGES.raidCorridor,
+  dmaSetup: TARKOV_IMAGES.gameplayMenu,
+  mwTitle6: TARKOV_IMAGES.espPlayer,
+  mwTitle3: TARKOV_IMAGES.menuWorld,
+  mwTitle2: TARKOV_IMAGES.menuAimbot,
+  mwTitle1: TARKOV_IMAGES.menuMisc,
+  gameplayEsp: TARKOV_IMAGES.gameplayEsp,
+  gameplayScope: TARKOV_IMAGES.gameplayScope,
 } as const;
 
-export const DESTINY_PRODUCT_IMAGES = {
+export const TARKOV_PRODUCT_IMAGES = {
   heroArt: {
-    src: SEO_MEDIA.heroArt,
-    alt: 'Destiny 2 key art with Guardians charging forward beneath the Traveler',
+    src: TARKOV_IMAGES.heroRaid,
+    alt: 'Official Escape from Tarkov promotional artwork with PMC survivor and forest camp.',
   },
   menuVisuals: {
-    src: SEO_MEDIA.espTactical,
-    alt: 'Destiny cheat Visuals menu showing Player ESP, box style, and skeleton toggles',
+    src: TARKOV_IMAGES.espPlayer,
+    alt: 'Tarkov player ESP interface showing character information.',
   },
   menuWorld: {
-    src: SEO_MEDIA.wallhackLayout,
-    alt: 'Destiny cheat World menu with loot ESP, radar range, and distance controls',
+    src: TARKOV_IMAGES.menuWorld,
+    alt: 'Escape from Tarkov loot ESP interface showing item categories.',
   },
   menuAimbot: {
-    src: SEO_MEDIA.aimbotHud,
-    alt: 'Destiny cheat Aimbot menu with smoothness, FOV, bone, and recoil controls',
+    src: TARKOV_IMAGES.menuAimbot,
+    alt: 'Escape from Tarkov aimbot configuration interface.',
   },
   menuMisc: {
-    src: SEO_MEDIA.dmaSetup,
-    alt: 'Destiny cheat Misc menu with stream-proof options and Cloud DMA connected status',
+    src: TARKOV_IMAGES.menuMisc,
+    alt: 'Tarkov miscellaneous gameplay options menu.',
+  },
+  menuWeapon: {
+    src: TARKOV_IMAGES.menuWeapon,
+    alt: 'Tarkov weapon and recoil configuration menu.',
   },
   gameplayAimbot: {
-    src: SEO_MEDIA.chamsPreview,
-    alt: 'Destiny 2 scoped aim with ESP box and skeleton overlay on a target',
+    src: TARKOV_IMAGES.gameplayScope,
+    alt: 'Tarkov scoped combat view with weapon visible.',
   },
   gameplayScope: {
-    src: SEO_MEDIA.gameplayScope,
-    alt: 'Destiny 2 scoped engagement with a targeting overlay in combat',
+    src: TARKOV_IMAGES.gameplayScope,
+    alt: 'Escape from Tarkov scoped engagement in a raid.',
   },
   gameplayEsp: {
-    src: SEO_MEDIA.gameplayEsp,
-    alt: 'Destiny 2 combat view with skeleton ESP tracking an enemy through cover',
+    src: TARKOV_IMAGES.gameplayEsp,
+    alt: 'Escape from Tarkov gameplay with player ESP overlay.',
+  },
+  espRadar: {
+    src: TARKOV_IMAGES.espRadar,
+    alt: 'Tarkov visual options menu showing ESP and radar labels.',
+  },
+  raidCorridor: {
+    src: TARKOV_IMAGES.raidCorridor,
+    alt: 'Industrial corridor view during a Tarkov raid.',
+  },
+  raidWarehouse: {
+    src: TARKOV_IMAGES.raidWarehouse,
+    alt: 'Warehouse sightline during Escape from Tarkov raid gameplay.',
+  },
+  gameplayMenu: {
+    src: TARKOV_IMAGES.gameplayMenu,
+    alt: 'Tarkov in-game product menu interface on screen.',
   },
 } as const;
 
-/** @deprecated Prefer DESTINY_PRODUCT_IMAGES */
-export const FRAGPUNK_PRODUCT_IMAGES = DESTINY_PRODUCT_IMAGES;
+/** @deprecated Prefer TARKOV_PRODUCT_IMAGES */
+export const DESTINY_PRODUCT_IMAGES = TARKOV_PRODUCT_IMAGES;
 
-/** @deprecated Prefer DESTINY_PRODUCT_IMAGES */
+/** @deprecated Prefer TARKOV_PRODUCT_IMAGES */
+export const FRAGPUNK_PRODUCT_IMAGES = TARKOV_PRODUCT_IMAGES;
+
+/** @deprecated Prefer TARKOV_PRODUCT_IMAGES */
 export const BODYCAM_PRODUCT_IMAGES = {
-  espBoxWarehouse: DESTINY_PRODUCT_IMAGES.menuVisuals,
-  hallwayFlashlight: DESTINY_PRODUCT_IMAGES.menuWorld,
-  espSkeletonFov: DESTINY_PRODUCT_IMAGES.menuVisuals,
-  espSnaplinesRadar: DESTINY_PRODUCT_IMAGES.menuWorld,
-  aimbotForest: DESTINY_PRODUCT_IMAGES.menuAimbot,
-  espNamesCourtyard: DESTINY_PRODUCT_IMAGES.menuVisuals,
-  menuOverlay: DESTINY_PRODUCT_IMAGES.menuVisuals,
-  menuTactical: DESTINY_PRODUCT_IMAGES.menuAimbot,
-  scopeEsp: DESTINY_PRODUCT_IMAGES.menuMisc,
+  espBoxWarehouse: TARKOV_PRODUCT_IMAGES.raidWarehouse,
+  hallwayFlashlight: TARKOV_PRODUCT_IMAGES.raidCorridor,
+  espSkeletonFov: TARKOV_PRODUCT_IMAGES.espPlayer,
+  espSnaplinesRadar: TARKOV_PRODUCT_IMAGES.espRadar,
+  aimbotForest: TARKOV_PRODUCT_IMAGES.menuAimbot,
+  espNamesCourtyard: TARKOV_PRODUCT_IMAGES.menuWorld,
+  menuOverlay: TARKOV_PRODUCT_IMAGES.gameplayMenu,
+  menuTactical: TARKOV_PRODUCT_IMAGES.menuAimbot,
+  scopeEsp: TARKOV_PRODUCT_IMAGES.gameplayScope,
 } as const;
 
 export const HERO_VIDEO = {
@@ -90,11 +127,11 @@ export const SEO_MEDIA_LEGACY = {
 export const DEFAULT_OG_IMAGE_ABSOLUTE = SEO_MEDIA.heroPoster;
 
 export const BLOG_FEATURE_IMAGES = [
-  SEO_MEDIA.espTactical,
-  SEO_MEDIA.aimbotHud,
-  SEO_MEDIA.wallhackLayout,
-  SEO_MEDIA.dmaSetup,
-  SEO_MEDIA.heroOperations,
+  TARKOV_IMAGES.espPlayer,
+  TARKOV_IMAGES.menuAimbot,
+  TARKOV_IMAGES.menuWorld,
+  TARKOV_IMAGES.gameplayMenu,
+  TARKOV_IMAGES.gameplayEsp,
 ] as const;
 
 export function blogFeatureImage(index: number): string {

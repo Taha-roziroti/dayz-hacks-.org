@@ -1,6 +1,6 @@
 /**
  * Central titles/descriptions for high-traffic routes.
- * Each SEO page has exactly one primary keyword focus.
+ * Matches supplied markdown frontmatter.
  */
 export interface PageSeoEntry {
   title: string;
@@ -9,80 +9,111 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Destiny 2 Cheats for PC | Aimbot, ESP & Wallhack',
+    title: 'Tarkov Cheat Provider | Tarkov Hacks',
     description:
-      'Explore Destiny 2 cheats for PC, including aimbot, ESP, wallhack and radar. Compare plans, review requirements and see what is included.',
+      'Explore Escape from Tarkov product features, related tools, detailed guides and community discussions at Tarkov Hacks.',
   },
-  '/destiny-2-cheats-price/': {
-    title: 'Destiny 2 Cheats Price | Monthly vs. Lifetime',
+  '/products/escape-from-tarkov-cheats/': {
+    title: 'Escape from Tarkov Cheats | ESP & Aimbot',
     description:
-      'Compare the listed $35 monthly and $150 lifetime plans, plus the separate Cloud DMA price and required extras. Check current checkout details.',
+      'Explore Escape from Tarkov aimbot controls, visual features, gameplay options and monthly or lifetime access.',
   },
-  '/cloud-dma-for-destiny-2/': {
-    title: 'Cloud DMA for Destiny 2 | Price & Requirements',
+  '/products/hwid-spoofer/': {
+    title: 'Escape from Tarkov HWID Spoofer | HWID Tool',
     description:
-      'See how Cloud DMA fits the Destiny 2 setup, its listed $50 price, Hyper-V requirements and separately required services before checkout.',
+      'Explore the HWID spoofer, included cleaner, supported anti-cheat categories and available access plans.',
   },
-  '/destiny-2-cheat-system-requirements/': {
-    title: 'Destiny 2 Cheat System Requirements for PC',
+  '/products/cloud-dma/': {
+    title: 'Cloud DMA for Tarkov | Hyper-V Setup',
     description:
-      'Check Windows 10/11, HVCI, Core Isolation, TPM and Secure Boot, plus the extra virtualization and Hyper-V requirements for Cloud DMA.',
+      'Explore Cloud DMA for Tarkov, its single-PC Hyper-V setup, system requirements and lifetime access.',
   },
-  '/destiny-2-cheat-setup/': {
-    title: 'Destiny 2 Cheats Setup Guide for PC',
+  '/products/skin-changer-cheats/': {
+    title: 'Skin Changer Cheats | Cosmetic Tool',
     description:
-      'Review the documented setup flow, license activation, supported Windows settings and Cloud DMA dependencies before starting.',
+      "Explore the skin changer's cosmetic options, weapon skins, character outfits and available access plans.",
   },
-  '/destiny-2-cheats-review/': {
-    title: 'Destiny 2 Cheats Review | Features & Pricing',
+  '/products/game-accounts/': {
+    title: 'Game Accounts | Ranked, Leveled & Starter',
     description:
-      'Review Destiny 2 cheat features, listed prices, PC requirements and dependencies. Compare the facts before visiting the merchant.',
+      'Explore ready-made game accounts, account categories and the available monthly and lifetime options.',
   },
-  '/destiny-2-cheat-ban-policy/': {
-    title: 'Can Destiny 2 Cheats Get You Banned? | Policy',
+  '/blog/': {
+    title: 'Tarkov Cheat Guides & Feature Explanations',
     description:
-      'Understand published Bungie rules on cheats, third-party tools and account or device restrictions before making a decision.',
+      'Read Tarkov feature guides covering ESP, radar, Cloud DMA, game modes and product settings.',
   },
-  // Legacy aliases kept so old crawls still resolve SEO until redirects settle.
-  '/destiny-cheats-price/': {
-    title: 'Destiny 2 Cheats Price | Monthly vs. Lifetime',
+  '/blog/what-is-tarkov-esp/': {
+    title: 'What Is Tarkov ESP? Player & Loot Features',
     description:
-      'Compare the listed $35 monthly and $150 lifetime plans, plus the separate Cloud DMA price and required extras. Check current checkout details.',
+      'Learn what Tarkov ESP refers to and explore the player, Scav, quest and loot categories listed on the product page.',
   },
-  '/cloud-dma/': {
-    title: 'Cloud DMA for Destiny 2 | Price & Requirements',
+  '/blog/tarkov-esp-vs-radar/': {
+    title: 'Tarkov ESP vs Radar: Feature Comparison',
     description:
-      'See how Cloud DMA fits the Destiny 2 setup, its listed $50 price, Hyper-V requirements and separately required services before checkout.',
+      'Explore the ESP and radar terms listed in the Tarkov visual options and see where each appears in the feature information.',
   },
-  '/cloud-dma-requirements/': {
-    title: 'Destiny 2 Cheat System Requirements for PC',
+  '/blog/what-is-cloud-dma/': {
+    title: 'What Is Cloud DMA? Hyper-V Explained',
     description:
-      'Check Windows 10/11, HVCI, Core Isolation, TPM and Secure Boot, plus the extra virtualization and Hyper-V requirements for Cloud DMA.',
+      'Learn about Cloud DMA, its Hyper-V virtual environment and the setup terminology used by the supplied product.',
+  },
+  '/blog/tarkov-raids-vs-arena/': {
+    title: 'Tarkov Raids vs Arena: Product Access Explained',
+    description:
+      'Read about the raid-only scope of the supplied Tarkov product and its separate Arena key.',
+  },
+  '/blog/tarkov-cheat-features-explained/': {
+    title: 'Tarkov Cheat Features Explained | Settings Guide',
+    description:
+      'Explore Tarkov gameplay settings, movement options, weapon controls and configuration features listed by the supplier.',
+  },
+  '/forum/': {
+    title: 'Tarkov Cheats Forum | Questions & Discussions',
+    description:
+      'Browse Tarkov discussions about product features, game compatibility, Cloud DMA and system requirements.',
+  },
+  '/forum/threads/tarkov-raid-vs-arena-key/': {
+    title: 'Can Tarkov Raid Keys Be Used in Arena?',
+    description:
+      'Join the discussion about Tarkov raid product access, Arena keys and game compatibility questions.',
+  },
+  '/forum/threads/cloud-dma-single-pc/': {
+    title: 'Does Cloud DMA Need a Second PC?',
+    description:
+      'Discuss Cloud DMA setup questions, Hyper-V terminology and Windows system requirements.',
+  },
+  '/forum/threads/tarkov-windows-requirements/': {
+    title: 'Tarkov Cheats Windows 11 Requirements',
+    description:
+      'Discuss Windows requirements, HVCI, Core Isolation, TPM and Secure Boot settings listed for Tarkov.',
+  },
+  '/forum/threads/tarkov-delivery-support/': {
+    title: 'Tarkov Cheat Delivery and Product Support',
+    description:
+      'Discuss Tarkov product delivery, loader access and common product support questions.',
   },
   '/support/': {
-    title: 'Destiny 2 Cheats Support | destiny-cheats.com',
-    description:
-      'Get help with Destiny 2 cheat checkout questions, Cloud DMA setup notes, and where to open a merchant support ticket.',
+    title: 'Tarkov Hacks Support',
+    description: 'Get help with Tarkov product checkout questions, Cloud DMA setup notes, and where to open a merchant support ticket.',
   },
   '/about/': {
-    title: 'About Destiny 2 Cheats | destiny-cheats.com',
+    title: 'About Tarkov Hacks',
     description:
-      'destiny-cheats.com explains Destiny 2 cheats for PC, listed features, pricing, and Cloud DMA requirements from the live listing.',
+      'Learn what Tarkov Hacks covers, from Escape from Tarkov product information to feature guides and community discussions.',
   },
   '/terms/': {
-    title: 'Terms of Use for Destiny 2 Cheat Guides',
-    description:
-      'Terms for using destiny-cheats.com guides and checkout links. Refunds and licenses follow the merchant terms shown at payment.',
+    title: 'Terms of Use | Tarkov Hacks',
+    description: 'Terms for using tarkov-hacks.org guides and checkout links. Refunds and licenses follow the merchant terms shown at payment.',
   },
   '/privacy/': {
-    title: 'Privacy Policy for Destiny 2 Cheat Site',
-    description:
-      'How cookies and analytics may be used on destiny-cheats.com, and how to ask a question about your data.',
+    title: 'Privacy Policy | Tarkov Hacks',
+    description: 'How cookies and analytics may be used on tarkov-hacks.org, and how to ask a question about your data.',
   },
   '/faq/': {
-    title: 'Destiny 2 Cheats FAQ | destiny-cheats.com',
+    title: 'Tarkov Hacks FAQ | Product Questions',
     description:
-      'Answers about Destiny 2 cheat plans, aimbot and ESP modules, Cloud DMA requirements, and what to verify before checkout.',
+      'Find answers about Tarkov product features, access plans, system settings and related gaming products.',
   },
 };
 

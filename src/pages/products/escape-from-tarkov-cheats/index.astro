@@ -1,0 +1,69 @@
+---
+import ExactContentPage from '../../../components/ExactContentPage.astro';
+import raw from '../../../../content/pages/products/escape-from-tarkov-cheats.md?raw';
+import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../../config/media';
+import { breadcrumbSchema, faqPageSchema, productSchema } from '../../../utils/schema';
+import { parseExactFrontmatter } from '../../../lib/exactPageContent';
+
+const path = '/products/escape-from-tarkov-cheats/';
+const fm = parseExactFrontmatter(raw);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Escape from Tarkov Cheats', path },
+];
+const img = TARKOV_PRODUCT_IMAGES;
+const faqs = [
+  {
+    num: '01',
+    q: 'Which game does this product cover?',
+    a: 'The product is listed for Escape from Tarkov main raids.',
+  },
+  {
+    num: '02',
+    q: 'Does the product have a separate Arena key?',
+    a: 'Yes. The main Tarkov raid product and Arena use separate keys.',
+  },
+  {
+    num: '03',
+    q: 'Is Cloud DMA optional?',
+    a: 'Yes. Cloud DMA is optional for this Tarkov product.',
+  },
+  {
+    num: '04',
+    q: 'What are the available access periods?',
+    a: 'You can choose 31-day monthly access or unlimited lifetime access.',
+  },
+];
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  columns={2}
+  secondaryCta={{ href: '/products/cloud-dma/', label: 'Open Cloud DMA product' }}
+  buyAriaLabel="Buy Escape from Tarkov cheats"
+  shots={[
+    { src: img.heroArt.src, alt: img.heroArt.alt },
+    { src: img.menuAimbot.src, alt: 'Escape from Tarkov aimbot configuration interface.' },
+    { src: img.menuVisuals.src, alt: 'Tarkov player ESP interface showing character information.' },
+    { src: img.menuWorld.src, alt: 'Escape from Tarkov loot ESP interface showing item categories.' },
+    { src: img.menuWeapon.src, alt: 'Tarkov gameplay menu displaying aimbot settings.' },
+  ]}
+  jsonLd={[
+    productSchema({
+      name: 'Escape from Tarkov Cheats',
+      description: fm.description,
+      url: path,
+      offerPagePath: path,
+      image: SEO_MEDIA.heroPoster,
+      sku: 'escape-from-tarkov-cheats',
+      offers: [
+        { name: 'Monthly', price: '35', priceCurrency: 'USD', url: path },
+        { name: 'Lifetime', price: '150', priceCurrency: 'USD', url: path },
+      ],
+    }),
+    faqPageSchema(faqs),
+    breadcrumbSchema(crumbs),
+  ]}
+/>

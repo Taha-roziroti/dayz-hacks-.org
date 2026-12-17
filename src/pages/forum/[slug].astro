@@ -1,9 +1,3 @@
 ---
-import { forumPosts } from '../../data/forum';
-
-export function getStaticPaths() {
-  return forumPosts.map((post) => ({ params: { slug: post.slug } }));
-}
-
-return Astro.redirect('/', 301);
+return Astro.redirect('/forum/', 301);
 ---

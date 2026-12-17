@@ -3,10 +3,10 @@ import { resolveSiteOrigin } from './site-origin.mjs';
 resolveSiteOrigin();
 
 /** Must match PRODUCT_BASE in src/config/site.ts */
-const PRODUCT_BASE = '/products/call-of-duty-cheats/';
+const PRODUCT_BASE = '/products/escape-from-tarkov-cheats/';
 const productsBase = PRODUCT_BASE.replace(/\/$/, '');
-const utilitiesPath = `${productsBase}/utilities/`;
-const storePath = `${productsBase}call-of-duty-store/`;
+const utilitiesPath = `${productsBase}/`;
+const storePath = PRODUCT_BASE;
 
 /** Static path redirects (301). Keys are pathname without query/hash. */
 export const PATH_REDIRECTS = new Map([
@@ -18,8 +18,9 @@ export const PATH_REDIRECTS = new Map([
   ['/terms', '/terms/'],
   ['/faq', '/faq/'],
   ['/forum', '/forum/'],
-  ['/blog', '/forum/'],
-  ['/blog/', '/forum/'],
+  ['/blog', '/blog/'],
+  ['/blogs', '/blog/'],
+  ['/blogs/', '/blog/'],
   ['/cheats', PRODUCT_BASE],
   ['/cheats/', PRODUCT_BASE],
   ['/cheats/lite', storePath],

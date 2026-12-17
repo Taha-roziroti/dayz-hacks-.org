@@ -14,18 +14,16 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     path.includes('/rss.xml') ||
     path.startsWith('/cheats/') ||
     path === '/contact/' ||
-    path.startsWith('/products/') ||
-    path === '/blog/' ||
-    path.startsWith('/blog/') ||
     path === '/blogs/' ||
     path.startsWith('/blogs/') ||
-    path === '/forum/' ||
-    path.startsWith('/forum/') ||
     path === '/reviews/' ||
     path.startsWith('/reviews/') ||
     path.startsWith('/bodycam-') ||
     path === '/best-bodycam-cheats/' ||
-    path.startsWith('/best-bodycam-cheats/')
+    path.startsWith('/best-bodycam-cheats/') ||
+    path.startsWith('/destiny-2-') ||
+    path === '/products/skin-changer-cheats/' ||
+    path === '/products/game-accounts/'
   ) {
     return undefined;
   }

@@ -23,7 +23,7 @@ export const SITE_HOSTNAME = (() => {
   }
 })();
 
-/** Default social preview — Destiny 2 hero key art. */
+/** Default social preview image. */
 export const DEFAULT_OG_IMAGE = SEO_MEDIA.heroPoster;
 
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID as string | undefined;
@@ -95,19 +95,16 @@ export function pageTitle(keyword: string, suffixSite = t.site.domain): string {
 
 /** Product detail `<title>` — authored strings per slug (legacy routes redirect). */
 export function productPageTitle(product: Pick<ProductPage, 'title' | 'kind' | 'slug'>): string {
-  if (product.slug === 'modules') {
-    return 'Destiny 2 Cheats Features | destiny-cheats.com';
+  if (product.slug === 'escape-from-tarkov-cheats' || product.slug === 'modules') {
+    return 'Escape from Tarkov Cheats | ESP & Aimbot';
   }
   if (product.slug === 'cloud-dma') {
-    return 'Cloud DMA for Destiny 2 | destiny-cheats.com';
+    return 'Cloud DMA for Tarkov | Hyper-V Setup';
   }
   if (product.slug === 'hwid-spoofer') {
-    return 'HWID Spoofer Notes | destiny-cheats.com';
+    return 'Escape from Tarkov HWID Spoofer | HWID Tool';
   }
-  if (product.slug === 'appeals') {
-    return 'Buyer Support Notes | destiny-cheats.com';
-  }
-  const phrase = `${product.title} | destiny-cheats.com`;
+  const phrase = `${product.title} | tarkov-hacks.org`;
   return phrase.length >= 50 && phrase.length <= 60 ? phrase : phrase.slice(0, 60);
 }
 

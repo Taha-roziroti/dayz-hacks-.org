@@ -11,19 +11,24 @@ export default defineConfig({
   site,
   trailingSlash: 'always',
   redirects: {
-    '/blogs': '/',
-    '/forum': '/',
-    '/reviews': '/destiny-2-cheats-review/',
-    '/products/call-of-duty-cheats': '/',
+    '/blogs': '/blog/',
+    '/reviews': '/blog/',
+    '/products/call-of-duty-cheats': '/products/escape-from-tarkov-cheats/',
     '/best-bodycam-cheats': '/',
     '/bodycam-aimbot': '/',
     '/bodycam-esp': '/',
-    '/bodycam-cheats-price': '/destiny-2-cheats-price/',
-    '/fragpunk-cheats-price': '/destiny-2-cheats-price/',
-    '/destiny-cheats-price': '/destiny-2-cheats-price/',
-    '/cloud-dma': '/cloud-dma-for-destiny-2/',
-    '/cloud-dma-requirements': '/destiny-2-cheat-system-requirements/',
-    '/bodycam-cloud-dma': '/cloud-dma-for-destiny-2/',
+    '/bodycam-cheats-price': '/products/escape-from-tarkov-cheats/',
+    '/fragpunk-cheats-price': '/products/escape-from-tarkov-cheats/',
+    '/destiny-cheats-price': '/products/escape-from-tarkov-cheats/',
+    '/destiny-2-cheats-price': '/products/escape-from-tarkov-cheats/',
+    '/cloud-dma': '/products/cloud-dma/',
+    '/cloud-dma-for-destiny-2': '/products/cloud-dma/',
+    '/cloud-dma-requirements': '/products/cloud-dma/',
+    '/destiny-2-cheat-system-requirements': '/products/escape-from-tarkov-cheats/',
+    '/destiny-2-cheat-setup': '/products/escape-from-tarkov-cheats/',
+    '/destiny-2-cheats-review': '/blog/',
+    '/destiny-2-cheat-ban-policy': '/blog/tarkov-raids-vs-arena/',
+    '/bodycam-cloud-dma': '/products/cloud-dma/',
   },
   compressHTML: true,
   prefetch: {
@@ -40,12 +45,13 @@ export default defineConfig({
         !page.includes('/go/') &&
         !page.includes('/cheats/') &&
         !page.includes('/contact/') &&
-        !page.includes('/products/') &&
         !page.includes('/blogs/') &&
-        !page.includes('/forum/') &&
         !page.includes('/reviews/') &&
         !page.includes('/bodycam-') &&
-        !page.includes('/best-bodycam-cheats'),
+        !page.includes('/best-bodycam-cheats') &&
+        !page.includes('/destiny-2-') &&
+        !page.includes('/skin-changer-cheats') &&
+        !page.includes('/game-accounts'),
       serialize: sitemapSerialize,
     }),
   ],

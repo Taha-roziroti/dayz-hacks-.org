@@ -7,12 +7,12 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'Destiny 2 Cheats',
-    domain: 'destiny-cheats.com',
-    title: 'Destiny 2 Cheats for PC | Aimbot, ESP & Wallhack',
+    name: 'Tarkov Hacks',
+    domain: 'tarkov-hacks.org',
+    title: 'Tarkov Cheat Provider | Tarkov Hacks',
     description:
-      'Explore Destiny 2 cheats for PC, including aimbot, ESP, wallhack and radar. Compare plans, review requirements and see what\'s included.',
-    brandMarkAlt: 'Destiny 2 Cheats',
+      'Explore Escape from Tarkov product features, related tools, detailed guides and community discussions at Tarkov Hacks.',
+    brandMarkAlt: 'Tarkov Hacks',
   },
   forum: {
     eyebrow: 'Forum',
@@ -21,11 +21,11 @@ export const en: Translations = {
     viewAll: 'Browse all forums',
   },
   nav: [
-    { href: '/destiny-2-cheats-price/', label: 'Pricing' },
-    { href: '/cloud-dma-for-destiny-2/', label: 'Cloud DMA' },
-    { href: '/destiny-2-cheat-system-requirements/', label: 'Requirements' },
-    { href: '/destiny-2-cheat-setup/', label: 'Setup' },
-    { href: '/destiny-2-cheats-review/', label: 'Review' },
+    { href: '/products/escape-from-tarkov-cheats/', label: 'Tarkov Cheats' },
+    { href: '/products/cloud-dma/', label: 'Cloud DMA' },
+    { href: '/products/hwid-spoofer/', label: 'HWID Spoofer' },
+    { href: '/blog/', label: 'Guides' },
+    { href: '/forum/', label: 'Forum' },
   ],
   reviews: {
     eyebrow: 'Reviews',
@@ -501,16 +501,16 @@ export const en: Translations = {
   },
   support: {
     eyebrow: 'Support',
-    title: 'Support for Destiny 2 checkout and setup',
+    title: 'Support for checkout and setup',
     subtitle: 'Order, key, and Cloud DMA questions. Include the email from your receipt when you write in.',
     channels: [
       {
         icon: 'messageCircle',
         title: 'Feature overview',
-        desc: 'Review aimbot, ESP, pricing, and Cloud DMA notes before you purchase.',
+        desc: 'Review modules, pricing, and Cloud DMA notes before you purchase.',
         linkLabel: 'Open homepage',
         href: '/',
-        channelAriaLabel: 'Open Destiny 2 homepage',
+        channelAriaLabel: 'Open homepage',
       },
       {
         icon: 'users',
@@ -537,7 +537,7 @@ export const en: Translations = {
   faq: {
     eyebrow: 'FAQ',
     title: 'Clear answers before you pay',
-    subtitle: 'Risk, platforms, aimbot and ESP scope, and listed Destiny 2 plans.',
+    subtitle: 'Risk, platforms, module scope, and listed plans.',
     items: [
       {
         num: '01',
@@ -566,8 +566,8 @@ export const en: Translations = {
       },
       {
         num: '06',
-        q: 'Where are Destiny 2 features listed?',
-        a: 'Home covers aimbot, ESP, radar, and misc options. Pricing and Cloud DMA pages cover cost and setup.',
+        q: 'Where are product features listed?',
+        a: 'Home covers primary modules, overlays, radar, and misc options. Pricing and Cloud DMA pages cover cost and setup.',
       },
       {
         num: '07',
@@ -582,14 +582,14 @@ export const en: Translations = {
     ],
   },
   footer: {
-    tagline: 'Destiny 2 cheats for PC: aimbot, ESP, pricing, and Cloud DMA requirements.',
+    tagline: 'Tarkov Hacks: Escape from Tarkov product details, guides, and community discussions.',
     explore: 'Explore',
     exploreLinks: [
-      { href: '/', label: 'Feature overview', ariaLabel: 'Destiny 2 feature overview' },
-      { href: '/destiny-2-cheats-price/', label: 'License plans', ariaLabel: 'Destiny 2 license plans' },
-      { href: '/cloud-dma-for-destiny-2/', label: 'DMA product', ariaLabel: 'Cloud DMA product page' },
-      { href: '/destiny-2-cheat-system-requirements/', label: 'System checklist', ariaLabel: 'System requirements checklist' },
-      { href: '/destiny-2-cheat-ban-policy/', label: 'Ban policy notes', ariaLabel: 'Destiny 2 ban policy notes' },
+      { href: '/products/escape-from-tarkov-cheats/', label: 'Tarkov cheats', ariaLabel: 'Escape from Tarkov cheats' },
+      { href: '/products/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Cloud DMA product page' },
+      { href: '/products/hwid-spoofer/', label: 'HWID Spoofer', ariaLabel: 'HWID spoofer product page' },
+      { href: '/blog/', label: 'Guides', ariaLabel: 'Tarkov cheat guides' },
+      { href: '/forum/', label: 'Forum', ariaLabel: 'Tarkov community forum' },
     ],
     support: 'Support',
     legal: 'Legal',
@@ -599,20 +599,20 @@ export const en: Translations = {
   },
   legalPages: {
     about: {
-      title: 'About destiny-cheats.com',
-      description: 'Guides to Destiny 2 cheats for PC: features, pricing, and Cloud DMA requirements.',
+      title: 'About this site',
+      description: 'Placeholder about page covering features, pricing, and Cloud DMA requirements.',
       sections: [
         {
           heading: 'Purpose',
           paragraphs: [
-            'destiny-cheats.com explains listed Destiny 2 cheat features, plans, and Cloud DMA requirements from the live merchant listing.',
+            'This site explains listed product features, plans, and Cloud DMA requirements from the live merchant listing. Replace with final brand copy.',
             'Checkout and refunds follow the terms shown when you pay.',
           ],
         },
         {
           heading: 'What you will find',
           paragraphs: [
-            'Aimbot and ESP notes, monthly vs lifetime pricing, Windows compatibility reminders, and Cloud DMA setup context.',
+            'Module notes, monthly vs lifetime pricing, Windows compatibility reminders, and Cloud DMA setup context.',
           ],
         },
         {
@@ -625,7 +625,7 @@ export const en: Translations = {
     },
     privacy: {
       title: 'Privacy for cookies and analytics',
-      description: 'How destiny-cheats.com uses analytics and cookies when you browse.',
+      description: 'How this site uses analytics and cookies when you browse.',
       sections: [
         {
           heading: 'Data we collect',
@@ -645,13 +645,13 @@ export const en: Translations = {
       ],
     },
     terms: {
-      title: 'Terms for destiny-cheats.com',
-      description: 'Using destiny-cheats.com guides and checkout links.',
+      title: 'Terms of use',
+      description: 'Using this site’s guides and checkout links.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'By browsing destiny-cheats.com you accept these terms and the privacy policy. Last updated November 2026.',
+            'By browsing this site you accept these terms and the privacy policy. Last updated November 2026.',
           ],
         },
         {
@@ -681,18 +681,18 @@ export const en: Translations = {
     },
     support: {
       title: 'Buyer support hub',
-      description: 'Use the support hub for Destiny 2 keys, Cloud DMA questions, and checkout handoffs.',
+      description: 'Use the support hub for license keys, Cloud DMA questions, and checkout handoffs.',
     },
   },
   ui: {
     skipLink: 'Skip to main content',
     browseCheats: 'Checkout',
     browseCheatsMobile: 'Checkout',
-    homeAria: 'destiny-cheats.com home',
-    checkoutAria: 'Open Destiny 2 cheats checkout',
+    homeAria: 'Home',
+    checkoutAria: 'Open product checkout',
     navTryNow: 'Buy now',
-    navTryNowAria: 'Buy Destiny 2 cheats',
-    discordAria: 'Buy Destiny 2 cheats',
+    navTryNowAria: 'Buy now',
+    discordAria: 'Buy now',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
     themeLight: 'Switch to light mode',

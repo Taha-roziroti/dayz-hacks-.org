@@ -1,0 +1,44 @@
+---
+import ExactContentPage from '../../components/ExactContentPage.astro';
+import raw from '../../../content/pages/blog/index.md?raw';
+import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../config/media';
+import { breadcrumbSchema, collectionPageSchema } from '../../utils/schema';
+import { parseExactFrontmatter } from '../../lib/exactPageContent';
+
+const path = '/blog/';
+const fm = parseExactFrontmatter(raw);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Blog', path },
+];
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  columns={2}
+  hideBuy={true}
+  shots={[
+    {
+      src: TARKOV_PRODUCT_IMAGES.heroArt.src,
+      alt: 'Tarkov cheat guides blog header showing Escape from Tarkov gameplay.',
+    },
+    {
+      src: TARKOV_PRODUCT_IMAGES.menuVisuals.src,
+      alt: 'Tarkov ESP guide article thumbnail.',
+    },
+    {
+      src: TARKOV_PRODUCT_IMAGES.gameplayMenu.src,
+      alt: 'Cloud DMA guide article thumbnail.',
+    },
+  ]}
+  jsonLd={[
+    collectionPageSchema({
+      name: fm.title,
+      description: fm.description,
+      url: path,
+    }),
+    breadcrumbSchema(crumbs),
+  ]}
+/>

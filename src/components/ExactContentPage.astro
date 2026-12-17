@@ -32,11 +32,15 @@ interface Props {
   columns?: 2 | 3;
   articlePublishedTime?: string;
   articleModifiedTime?: string;
+  /** Optional robots override (e.g. noindex, follow). */
+  robots?: string;
   /** When true, hero Buy opens the three-product chooser (homepage / general CTAs). */
   chooseCheckout?: boolean;
   secondaryCta?: { href: string; label: string };
   buyLabel?: string;
   buyAriaLabel?: string;
+  /** Hide hero Buy CTAs (informational / forum hubs). */
+  hideBuy?: boolean;
 }
 
 const {
@@ -48,10 +52,12 @@ const {
   ogType = 'website',
   articlePublishedTime,
   articleModifiedTime,
+  robots,
   chooseCheckout = false,
   secondaryCta,
   buyLabel = 'Buy now',
   buyAriaLabel,
+  hideBuy = false,
 } = Astro.props;
 const fm = parseExactFrontmatter(raw);
 const alts = extractImageAltSuggestions(raw);
@@ -61,27 +67,27 @@ const checkoutPlan = checkoutHref.includes('cloud-dma')
   ? 'cloud-dma'
   : checkoutHref.includes('hwid')
     ? 'hwid-spoofer'
-    : 'destiny';
+    : checkoutHref.includes('skin-changer')
+      ? 'skin-changer'
+      : 'tarkov';
 const article = parseExactArticle(raw);
 const shareUrl = canonicalUrl(pageSlug.endsWith('/') || pageSlug === '/' ? pageSlug : `${pageSlug}/`);
 const resolvedSecondary =
   secondaryCta ??
-  (fm.slug.includes('system-requirements') || fm.slug.includes('cloud-dma-requirements')
-    ? { href: '/cloud-dma-for-destiny-2/', label: 'Open Cloud DMA product sheet' }
-    : fm.slug.includes('cloud-dma')
-      ? { href: '/destiny-2-cheat-system-requirements/', label: 'Open PC compatibility guide' }
-      : fm.slug.includes('destiny-2-cheats-price') ||
-          fm.slug.includes('destiny-cheats-price') ||
-          fm.slug.includes('fragpunk-cheats-price')
-        ? { href: '/cloud-dma-for-destiny-2/', label: 'Open Cloud DMA add-on page' }
-        : { href: '/destiny-2-cheats-price/', label: 'Open Destiny 2 plan table' });
+  (fm.slug.includes('cloud-dma')
+    ? { href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }
+    : fm.slug.includes('hwid')
+      ? { href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }
+      : { href: '/products/cloud-dma/', label: 'Open Cloud DMA product' });
 const resolvedBuyAria =
   buyAriaLabel ??
   (checkoutPlan === 'cloud-dma'
     ? 'Buy Cloud DMA'
     : checkoutPlan === 'hwid-spoofer'
       ? 'Buy HWID Spoofer'
-      : 'Buy Destiny 2 cheats');
+      : checkoutPlan === 'skin-changer'
+        ? 'Buy Skin Changer'
+        : 'Buy Escape from Tarkov cheats');
 
 const galleryShots = shots.map((shot, i) => ({
   src: shot.src,
@@ -119,6 +125,7 @@ const heroLead = article.leadText || fm.description;
   ogType={ogType}
   articlePublishedTime={articlePublishedTime}
   articleModifiedTime={articleModifiedTime}
+  robots={robots}
   jsonLd={jsonLd}
 >
   <section class="exact-hero relative isolate min-h-[min(92vh,52rem)] overflow-hidden" aria-labelledby="exact-hero-title">
@@ -128,12 +135,12 @@ const heroLead = article.leadText || fm.description;
           src={heroShot.src}
           alt={heroShot.alt}
           width={1024}
-          height={576}
-          widths={[640, 960]}
+          height={653}
+          widths={HERO_IMAGE_WIDTHS}
           sizes="100vw"
           loading="eager"
           fetchPriority="high"
-          class="exact-hero__img h-full w-full object-cover"
+          class="exact-hero__img h-full w-full object-cover object-[center_35%]"
         />
       </div>
     ) : (
@@ -162,24 +169,26 @@ const heroLead = article.leadText || fm.description;
           {heroLead}
         </p>
       )}
-      <div class="exact-hero__cta mt-8 flex flex-wrap items-center gap-3">
-        <BuyNowButton
-          href={chooseCheckout ? '#' : checkoutHref}
-          rel={chooseCheckout ? undefined : AFFILIATE_REL}
-          data-plan={chooseCheckout ? 'chooser' : checkoutPlan}
-          data-checkout-buy={!chooseCheckout}
-          choose={chooseCheckout}
-          label={buyLabel}
-          size="lg"
-          aria-label={resolvedBuyAria}
-        />
-        <a
-          href={resolvedSecondary.href}
-          class="exact-hero__secondary inline-flex items-center justify-center rounded-xl border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/18"
-        >
-          {resolvedSecondary.label}
-        </a>
-      </div>
+      {!hideBuy && (
+        <div class="exact-hero__cta mt-8 flex flex-wrap items-center gap-3">
+          <BuyNowButton
+            href={chooseCheckout ? '#' : checkoutHref}
+            rel={chooseCheckout ? undefined : AFFILIATE_REL}
+            data-plan={chooseCheckout ? 'chooser' : checkoutPlan}
+            data-checkout-buy={!chooseCheckout}
+            choose={chooseCheckout}
+            label={buyLabel}
+            size="lg"
+            aria-label={resolvedBuyAria}
+          />
+          <a
+            href={resolvedSecondary.href}
+            class="exact-hero__secondary inline-flex items-center justify-center rounded-xl border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/18"
+          >
+            {resolvedSecondary.label}
+          </a>
+        </div>
+      )}
     </div>
   </section>
 

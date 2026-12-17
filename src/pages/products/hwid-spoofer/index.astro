@@ -1,0 +1,44 @@
+---
+import ExactContentPage from '../../../components/ExactContentPage.astro';
+import raw from '../../../../content/pages/products/hwid-spoofer.md?raw';
+import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../../config/media';
+import { breadcrumbSchema, productSchema } from '../../../utils/schema';
+import { parseExactFrontmatter } from '../../../lib/exactPageContent';
+
+const path = '/products/hwid-spoofer/';
+const fm = parseExactFrontmatter(raw);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'HWID Spoofer', path },
+];
+const img = TARKOV_PRODUCT_IMAGES;
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  columns={2}
+  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }}
+  buyAriaLabel="Buy HWID Spoofer"
+  shots={[
+    { src: img.gameplayMenu.src, alt: 'HWID spoofer product interface.' },
+    { src: img.menuMisc.src, alt: 'Hardware spoofer cleaner interface.' },
+    { src: img.espRadar.src, alt: 'HWID spoofer supported anti-cheat category list.' },
+  ]}
+  jsonLd={[
+    productSchema({
+      name: 'Escape from Tarkov HWID Spoofer',
+      description: fm.description,
+      url: path,
+      offerPagePath: path,
+      image: SEO_MEDIA.heroPoster,
+      sku: 'hwid-spoofer',
+      offers: [
+        { name: 'Monthly', price: '50', priceCurrency: 'USD', url: path },
+        { name: 'Lifetime', price: '150', priceCurrency: 'USD', url: path },
+      ],
+    }),
+    breadcrumbSchema(crumbs),
+  ]}
+/>
