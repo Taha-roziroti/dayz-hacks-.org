@@ -9,7 +9,7 @@ PRIMARY KEYWORD: Tarkov cheat provider
 SECONDARY KEYWORDS: Tarkov cheat shop, Tarkov hack site, Tarkov cheat store
 -->
 
-# Tarkov Cheat Provider
+# Tarkov Hacks
 
 Tarkov Hacks covers Escape from Tarkov cheats, product features and related gaming tools. The site brings the main Tarkov product, feature explanations and community discussions together in one place.
 
