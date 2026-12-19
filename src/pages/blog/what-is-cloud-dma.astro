@@ -11,7 +11,7 @@ const published = '2026-12-17';
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Blog', path: '/blog/' },
-  { name: 'What Is Cloud DMA?', path },
+  { name: 'Remote hardware path', path },
 ];
 ---
 
@@ -25,23 +25,14 @@ const crumbs = [
   columns={2}
   hideBuy={true}
   shots={[
-    {
-      src: TARKOV_PRODUCT_IMAGES.gameplayMenu.src,
-      alt: 'Cloud DMA Hyper-V virtual environment illustration.',
-    },
-    {
-      src: TARKOV_PRODUCT_IMAGES.heroArt.src,
-      alt: 'Single-PC Cloud DMA setup diagram.',
-    },
-    {
-      src: TARKOV_PRODUCT_IMAGES.menuMisc.src,
-      alt: 'Cloud DMA product walkthrough visual.',
-    },
+    { src: TARKOV_PRODUCT_IMAGES.heroArt.src, alt: TARKOV_PRODUCT_IMAGES.heroArt.alt },
+    { src: TARKOV_PRODUCT_IMAGES.menuVisuals.src, alt: TARKOV_PRODUCT_IMAGES.menuVisuals.alt },
+    { src: TARKOV_PRODUCT_IMAGES.menuWorld.src, alt: TARKOV_PRODUCT_IMAGES.menuWorld.alt },
   ]}
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'What Is Cloud DMA?',
+      headline: 'Remote hardware path',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

@@ -1,48 +1,68 @@
 ---
-title: "Skin Changer Cheats | Cosmetic Tool"
-description: "Explore the skin changer's cosmetic options, weapon skins, character outfits and available access plans."
+title: "Cosmetic tool | Demo Listing"
+description: "Placeholder cosmetic product page with sample feature bullets."
 slug: "/products/skin-changer-cheats/"
 ---
 
-<!--
-NOINDEX, FOLLOW
-SUPPORTING CATALOGUE PAGE
-NO TARKOV-SPECIFIC COMPATIBILITY CLAIM
--->
+# Cosmetic tool listing
 
-# Skin Changer
+This is placeholder copy for **Cosmetic tool**. The page keeps the same layout, galleries, and checkout behavior as the production shell.
 
-The Skin Changer product focuses on in-game cosmetics. Its published description covers premium weapon skins, character outfits and rare knife variants across major game titles.
+## Module group A
 
-The product page presents the skin changer as a cosmetic tool with monthly and lifetime access.
+Sample bullets stand in for a feature list.
 
-## Weapon skins and cosmetics
+- Control alpha
+- Control beta
+- Control gamma
+- Control delta
 
-The product description covers cosmetic options across multiple games.
+## Module group B
 
-Its listed cosmetic categories include premium weapon skins, character outfits and rare knife variants.
+Another block of neutral options.
 
-## Product access
+- Toggle one
+- Toggle two
+- Toggle three
+- Toggle four
 
-The supplier lists two access options.
+## Module group C
+
+Short notes that preserve reading rhythm on long pages.
+
+- Filter preset A
+- Filter preset B
+- Distance slider
+- Color theme slot
+
+## Access plans
 
 **Monthly**
 
-- Access period: 30 days
-- Price: $35
+- Period: 30 days
+- Price: $9.99
 
 **Lifetime**
 
-- Access period: One-time lifetime access
-- Price: $150
+- Period: Unlimited
+- Price: $29.99
 
-The product page also lists Windows 10 and Windows 11 support.
+Both plans share the same placeholder feature list.
+
+## Questions
+
+**What is this page?**
+
+A design template product listing with neutral text and images.
+
+**Does checkout still work?**
+
+Yes. Buy buttons use the same on-site checkout paths.
 
 ## Image alt-text suggestions
-<!--
-1. Skin changer product banner showing the cosmetic tool.
-2. Skin changer interface displaying weapon skins.
-3. Character cosmetic selection interface.
--->
 
-[View Skin Changer access options](AFFILIATE_LINK_PLACEHOLDER)
+1. Placeholder screenshot — panel one.
+2. Placeholder screenshot — panel two.
+3. Placeholder screenshot — panel three.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

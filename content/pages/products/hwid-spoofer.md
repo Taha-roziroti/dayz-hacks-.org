@@ -1,79 +1,68 @@
 ---
-title: "Escape from Tarkov HWID Spoofer | HWID Tool"
-description: "Explore the HWID spoofer, included cleaner, supported anti-cheat categories and available access plans."
+title: "Utility Tool | Demo Listing"
+description: "Placeholder utility product page with sample options and access plans."
 slug: "/products/hwid-spoofer/"
 ---
 
-<!--
-PRIMARY KEYWORD: Escape from Tarkov HWID spoofer
-SECONDARY KEYWORDS: EFT HWID spoofer, Tarkov hardware ID spoofer, BattlEye HWID spoofer
--->
+# Utility tool listing
 
-# Escape from Tarkov HWID Spoofer
+This is placeholder copy for **Utility tool**. The page keeps the same layout, galleries, and checkout behavior as the production shell.
 
-The Escape from Tarkov HWID spoofer appears in the supplied product's BattlEye compatibility list. The product includes a hardware spoofer with a cleaner included.
+## Module group A
 
-The page organizes supported games by anti-cheat category, so you can see where each listed title belongs.
+Sample bullets stand in for a feature list.
 
-## Hardware spoofer and cleaner
+- Control alpha
+- Control beta
+- Control gamma
+- Control delta
 
-The product includes a Hardware Spoofer and Cleaner. The published feature information covers hardware identification and cleanup functionality.
+## Module group B
 
-The system requirements list Windows 10 and Windows 11 in 64-bit versions, administrator rights for spoofing and cleanup steps, and a stable internet connection for activation and updates.
+Another block of neutral options.
 
-## Escape from Tarkov and BattlEye
+- Toggle one
+- Toggle two
+- Toggle three
+- Toggle four
 
-Escape from Tarkov appears in the product's BattlEye section.
+## Module group C
 
-Other titles in that section include Arma 3, Arma Reforger, ARK: Survival Ascended, ARK: Survival Evolved, DayZ and Rainbow Six Siege.
+Short notes that preserve reading rhythm on long pages.
 
-The page also lists games under Easy Anti-Cheat, Riot Vanguard, Ricochet and other anti-cheat categories.
+- Filter preset A
+- Filter preset B
+- Distance slider
+- Color theme slot
 
-## Supported anti-cheat categories
-
-The published compatibility list is organized into these sections:
-
-**Riot Vanguard**
-
-Valorant.
-
-**Easy Anti-Cheat**
-
-Rust, Fortnite, Fortnite Tournaments, Apex Legends, Bloodhunt, Dead by Daylight, Gray Zone Warfare, Scum, Sea of Thieves, Squad, The Finals and War Thunder.
-
-**BattlEye**
-
-Arma 3, Arma Reforger, ARK: Survival Ascended, ARK: Survival Evolved, Black Squad, DayZ, Escape from Tarkov, Rainbow Six Siege, Super People and Unturned.
-
-**Ricochet**
-
-Call of Duty: Warzone, Modern Warfare II, Modern Warfare III, Black Ops 6 and Black Ops 7.
-
-**Other anti-cheat categories**
-
-Delta Force, Arena Breakout, Battlefield 1, Battlefield V, Battlefield 6, Battlefield 2042, FiveGuard, ACE and Javelin.
-
-## Access options
-
-The HWID spoofer has two listed plans.
+## Access plans
 
 **Monthly**
 
-- Access period: 31 days
-- Price: $50
+- Period: 30 days
+- Price: $9.99
 
 **Lifetime**
 
-- Access period: Unlimited
-- Price: $150
+- Period: Unlimited
+- Price: $29.99
 
-The product page provides the feature list and system requirements for both access options.
+Both plans share the same placeholder feature list.
+
+## Questions
+
+**What is this page?**
+
+A design template product listing with neutral text and images.
+
+**Does checkout still work?**
+
+Yes. Buy buttons use the same on-site checkout paths.
 
 ## Image alt-text suggestions
-<!--
-1. HWID spoofer product interface.
-2. Hardware spoofer cleaner interface.
-3. HWID spoofer supported anti-cheat category list.
--->
 
-[View HWID spoofer access options](AFFILIATE_LINK_PLACEHOLDER)
+1. Placeholder screenshot — panel one.
+2. Placeholder screenshot — panel two.
+3. Placeholder screenshot — panel three.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../../components/ExactContentPage.astro';
 import raw from '../../../../content/pages/forum/tarkov-raid-vs-arena-key.md?raw';
-import { DESTINY_PRODUCT_IMAGES, SEO_MEDIA } from '../../../config/media';
+import { ISLE_SHOTS, SEO_MEDIA } from '../../../config/media';
 import { breadcrumbSchema, discussionForumPostingSchema } from '../../../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../../../lib/exactPageContent';
 
@@ -11,7 +11,7 @@ const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Forum', path: '/forum/' },
-  { name: 'Raid vs Arena keys', path },
+  { name: 'Mode keys question', path },
 ];
 ---
 
@@ -21,22 +21,13 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[
-    {
-      src: DESTINY_PRODUCT_IMAGES.gameplayEsp.src,
-      alt: 'Tarkov raid and Arena discussion thumbnail.',
-    },
-    {
-      src: DESTINY_PRODUCT_IMAGES.menuVisuals.src,
-      alt: 'Escape from Tarkov community thread interface.',
-    },
-  ]}
+  shots={[ISLE_SHOTS.tracersA]}
   jsonLd={[
     discussionForumPostingSchema({
-      name: 'Can Tarkov Raid Keys Be Used in Arena?',
+      name: 'Thread: Mode keys | Site Shell',
       text: article.leadText || fm.description,
       url: path,
-      author: 'Tarkov Hacks Community',
+      author: 'Site Shell Community',
       comments: 0,
     }),
     breadcrumbSchema(crumbs),

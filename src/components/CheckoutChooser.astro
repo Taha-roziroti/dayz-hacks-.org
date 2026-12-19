@@ -1,32 +1,11 @@
 ---
-import { checkoutPath } from '../config/checkout';
 import { AFFILIATE_REL } from '../config/affiliate';
-
-const options = [
-  {
-    id: 'tarkov',
-    href: checkoutPath('tarkov'),
-    title: 'Escape from Tarkov Cheats',
-    desc: 'Main Tarkov raid product listing. Continue to checkout for the primary Escape from Tarkov product.',
-  },
-  {
-    id: 'cloud-dma',
-    href: checkoutPath('cloud-dma'),
-    title: 'Cloud DMA',
-    desc: 'Cloud DMA infrastructure listing. Opens the matching checkout destination.',
-  },
-  {
-    id: 'hwid-spoofer',
-    href: checkoutPath('hwid-spoofer'),
-    title: 'HWID Spoofer',
-    desc: 'Separate HWID Spoofer listing. Opens that product checkout directly.',
-  },
-] as const;
+import { CHECKOUT_CHOOSER_OPTIONS } from '../config/checkout-chooser';
 ---
 
 <dialog
   id="checkout-chooser"
-  class="checkout-chooser fixed inset-0 z-[80] m-auto w-[min(100vw-1.5rem,28rem)] rounded-2xl border border-border bg-background p-0 text-foreground shadow-2xl backdrop:bg-black/55"
+  class="checkout-chooser fixed inset-0 z-[80] m-auto w-[min(100vw-1.5rem,28rem)] max-h-[min(92vh,36rem)] rounded-2xl border border-border bg-background p-0 text-foreground shadow-2xl backdrop:bg-black/55"
   aria-labelledby="checkout-chooser-title"
 >
   <form method="dialog" class="border-b border-border px-5 py-4">
@@ -35,7 +14,7 @@ const options = [
         <h2 id="checkout-chooser-title" class="font-[family-name:var(--font-heading)] text-lg font-semibold">
           Choose a product
         </h2>
-        <p class="mt-1 text-sm text-muted-foreground">Pick where you want to continue at checkout.</p>
+        <p class="mt-1 text-sm text-muted-foreground">Select checkout to continue in this tab.</p>
       </div>
       <button
         value="cancel"
@@ -46,14 +25,14 @@ const options = [
       </button>
     </div>
   </form>
-  <div class="flex flex-col gap-2 p-4">
-    {options.map((opt) => (
+  <div class="flex max-h-[calc(92vh-6rem)] flex-col gap-2 overflow-y-auto p-4">
+    {CHECKOUT_CHOOSER_OPTIONS.map((opt) => (
       <a
         href={opt.href}
         rel={AFFILIATE_REL}
         data-plan={opt.id}
-        data-checkout-buy
-        class="block rounded-xl border border-border bg-card/40 px-4 py-3 transition hover:border-primary/50 hover:bg-primary/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        data-checkout-chooser-link
+        class="checkout-chooser__link block rounded-xl border border-border bg-card/40 px-4 py-3 transition hover:border-primary/50 hover:bg-primary/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
       >
         <span class="block text-sm font-semibold text-foreground">{opt.title}</span>
         <span class="mt-1 block text-xs leading-relaxed text-muted-foreground">{opt.desc}</span>
@@ -63,19 +42,56 @@ const options = [
 </dialog>
 
 <script>
+  function openChooser(event) {
+    event.preventDefault();
+    const dialog = document.getElementById('checkout-chooser');
+    if (dialog instanceof HTMLDialogElement && !dialog.open) dialog.showModal();
+  }
+
+  function isInsideChooser(el) {
+    return el instanceof Element && Boolean(el.closest('#checkout-chooser'));
+  }
+
+  function shouldOpenChooser(el) {
+    if (!(el instanceof Element) || isInsideChooser(el)) return false;
+    if (el.matches('[data-checkout-choose]')) return true;
+    if (el.matches('[data-checkout-buy]')) return true;
+    if (el instanceof HTMLAnchorElement) {
+      const href = el.getAttribute('href') ?? '';
+      if (href.startsWith('/go/')) return true;
+    }
+    return false;
+  }
+
   function bindChooser() {
     const dialog = document.getElementById('checkout-chooser');
     if (!(dialog instanceof HTMLDialogElement)) return;
 
-    document.querySelectorAll('[data-checkout-choose]').forEach((el) => {
-      el.addEventListener('click', (event) => {
-        event.preventDefault();
-        if (!dialog.open) dialog.showModal();
-      });
-    });
+    document.addEventListener(
+      'click',
+      (event) => {
+        const target = event.target;
+        if (!(target instanceof Element)) return;
+        const trigger = target.closest('[data-checkout-choose], [data-checkout-buy], a[href^="/go/"]');
+        if (!trigger || !shouldOpenChooser(trigger)) return;
+        openChooser(event);
+      },
+      true,
+    );
 
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog) dialog.close();
+    });
+
+    dialog.querySelectorAll('a[data-checkout-chooser-link]').forEach((link) => {
+      link.addEventListener('mouseenter', () => {
+        const href = link.getAttribute('href');
+        if (!href || href === '#') return;
+        const prefetch = document.createElement('link');
+        prefetch.rel = 'prefetch';
+        prefetch.href = href;
+        document.head.appendChild(prefetch);
+      });
     });
   }
 

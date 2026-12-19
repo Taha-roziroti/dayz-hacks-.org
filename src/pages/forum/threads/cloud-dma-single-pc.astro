@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../../components/ExactContentPage.astro';
 import raw from '../../../../content/pages/forum/cloud-dma-single-pc.md?raw';
-import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../../config/media';
+import { ISLE_SHOTS, SEO_MEDIA } from '../../../config/media';
 import { breadcrumbSchema, discussionForumPostingSchema } from '../../../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../../../lib/exactPageContent';
 
@@ -11,7 +11,7 @@ const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Forum', path: '/forum/' },
-  { name: 'Cloud DMA setup', path },
+  { name: 'Single machine setup', path },
 ];
 ---
 
@@ -21,22 +21,13 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[
-    {
-      src: TARKOV_PRODUCT_IMAGES.gameplayMenu.src,
-      alt: 'Cloud DMA setup discussion interface.',
-    },
-    {
-      src: TARKOV_PRODUCT_IMAGES.heroArt.src,
-      alt: 'Hyper-V Cloud DMA community thread thumbnail.',
-    },
-  ]}
+  shots={[ISLE_SHOTS.menuMiscCloud]}
   jsonLd={[
     discussionForumPostingSchema({
-      name: 'Does Cloud DMA Need a Second PC?',
+      name: 'Thread: Single machine setup | Site Shell',
       text: article.leadText || fm.description,
       url: path,
-      author: 'Tarkov Hacks Community',
+      author: 'Site Shell Community',
       comments: 0,
     }),
     breadcrumbSchema(crumbs),

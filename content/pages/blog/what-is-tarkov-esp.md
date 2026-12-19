@@ -1,53 +1,30 @@
 ---
-title: "What Is Tarkov ESP? Player & Loot Features"
-description: "Learn what Tarkov ESP refers to and explore the player, Scav, quest and loot categories listed on the product page."
+title: "Guide: Overlay basics | Site Shell"
+description: "Placeholder article about overlay terminology."
 slug: "/blog/what-is-tarkov-esp/"
 ---
 
-<!--
-PRIMARY KEYWORD: What is Tarkov ESP
-SECONDARY KEYWORDS: Tarkov ESP explained, EFT player ESP, Tarkov loot ESP
--->
+# Overlay basics
 
-# What Is Tarkov ESP?
+Placeholder guide text. Section headings and gallery slots match the live template.
 
-Tarkov ESP is the term used for the player and world information listed in the Escape from Tarkov product's visual feature sections.
+## Overview
 
-The feature list separates player-related information from world and loot information. Each section has its own named options.
+Lorem-style paragraph one explains a concept in neutral language.
 
-## Player ESP categories
+## Details
 
-The supplied Tarkov product lists several visual categories:
+- Point one
+- Point two
+- Point three
 
-- Player ESP
-- Boss ESP
-- Bot ESP
-- Scav ESP
-- Quest ESP
+## Summary
 
-These are the player and quest categories named in the visual options.
-
-The listed display settings also include Box, Chams, Skeleton, Nickname, Distance, Weapon and Health.
-
-## Health and character information
-
-The visual options include Health and Health Gradient. Distance and Weapon also appear in the same feature list.
-
-The product page lists Visible Check, Max Distance and Show Flags Only in FOV among its visual settings.
-
-## Loot ESP and world information
-
-Loot ESP appears in the product's World Visual Options.
-
-The corresponding settings include Loot Filter, Loot Category, Search, Loot Presets, Draw Distance and Draw Price.
-
-The listed categories cover Military, Technical, Medical, Valuable and Common items. Containers, Stash, Woodcrate, Dead Body, Computer and Corpse also appear in the feature information.
+Closing paragraph with a link to the [primary product](/products/escape-from-tarkov-cheats/).
 
 ## Image alt-text suggestions
-<!--
-1. Tarkov player ESP interface showing character boxes.
-2. Escape from Tarkov loot ESP interface showing loot categories.
-3. Tarkov visual options menu showing health and distance.
--->
 
-[See the full Tarkov ESP feature list](/products/escape-from-tarkov-cheats/)
+1. Placeholder guide figure A.
+2. Placeholder guide figure B.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

@@ -131,7 +131,7 @@ const introRest = introParts.slice(1).join(' ');
   <aside class="blog-end-cta not-prose" aria-label="Checkout call to action">
     <div set:html={post.endCtaHtml} />
     <div class="blog-end-cta__actions">
-      <Button as="a" href={PRIMARY_CHECKOUT_PATH} rel={affiliateRel(PRIMARY_CHECKOUT_PATH)} data-plan="call-of-duty" variant="primary">
+      <Button as="button" type="button" data-checkout-choose data-plan="chooser" variant="primary">
         Buy now
         <Icon name="arrowRight" size={16} />
       </Button>

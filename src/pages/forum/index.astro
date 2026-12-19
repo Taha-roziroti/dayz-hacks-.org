@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/forum/index.md?raw';
-import { DESTINY_PRODUCT_IMAGES, SEO_MEDIA } from '../../config/media';
+import raw from '../../../content/pages/forum.md?raw';
+import { ISLE_SHOTS, SEO_MEDIA } from '../../config/media';
 import { breadcrumbSchema, collectionPageSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
@@ -19,16 +19,7 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[
-    {
-      src: DESTINY_PRODUCT_IMAGES.heroArt.src,
-      alt: 'Tarkov community forum homepage.',
-    },
-    {
-      src: DESTINY_PRODUCT_IMAGES.menuVisuals.src,
-      alt: 'Escape from Tarkov forum discussion listing.',
-    },
-  ]}
+  shots={[ISLE_SHOTS.combatShowcase]}
   jsonLd={[
     collectionPageSchema({
       name: fm.title,

@@ -1,43 +1,32 @@
 ---
-title: "Tarkov Cheat Guides & Feature Explanations"
-description: "Read Tarkov feature guides covering ESP, radar, Cloud DMA, game modes and product settings."
+title: "The Isle Hack Guides | ESP, Evrima & Setup"
+description: "Browse practical guides to The Isle ESP, Evrima compatibility, setup checks and feature comparisons. Start with the guide you need."
 slug: "/blog/"
 ---
 
-<!--
-PRIMARY KEYWORD: Tarkov cheat guides
-SECONDARY KEYWORDS: EFT feature guides, Tarkov ESP guides, Tarkov cheat explainers
--->
+# The Isle Hack Guides
 
-# Tarkov Cheat Guides
+Practical, US English guides for people comparing **The Isle hack** tools on **Evrima**. Each article explains terminology or pre-launch checks—then links to the [The Isle ESP cheat](/the-isle-esp-cheat/) for the verified feature list.
 
-Tarkov cheat guides covering the terms and settings listed on the product pages. Each article focuses on a specific subject, from ESP and radar to Cloud DMA and raid product features.
+## The Isle ESP Explained
 
-## ESP and visual feature guides
+**[What Is ESP in The Isle?](/blog/what-is-the-isle-esp/)** — Plain-language definitions for player, dinosaur, and world overlays, plus how ESP differs from radar-style displays.
 
-The ESP articles explain the player and loot terminology used in the Escape from Tarkov product information.
+## Setup and PC Requirements
 
-Read the [guide to Tarkov ESP](/blog/what-is-tarkov-esp/) for details about the listed visual categories.
+**[The Isle ESP Setup Guide](/blog/the-isle-esp-setup/)** — A checklist for Evrima branch, Windows builds, security settings, and Cloud DMA planning before you follow vendor setup steps.
 
-The [Tarkov ESP and radar article](/blog/tarkov-esp-vs-radar/) covers how both terms appear in the feature list.
+## Evrima Compatibility Guides
 
-## Cloud DMA information
+**[The Isle Evrima Cheat Compatibility](/blog/the-isle-evrima-compatibility/)** — What “Evrima-only” means, what to recheck after updates, and how Cloud DMA fits the listing.
 
-The Cloud DMA article covers the Hyper-V terminology used on the product page.
+## ESP and Radar Comparisons
 
-Read the [Cloud DMA explainer](/blog/what-is-cloud-dma/) for information about the single-PC setup and its published requirements.
+**[The Isle ESP vs Radar](/blog/the-isle-esp-vs-radar/)** — Compare on-screen overlays with radar distance controls using only published menu groupings.
 
-## Tarkov product features
-
-The main product has separate information for regular raids and Arena.
-
-The [raid and Arena guide](/blog/tarkov-raids-vs-arena/) explains the product's published access structure.
-
-The [Tarkov feature glossary](/blog/tarkov-cheat-features-explained/) covers additional settings and terminology listed on the product page.
+[View the main The Isle ESP product](/the-isle-esp-cheat/) · [Cloud DMA requirements](/cloud-dma-for-the-isle/) · [The Isle hack forum](/forum/)
 
 ## Image alt-text suggestions
-<!--
-1. Tarkov cheat guides blog header showing Escape from Tarkov gameplay.
-2. Tarkov ESP guide article thumbnail.
-3. Cloud DMA guide article thumbnail.
--->
+
+1. The Isle hack guide illustration showing night-time ESP overlays in Evrima.
+2. The Isle hack guide illustration showing aimbot and menu key configuration panels.

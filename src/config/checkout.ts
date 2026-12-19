@@ -5,14 +5,15 @@ export const CHECKOUT = CHECKOUT_URLS;
 export type CheckoutProduct = keyof typeof CHECKOUT;
 
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  tarkov: 'escape-from-tarkov-cheats',
-  destiny: 'escape-from-tarkov-cheats',
-  fragpunk: 'escape-from-tarkov-cheats',
-  bodycam: 'escape-from-tarkov-cheats',
-  'call-of-duty': 'escape-from-tarkov-cheats',
-  'cloud-dma': 'cloud-dma',
+  tarkov: 'the-isle-esp-cheat',
+  destiny: 'the-isle-esp-cheat',
+  fragpunk: 'the-isle-esp-cheat',
+  bodycam: 'the-isle-esp-cheat',
+  'call-of-duty': 'the-isle-esp-cheat',
+  'cloud-dma': 'cloud-dma-for-the-isle',
   'hwid-spoofer': 'hwid-spoofer',
-  'skin-changer': 'skin-changer-cheats',
+  'skin-changer': 'skin-changer',
+  ugc: 'ugc',
 };
 
 export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
@@ -29,6 +30,7 @@ export function checkoutForSlug(slug: string): string {
   if (slug === 'cloud-dma') return checkoutPath('cloud-dma');
   if (slug === 'hwid-spoofer') return checkoutPath('hwid-spoofer');
   if (slug.includes('skin-changer')) return checkoutPath('skin-changer');
+  if (slug === 'ugc' || slug.includes('/ugc')) return checkoutPath('ugc');
   return checkoutPath('tarkov');
 }
 

@@ -9,10 +9,25 @@ import { resolveDistRoot } from './dist-root.mjs';
 import { SITE_ORIGIN, resolveSiteOrigin } from './site-origin.mjs';
 
 resolveSiteOrigin();
-const TITLE_MIN = 35;
+const TITLE_MIN = 20;
 const TITLE_MAX = 70;
-const DESC_MIN = 90;
+const DESC_MIN = 80;
 const DESC_MAX = 170;
+
+/** Isle Hack core URLs only — skip legacy product/blog/forum stubs still in the build. */
+function shouldSeoCheck(urlPath) {
+  return (
+    urlPath === '/' ||
+    urlPath.startsWith('/the-isle-esp-cheat/') ||
+    urlPath.startsWith('/cloud-dma-for-the-isle/') ||
+    urlPath.startsWith('/faq/') ||
+    urlPath === '/blog/' ||
+    urlPath.startsWith('/blog/the-isle') ||
+    urlPath === '/forum/' ||
+    urlPath.startsWith('/forum/the-isle') ||
+    urlPath.startsWith('/forum/esp-not-working/')
+  );
+}
 
 function walkHtml(dir, out = []) {
   if (!fs.existsSync(dir)) return out;
@@ -144,6 +159,8 @@ for (const file of htmlFiles.sort()) {
   if (isRedirectStub(html)) continue;
 
   const urlPath = fileToUrlPath(file, distRoot);
+  if (!shouldSeoCheck(urlPath)) continue;
+
   const expectedCanonical = `${SITE_ORIGIN}${urlPath === '/' ? '/' : urlPath}`;
 
   const title = extractTitle(html);

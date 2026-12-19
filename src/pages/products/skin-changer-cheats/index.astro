@@ -20,24 +20,24 @@ const img = TARKOV_PRODUCT_IMAGES;
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   robots="noindex, follow"
-  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Browse Tarkov products' }}
-  buyAriaLabel="Buy Skin Changer"
+  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Browse primary product' }}
+  buyAriaLabel="Buy cosmetic listing"
   shots={[
-    { src: img.gameplayMenu.src, alt: 'Skin changer product banner showing the cosmetic tool.' },
-    { src: img.menuWeapon.src, alt: 'Skin changer interface displaying weapon skins.' },
-    { src: img.menuVisuals.src, alt: 'Character cosmetic selection interface.' },
+    { src: img.gameplayMenu.src, alt: img.gameplayMenu.alt },
+    { src: img.menuWeapon.src, alt: img.menuWeapon.alt },
+    { src: img.menuVisuals.src, alt: img.menuVisuals.alt },
   ]}
   jsonLd={[
     productSchema({
-      name: 'Skin Changer Cheats',
+      name: 'Cosmetic tool listing',
       description: fm.description,
       url: path,
       offerPagePath: path,
       image: SEO_MEDIA.heroPoster,
       sku: 'skin-changer-cheats',
       offers: [
-        { name: 'Monthly', price: '35', priceCurrency: 'USD', url: path },
-        { name: 'Lifetime', price: '150', priceCurrency: 'USD', url: path },
+        { name: 'Monthly', price: '9.99', priceCurrency: 'USD', url: path },
+        { name: 'Lifetime', price: '29.99', priceCurrency: 'USD', url: path },
       ],
     }),
     breadcrumbSchema(crumbs),

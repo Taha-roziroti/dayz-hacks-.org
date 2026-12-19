@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
 import raw from '../../../content/pages/blog/tarkov-raids-vs-arena.md?raw';
-import { DESTINY_PRODUCT_IMAGES, SEO_MEDIA } from '../../config/media';
+import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../config/media';
 import { articleSchema, breadcrumbSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
@@ -11,7 +11,7 @@ const published = '2026-12-17';
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Blog', path: '/blog/' },
-  { name: 'Tarkov Raids vs Arena', path },
+  { name: 'Mode access notes', path },
 ];
 ---
 
@@ -25,23 +25,14 @@ const crumbs = [
   columns={2}
   hideBuy={true}
   shots={[
-    {
-      src: DESTINY_PRODUCT_IMAGES.gameplayEsp.src,
-      alt: 'Escape from Tarkov main raid gameplay.',
-    },
-    {
-      src: DESTINY_PRODUCT_IMAGES.heroArt.src,
-      alt: 'Tarkov raids product page showing the raid product heading.',
-    },
-    {
-      src: DESTINY_PRODUCT_IMAGES.gameplayScope.src,
-      alt: 'Tarkov Arena gameplay image.',
-    },
+    { src: TARKOV_PRODUCT_IMAGES.heroArt.src, alt: TARKOV_PRODUCT_IMAGES.heroArt.alt },
+    { src: TARKOV_PRODUCT_IMAGES.menuVisuals.src, alt: TARKOV_PRODUCT_IMAGES.menuVisuals.alt },
+    { src: TARKOV_PRODUCT_IMAGES.menuWorld.src, alt: TARKOV_PRODUCT_IMAGES.menuWorld.alt },
   ]}
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'Tarkov Raids vs Arena',
+      headline: 'Mode access notes',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

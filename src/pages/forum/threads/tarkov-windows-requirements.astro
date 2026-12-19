@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../../components/ExactContentPage.astro';
 import raw from '../../../../content/pages/forum/tarkov-windows-requirements.md?raw';
-import { DESTINY_PRODUCT_IMAGES, SEO_MEDIA } from '../../../config/media';
+import { ISLE_SHOTS, SEO_MEDIA } from '../../../config/media';
 import { breadcrumbSchema, discussionForumPostingSchema } from '../../../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../../../lib/exactPageContent';
 
@@ -11,7 +11,7 @@ const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Forum', path: '/forum/' },
-  { name: 'Windows requirements', path },
+  { name: 'OS requirements', path },
 ];
 ---
 
@@ -21,22 +21,13 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[
-    {
-      src: DESTINY_PRODUCT_IMAGES.menuMisc.src,
-      alt: 'Tarkov Windows requirements discussion.',
-    },
-    {
-      src: DESTINY_PRODUCT_IMAGES.menuWorld.src,
-      alt: 'Windows security settings illustration showing HVCI and Core Isolation.',
-    },
-  ]}
+  shots={[ISLE_SHOTS.menuMiscKeys]}
   jsonLd={[
     discussionForumPostingSchema({
-      name: 'Tarkov Cheats Windows 11 Requirements',
+      name: 'Thread: OS requirements | Site Shell',
       text: article.leadText || fm.description,
       url: path,
-      author: 'Tarkov Hacks Community',
+      author: 'Site Shell Community',
       comments: 0,
     }),
     breadcrumbSchema(crumbs),

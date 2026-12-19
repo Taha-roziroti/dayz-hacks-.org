@@ -50,20 +50,13 @@ const spooferCheckout = checkoutForSlug('hwid-spoofer');
         }
       </ul>
 
-      <BuyNowButton
-        href={checkoutHref}
-        rel={AFFILIATE_REL}
-        label="Buy Now"
-        size="lg"
-        class="w-full"
-        data-checkout-buy
-      />
+      <BuyNowButton choose label="Buy Now" size="lg" class="w-full" data-plan="chooser" />
 
       {
         showDmaSpooferRow && (
           <div class="space-y-3 border-t border-border pt-4">
             <p class="text-xs font-medium uppercase tracking-wider text-muted-foreground">Add-ons</p>
-            <Button as="a" href={cloudCheckout} rel={AFFILIATE_REL} variant="outline" size="sm" class="w-full justify-between rounded-xl">
+            <Button as="button" type="button" data-checkout-choose data-plan="chooser" variant="outline" size="sm" class="w-full justify-between rounded-xl">
               <span class="truncate">Buy Cloud DMA</span>
               <Icon name="compareCloudBackup" size={17} />
             </Button>

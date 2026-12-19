@@ -7,12 +7,12 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'Tarkov Hacks',
-    domain: 'tarkov-hacks.org',
-    title: 'Tarkov Cheat Provider | Tarkov Hacks',
+    name: 'Isle Hack',
+    domain: 'isle-hack.com',
+    title: 'The Isle Hacks | Isle Hack',
     description:
-      'Explore Escape from Tarkov product features, related tools, detailed guides and community discussions at Tarkov Hacks.',
-    brandMarkAlt: 'Tarkov Hacks',
+      'Explore The Isle hacks, product details, ESP features and guides covering Evrima, setup and Cloud DMA.',
+    brandMarkAlt: 'The Isle',
   },
   forum: {
     eyebrow: 'Forum',
@@ -21,9 +21,8 @@ export const en: Translations = {
     viewAll: 'Browse all forums',
   },
   nav: [
-    { href: '/products/escape-from-tarkov-cheats/', label: 'Tarkov Cheats' },
-    { href: '/products/cloud-dma/', label: 'Cloud DMA' },
-    { href: '/products/hwid-spoofer/', label: 'HWID Spoofer' },
+    { href: '/the-isle-esp-cheat/', label: 'The Isle ESP' },
+    { href: '/cloud-dma-for-the-isle/', label: 'Cloud DMA' },
     { href: '/blog/', label: 'Guides' },
     { href: '/forum/', label: 'Forum' },
   ],
@@ -517,7 +516,7 @@ export const en: Translations = {
         title: 'Before checkout',
         desc: 'Questions about plans or the Cloud DMA add-on.',
         linkLabel: 'Open product chooser',
-        href: PRIMARY_CHECKOUT_PATH,
+        href: '#',
       },
       {
         icon: 'navFaq',
@@ -557,7 +556,7 @@ export const en: Translations = {
       {
         num: '04',
         q: 'Where do monthly and lifetime plans show?',
-        a: 'Published comparison is $35 for 30 days or $150 lifetime. Confirm totals on merchant checkout.',
+        a: 'Placeholder comparison is $9.99 for 30 days or $29.99 lifetime. Confirm totals on merchant checkout.',
       },
       {
         num: '05',
@@ -582,14 +581,14 @@ export const en: Translations = {
     ],
   },
   footer: {
-    tagline: 'Tarkov Hacks: Escape from Tarkov product details, guides, and community discussions.',
+    tagline: 'Site Shell: neutral placeholder copy with production layout and checkout wiring.',
     explore: 'Explore',
     exploreLinks: [
-      { href: '/products/escape-from-tarkov-cheats/', label: 'Tarkov cheats', ariaLabel: 'Escape from Tarkov cheats' },
-      { href: '/products/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Cloud DMA product page' },
-      { href: '/products/hwid-spoofer/', label: 'HWID Spoofer', ariaLabel: 'HWID spoofer product page' },
-      { href: '/blog/', label: 'Guides', ariaLabel: 'Tarkov cheat guides' },
-      { href: '/forum/', label: 'Forum', ariaLabel: 'Tarkov community forum' },
+      { href: '/products/escape-from-tarkov-cheats/', label: 'Product Alpha', ariaLabel: 'Primary product listing' },
+      { href: '/products/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Hardware listing' },
+      { href: '/products/hwid-spoofer/', label: 'HWID Spoofer', ariaLabel: 'Utility listing' },
+      { href: '/blog/', label: 'Guides', ariaLabel: 'Guides hub' },
+      { href: '/forum/', label: 'Forum', ariaLabel: 'Community forum' },
     ],
     support: 'Support',
     legal: 'Legal',

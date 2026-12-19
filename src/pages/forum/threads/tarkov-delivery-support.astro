@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../../components/ExactContentPage.astro';
 import raw from '../../../../content/pages/forum/tarkov-delivery-support.md?raw';
-import { DESTINY_PRODUCT_IMAGES, SEO_MEDIA } from '../../../config/media';
+import { ISLE_SHOTS, SEO_MEDIA } from '../../../config/media';
 import { breadcrumbSchema, discussionForumPostingSchema } from '../../../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../../../lib/exactPageContent';
 
@@ -11,7 +11,7 @@ const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Forum', path: '/forum/' },
-  { name: 'Delivery support', path },
+  { name: 'Delivery and support', path },
 ];
 ---
 
@@ -21,22 +21,13 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[
-    {
-      src: DESTINY_PRODUCT_IMAGES.heroArt.src,
-      alt: 'Tarkov product delivery discussion interface.',
-    },
-    {
-      src: DESTINY_PRODUCT_IMAGES.menuVisuals.src,
-      alt: 'Escape from Tarkov product support topic thumbnail.',
-    },
-  ]}
+  shots={[ISLE_SHOTS.menuWorld]}
   jsonLd={[
     discussionForumPostingSchema({
-      name: 'Tarkov Cheat Delivery and Product Support',
+      name: 'Thread: Delivery & support | Site Shell',
       text: article.leadText || fm.description,
       url: path,
-      author: 'Tarkov Hacks Community',
+      author: 'Site Shell Community',
       comments: 0,
     }),
     breadcrumbSchema(crumbs),

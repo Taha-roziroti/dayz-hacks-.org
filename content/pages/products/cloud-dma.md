@@ -1,66 +1,68 @@
 ---
-title: "Cloud DMA for Tarkov | Hyper-V Setup"
-description: "Explore Cloud DMA for Tarkov, its single-PC Hyper-V setup, system requirements and lifetime access."
+title: "Hardware path | Demo Listing"
+description: "Placeholder hardware-oriented product page with sample requirements text."
 slug: "/products/cloud-dma/"
 ---
 
-<!--
-PRIMARY KEYWORD: Cloud DMA for Tarkov
-SECONDARY KEYWORDS: Tarkov Cloud DMA, single-PC Cloud DMA, Hyper-V Cloud DMA
--->
+# Hardware path listing
 
-# Cloud DMA for Tarkov
+This is placeholder copy for **Hardware path**. The page keeps the same layout, galleries, and checkout behavior as the production shell.
 
-Cloud DMA is a Windows-based infrastructure product built around a single gaming PC and Hyper-V. The supplied product uses an installer to provision a virtual environment on the same machine and complete activation through an encrypted service link.
+## Module group A
 
-The product page lists lifetime access for $50.
+Sample bullets stand in for a feature list.
 
-## The single-PC Cloud DMA setup
+- Control alpha
+- Control beta
+- Control gamma
+- Control delta
 
-The Cloud DMA product uses a Hyper-V-based virtual environment on one Windows PC.
+## Module group B
 
-Its setup uses CPU virtualization through Intel VT-x or AMD-V, enabled in the system firmware. The published requirements also include the ability to enable the Hyper-V role during guided setup.
+Another block of neutral options.
 
-Windows Pro, Enterprise and Education editions are recommended in the product requirements.
+- Toggle one
+- Toggle two
+- Toggle three
+- Toggle four
 
-## Windows and system requirements
+## Module group C
 
-The published system requirements include:
+Short notes that preserve reading rhythm on long pages.
 
-- Windows 10 or Windows 11, 64-bit
-- HVCI enabled
-- Core Isolation enabled
-- TPM enabled
-- Secure Boot enabled
-- CPU virtualization enabled in firmware
-- At least 8 GB of system RAM
-- 16 GB of RAM recommended
-- Stable broadband internet
+- Filter preset A
+- Filter preset B
+- Distance slider
+- Color theme slot
 
-The Hyper-V role is part of the setup information supplied with the product.
+## Access plans
 
-## Hyper-V and Cloud DMA
+**Monthly**
 
-Hyper-V provides the virtual environment used by the Cloud DMA setup.
-
-The product description explains that its installer provisions this environment on the Windows PC. Activation then takes place through an encrypted service link.
-
-## Lifetime access
-
-The Cloud DMA product lists one access option.
+- Period: 30 days
+- Price: $9.99
 
 **Lifetime**
 
-- Access period: Unlimited
-- Price: $50
+- Period: Unlimited
+- Price: $29.99
 
-The product describes this as lifetime access to the Cloud DMA stack.
+Both plans share the same placeholder feature list.
+
+## Questions
+
+**What is this page?**
+
+A design template product listing with neutral text and images.
+
+**Does checkout still work?**
+
+Yes. Buy buttons use the same on-site checkout paths.
 
 ## Image alt-text suggestions
-<!--
-1. Cloud DMA product interface.
-2. Hyper-V Cloud DMA setup illustration showing a single Windows PC.
-3. Cloud DMA product walkthrough visual.
--->
 
-[Get Cloud DMA lifetime access](AFFILIATE_LINK_PLACEHOLDER)
+1. Placeholder screenshot — panel one.
+2. Placeholder screenshot — panel two.
+3. Placeholder screenshot — panel three.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

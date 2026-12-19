@@ -19,22 +19,22 @@ const img = TARKOV_PRODUCT_IMAGES;
   crumbs={crumbs}
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
-  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }}
-  buyAriaLabel="Buy Cloud DMA"
+  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Open primary product' }}
+  buyAriaLabel="Buy hardware listing"
   shots={[
-    { src: img.gameplayMenu.src, alt: 'Cloud DMA product interface.' },
-    { src: img.heroArt.src, alt: 'Hyper-V Cloud DMA setup illustration showing a single Windows PC.' },
-    { src: img.menuMisc.src, alt: 'Cloud DMA product walkthrough visual.' },
+    { src: img.gameplayMenu.src, alt: img.gameplayMenu.alt },
+    { src: img.heroArt.src, alt: img.heroArt.alt },
+    { src: img.menuMisc.src, alt: img.menuMisc.alt },
   ]}
   jsonLd={[
     productSchema({
-      name: 'Cloud DMA for Tarkov',
+      name: 'Hardware path listing',
       description: fm.description,
       url: path,
       offerPagePath: path,
       image: SEO_MEDIA.heroPoster,
       sku: 'cloud-dma',
-      offers: [{ name: 'Lifetime', price: '50', priceCurrency: 'USD', url: path }],
+      offers: [{ name: 'Lifetime', price: '29.99', priceCurrency: 'USD', url: path }],
     }),
     breadcrumbSchema(crumbs),
   ]}

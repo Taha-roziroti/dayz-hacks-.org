@@ -9,111 +9,94 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Tarkov Cheat Provider | Tarkov Hacks',
+    title: 'Demo Catalog | Site Shell',
     description:
-      'Explore Escape from Tarkov product features, related tools, detailed guides and community discussions at Tarkov Hacks.',
+      'Placeholder homepage for the site shell: product hubs, guides, forum links, and checkout wiring.',
   },
   '/products/escape-from-tarkov-cheats/': {
-    title: 'Escape from Tarkov Cheats | ESP & Aimbot',
+    title: 'Product Alpha | Demo Listing',
     description:
-      'Explore Escape from Tarkov aimbot controls, visual features, gameplay options and monthly or lifetime access.',
+      'Placeholder primary product page with sample modules, plans, and checkout CTA.',
   },
   '/products/hwid-spoofer/': {
-    title: 'Escape from Tarkov HWID Spoofer | HWID Tool',
-    description:
-      'Explore the HWID spoofer, included cleaner, supported anti-cheat categories and available access plans.',
+    title: 'Utility Tool | Demo Listing',
+    description: 'Placeholder utility product page with sample options and access plans.',
   },
   '/products/cloud-dma/': {
-    title: 'Cloud DMA for Tarkov | Hyper-V Setup',
-    description:
-      'Explore Cloud DMA for Tarkov, its single-PC Hyper-V setup, system requirements and lifetime access.',
+    title: 'Hardware path | Demo Listing',
+    description: 'Placeholder hardware-oriented product page with sample requirements text.',
   },
   '/products/skin-changer-cheats/': {
-    title: 'Skin Changer Cheats | Cosmetic Tool',
-    description:
-      "Explore the skin changer's cosmetic options, weapon skins, character outfits and available access plans.",
+    title: 'Cosmetic tool | Demo Listing',
+    description: 'Placeholder cosmetic product page with sample feature bullets.',
   },
   '/products/game-accounts/': {
-    title: 'Game Accounts | Ranked, Leveled & Starter',
-    description:
-      'Explore ready-made game accounts, account categories and the available monthly and lifetime options.',
+    title: 'Accounts listing | Demo',
+    description: 'Placeholder accounts product page with sample categories and plans.',
   },
   '/blog/': {
-    title: 'Tarkov Cheat Guides & Feature Explanations',
-    description:
-      'Read Tarkov feature guides covering ESP, radar, Cloud DMA, game modes and product settings.',
+    title: 'Guides hub | Site Shell',
+    description: 'Placeholder guides index with article listings.',
   },
   '/blog/what-is-tarkov-esp/': {
-    title: 'What Is Tarkov ESP? Player & Loot Features',
-    description:
-      'Learn what Tarkov ESP refers to and explore the player, Scav, quest and loot categories listed on the product page.',
+    title: 'Guide: Overlay basics | Site Shell',
+    description: 'Placeholder article about overlay terminology.',
   },
   '/blog/tarkov-esp-vs-radar/': {
-    title: 'Tarkov ESP vs Radar: Feature Comparison',
-    description:
-      'Explore the ESP and radar terms listed in the Tarkov visual options and see where each appears in the feature information.',
+    title: 'Guide: Overlay vs radar | Site Shell',
+    description: 'Placeholder comparison article.',
   },
   '/blog/what-is-cloud-dma/': {
-    title: 'What Is Cloud DMA? Hyper-V Explained',
-    description:
-      'Learn about Cloud DMA, its Hyper-V virtual environment and the setup terminology used by the supplied product.',
+    title: 'Guide: Remote hardware | Site Shell',
+    description: 'Placeholder hardware explainer.',
   },
   '/blog/tarkov-raids-vs-arena/': {
-    title: 'Tarkov Raids vs Arena: Product Access Explained',
-    description:
-      'Read about the raid-only scope of the supplied Tarkov product and its separate Arena key.',
+    title: 'Guide: Mode access | Site Shell',
+    description: 'Placeholder article on access scopes.',
   },
   '/blog/tarkov-cheat-features-explained/': {
-    title: 'Tarkov Cheat Features Explained | Settings Guide',
-    description:
-      'Explore Tarkov gameplay settings, movement options, weapon controls and configuration features listed by the supplier.',
+    title: 'Guide: Settings tour | Site Shell',
+    description: 'Placeholder walkthrough of settings groups.',
   },
   '/forum/': {
-    title: 'Tarkov Cheats Forum | Questions & Discussions',
-    description:
-      'Browse Tarkov discussions about product features, game compatibility, Cloud DMA and system requirements.',
+    title: 'Community forum | Site Shell',
+    description: 'Placeholder forum hub listing discussions.',
   },
   '/forum/threads/tarkov-raid-vs-arena-key/': {
-    title: 'Can Tarkov Raid Keys Be Used in Arena?',
-    description:
-      'Join the discussion about Tarkov raid product access, Arena keys and game compatibility questions.',
+    title: 'Thread: Mode keys | Site Shell',
+    description: 'Placeholder thread about access keys.',
   },
   '/forum/threads/cloud-dma-single-pc/': {
-    title: 'Does Cloud DMA Need a Second PC?',
-    description:
-      'Discuss Cloud DMA setup questions, Hyper-V terminology and Windows system requirements.',
+    title: 'Thread: Single machine setup | Site Shell',
+    description: 'Placeholder thread about hardware setup.',
   },
   '/forum/threads/tarkov-windows-requirements/': {
-    title: 'Tarkov Cheats Windows 11 Requirements',
-    description:
-      'Discuss Windows requirements, HVCI, Core Isolation, TPM and Secure Boot settings listed for Tarkov.',
+    title: 'Thread: OS requirements | Site Shell',
+    description: 'Placeholder thread about OS settings.',
   },
   '/forum/threads/tarkov-delivery-support/': {
-    title: 'Tarkov Cheat Delivery and Product Support',
-    description:
-      'Discuss Tarkov product delivery, loader access and common product support questions.',
+    title: 'Thread: Delivery & support | Site Shell',
+    description: 'Placeholder thread about delivery.',
   },
   '/support/': {
-    title: 'Tarkov Hacks Support',
-    description: 'Get help with Tarkov product checkout questions, Cloud DMA setup notes, and where to open a merchant support ticket.',
+    title: 'Support | Site Shell',
+    description: 'Placeholder support hub for checkout and setup questions.',
   },
   '/about/': {
-    title: 'About Tarkov Hacks',
-    description:
-      'Learn what Tarkov Hacks covers, from Escape from Tarkov product information to feature guides and community discussions.',
+    title: 'About | Site Shell',
+    description: 'Placeholder about page describing the neutral site shell and checkout flow.',
   },
   '/terms/': {
-    title: 'Terms of Use | Tarkov Hacks',
-    description: 'Terms for using tarkov-hacks.org guides and checkout links. Refunds and licenses follow the merchant terms shown at payment.',
+    title: 'Terms of Use | Site Shell',
+    description: 'Placeholder terms for using this demo site and checkout links.',
   },
   '/privacy/': {
-    title: 'Privacy Policy | Tarkov Hacks',
-    description: 'How cookies and analytics may be used on tarkov-hacks.org, and how to ask a question about your data.',
+    title: 'Privacy Policy | Site Shell',
+    description: 'Placeholder privacy policy for cookies and analytics on this demo site.',
   },
   '/faq/': {
-    title: 'Tarkov Hacks FAQ | Product Questions',
-    description:
-      'Find answers about Tarkov product features, access plans, system settings and related gaming products.',
+    title: 'FAQ | Site Shell',
+    description: 'Placeholder frequently asked questions for the demo catalog and checkout flow.',
   },
 };
 

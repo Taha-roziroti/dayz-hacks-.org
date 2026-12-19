@@ -10,6 +10,7 @@ export const CHECKOUT_URLS = {
   'cloud-dma': affiliateLinks.cloudDMA,
   'hwid-spoofer': affiliateLinks.hwidSpoofer,
   'skin-changer': affiliateLinks.skinChanger,
+  ugc: affiliateLinks.ugc,
 };
 
 export const CHECKOUT_PATH_REDIRECTS = new Map([
@@ -17,6 +18,8 @@ export const CHECKOUT_PATH_REDIRECTS = new Map([
   ['/go/tarkov/', CHECKOUT_URLS.tarkov],
   ['/go/escape-from-tarkov-cheats', CHECKOUT_URLS.tarkov],
   ['/go/escape-from-tarkov-cheats/', CHECKOUT_URLS.tarkov],
+  ['/go/the-isle-esp-cheat', CHECKOUT_URLS.tarkov],
+  ['/go/the-isle-esp-cheat/', CHECKOUT_URLS.tarkov],
   ['/go/destiny', CHECKOUT_URLS.tarkov],
   ['/go/destiny/', CHECKOUT_URLS.tarkov],
   ['/go/destiny-2', CHECKOUT_URLS.tarkov],
@@ -31,10 +34,16 @@ export const CHECKOUT_PATH_REDIRECTS = new Map([
   ['/go/store/', CHECKOUT_URLS.tarkov],
   ['/go/cloud-dma', CHECKOUT_URLS['cloud-dma']],
   ['/go/cloud-dma/', CHECKOUT_URLS['cloud-dma']],
+  ['/go/cloud-dma-for-the-isle', CHECKOUT_URLS['cloud-dma']],
+  ['/go/cloud-dma-for-the-isle/', CHECKOUT_URLS['cloud-dma']],
   ['/go/hwid-spoofer', CHECKOUT_URLS['hwid-spoofer']],
   ['/go/hwid-spoofer/', CHECKOUT_URLS['hwid-spoofer']],
   ['/go/skin-changer-cheats', CHECKOUT_URLS['skin-changer']],
   ['/go/skin-changer-cheats/', CHECKOUT_URLS['skin-changer']],
+  ['/go/skin-changer', CHECKOUT_URLS['skin-changer']],
+  ['/go/skin-changer/', CHECKOUT_URLS['skin-changer']],
+  ['/go/ugc', CHECKOUT_URLS.ugc],
+  ['/go/ugc/', CHECKOUT_URLS.ugc],
 ]);
 
 export const LEGACY_PRODUCT_REDIRECTS = new Map([

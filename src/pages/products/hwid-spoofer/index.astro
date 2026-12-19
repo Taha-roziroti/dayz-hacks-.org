@@ -19,24 +19,24 @@ const img = TARKOV_PRODUCT_IMAGES;
   crumbs={crumbs}
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
-  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }}
-  buyAriaLabel="Buy HWID Spoofer"
+  secondaryCta={{ href: '/products/escape-from-tarkov-cheats/', label: 'Open primary product' }}
+  buyAriaLabel="Buy utility listing"
   shots={[
-    { src: img.gameplayMenu.src, alt: 'HWID spoofer product interface.' },
-    { src: img.menuMisc.src, alt: 'Hardware spoofer cleaner interface.' },
-    { src: img.espRadar.src, alt: 'HWID spoofer supported anti-cheat category list.' },
+    { src: img.gameplayMenu.src, alt: img.gameplayMenu.alt },
+    { src: img.menuMisc.src, alt: img.menuMisc.alt },
+    { src: img.espRadar.src, alt: img.espRadar.alt },
   ]}
   jsonLd={[
     productSchema({
-      name: 'Escape from Tarkov HWID Spoofer',
+      name: 'Utility tool listing',
       description: fm.description,
       url: path,
       offerPagePath: path,
       image: SEO_MEDIA.heroPoster,
       sku: 'hwid-spoofer',
       offers: [
-        { name: 'Monthly', price: '50', priceCurrency: 'USD', url: path },
-        { name: 'Lifetime', price: '150', priceCurrency: 'USD', url: path },
+        { name: 'Monthly', price: '9.99', priceCurrency: 'USD', url: path },
+        { name: 'Lifetime', price: '29.99', priceCurrency: 'USD', url: path },
       ],
     }),
     breadcrumbSchema(crumbs),

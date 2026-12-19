@@ -5,13 +5,14 @@ import { checkoutPath } from '../config/checkout';
 /** Marker in authored markdown; replaced at render with the page product checkout path. */
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
-type AffiliateProduct = 'tarkov' | 'cloud-dma' | 'hwid-spoofer' | 'skin-changer';
+type AffiliateProduct = 'tarkov' | 'cloud-dma' | 'hwid-spoofer' | 'skin-changer' | 'ugc';
 
 function affiliateProductForSlug(slug: string): AffiliateProduct {
   const normalized = slug.trim() || '/';
-  if (normalized.includes('cloud-dma')) return 'cloud-dma';
+  if (normalized.includes('cloud-dma-for-the-isle') || normalized.includes('cloud-dma')) return 'cloud-dma';
   if (normalized.includes('hwid')) return 'hwid-spoofer';
   if (normalized.includes('skin-changer')) return 'skin-changer';
+  if (normalized.includes('ugc')) return 'ugc';
   return 'tarkov';
 }
 
@@ -30,6 +31,7 @@ export function resolveMerchantAffiliateHrefForSlug(slug: string): string {
   if (product === 'cloud-dma') return affiliateLinks.cloudDMA;
   if (product === 'hwid-spoofer') return affiliateLinks.hwidSpoofer;
   if (product === 'skin-changer') return affiliateLinks.skinChanger;
+  if (product === 'ugc') return affiliateLinks.ugc;
   return affiliateLinks.tarkov;
 }
 
@@ -75,6 +77,7 @@ export function articleMarkdownOnly(raw: string): string {
         /\n#{2,3}\s*Image alt-text suggestions\s*(?:\n(?:-\s+"[^"]+"\s*)+)?(?=\n#{1,3}\s|\n\[|$)/i,
         '\n',
       )
+      .replace(/\nIMAGE ALT TEXT:\s*\n(?:-\s+.+\s*)+(?=\s*$|\n#{1,3}\s)/im, '\n')
       .replace(/\n{3,}/g, '\n\n')
       .trim() + '\n'
   );
@@ -83,6 +86,11 @@ export function articleMarkdownOnly(raw: string): string {
 /** Extract suggested image alts from the supplied markdown (not shown on-page). */
 export function extractImageAltSuggestions(raw: string): string[] {
   const body = stripFrontmatter(raw);
+  const imageAltBlock = body.match(/IMAGE ALT TEXT:\s*\n([\s\S]*?)(?=\n#{1,3}\s|$)/i);
+  if (imageAltBlock) {
+    const bullets = [...(imageAltBlock[1] ?? '').matchAll(/^-\s+(.+)$/gm)].map((m) => m[1]!.trim());
+    if (bullets.length) return bullets;
+  }
   const match = body.match(/#{2,3}\s*Image alt-text suggestions\s*\n([\s\S]*?)(?=\n#{1,3}\s|\n\[|$)/i);
   if (!match) return [];
   const section = match[1] ?? '';

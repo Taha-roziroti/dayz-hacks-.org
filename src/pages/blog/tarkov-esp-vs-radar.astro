@@ -11,7 +11,7 @@ const published = '2026-12-17';
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Blog', path: '/blog/' },
-  { name: 'Tarkov ESP vs Radar', path },
+  { name: 'Overlay vs radar', path },
 ];
 ---
 
@@ -25,23 +25,14 @@ const crumbs = [
   columns={2}
   hideBuy={true}
   shots={[
-    {
-      src: TARKOV_PRODUCT_IMAGES.espRadar.src,
-      alt: 'Tarkov visual options menu showing ESP and radar labels.',
-    },
-    {
-      src: TARKOV_PRODUCT_IMAGES.espRadar.src,
-      alt: 'Escape from Tarkov radar interface.',
-    },
-    {
-      src: TARKOV_PRODUCT_IMAGES.menuVisuals.src,
-      alt: 'Tarkov player ESP configuration interface.',
-    },
+    { src: TARKOV_PRODUCT_IMAGES.heroArt.src, alt: TARKOV_PRODUCT_IMAGES.heroArt.alt },
+    { src: TARKOV_PRODUCT_IMAGES.menuVisuals.src, alt: TARKOV_PRODUCT_IMAGES.menuVisuals.alt },
+    { src: TARKOV_PRODUCT_IMAGES.menuWorld.src, alt: TARKOV_PRODUCT_IMAGES.menuWorld.alt },
   ]}
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'Tarkov ESP vs Radar',
+      headline: 'Overlay vs radar',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

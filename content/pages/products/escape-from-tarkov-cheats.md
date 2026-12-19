@@ -1,105 +1,68 @@
 ---
-title: "Escape from Tarkov Cheats | ESP & Aimbot"
-description: "Explore Escape from Tarkov aimbot controls, visual features, gameplay options and monthly or lifetime access."
+title: "Product Alpha | Demo Listing"
+description: "Placeholder primary product page with sample modules, plans, and checkout CTA."
 slug: "/products/escape-from-tarkov-cheats/"
 ---
 
-<!--
-PRIMARY KEYWORD: Escape from Tarkov cheats
-SECONDARY KEYWORDS: EFT cheats, Tarkov aimbot, Tarkov loot ESP, Tarkov player ESP
--->
+# Product Alpha
 
-# Escape from Tarkov Cheats
+This is placeholder copy for **Product Alpha**. The page keeps the same layout, galleries, and checkout behavior as the production shell.
 
-Escape from Tarkov cheats with player ESP, loot ESP, aimbot controls and additional gameplay options are listed on this product page. The product is for main Tarkov raids and has a separate key from Arena.
+## Module group A
 
-You get a range of options covering aim controls, visual settings, world information and miscellaneous gameplay settings. Here's what's included in the published feature list.
+Sample bullets stand in for a feature list.
 
-## Aimbot controls and targeting
+- Control alpha
+- Control beta
+- Control gamma
+- Control delta
 
-The Tarkov aimbot includes individual controls for aim activation and targeting.
+## Module group B
 
-The listed options include:
+Another block of neutral options.
 
-- Enable Aim and Aim Key
-- Draw Crosshair and Crosshair Color
-- Draw Aim FOV, Dynamic FOV and FOV Color
-- FOV Value and Max Aimbot Distance
-- Target Selection and Teammates
-- Add Teammate Bind and Only Visible
-- Smart Bone and Smart Bone List
-- Priority Modification and Force Bone
-- Prediction, Target Lock and Show Target
-- Target Color and Bullet Tracers
+- Toggle one
+- Toggle two
+- Toggle three
+- Toggle four
 
-You also get settings for Instant Hit and Bone Trembling. These options appear in the product's aimbot configuration.
+## Module group C
 
-## Visual settings
+Short notes that preserve reading rhythm on long pages.
 
-The visual options include player information, character details and on-screen indicators.
+- Filter preset A
+- Filter preset B
+- Distance slider
+- Color theme slot
 
-The feature list includes Box, Chams, Skeleton, Nickname, Distance, Weapon, Health and Health Gradient. Quest Mark and Visible Check are also listed.
-
-The product includes options for displaying visual information alongside the listed player, boss, bot, Scav and quest categories.
-
-## World visual settings
-
-The world visual section covers loot information and category controls.
-
-Loot ESP has settings for Draw Distance, Draw Price, Minimal Price, custom loot coloring and loot filtering. Search and Loot Presets are also included in the list.
-
-The listed loot categories include Military, Technical, Medical, Valuable and Common. Containers, Woodcrate, Stash, Dead Body, Computer and Corpse also appear in the product information.
-
-## Gameplay options
-
-The miscellaneous section contains a range of gameplay settings.
-
-These include No Recoil, No Sway, Instant ADS, Instant Reload, Instant Switch and Fast Load-Unload Mags.
-
-The list also includes Infinite Stamina, High Jump, Height Multiplier, No Inertia, Thermal Vision, Thirdperson, Zoom and Free Camera.
-
-You also get the Config System, with Save, Load, Import and Export options.
-
-## Monthly and lifetime access
-
-The product has two listed access options.
+## Access plans
 
 **Monthly**
 
-- Access period: 31 days
-- Price: $35
+- Period: 30 days
+- Price: $9.99
 
 **Lifetime**
 
-- Access period: Unlimited
-- Price: $150
+- Period: Unlimited
+- Price: $29.99
 
-Both plans have the same listed features.
+Both plans share the same placeholder feature list.
 
-## Frequently asked product questions
+## Questions
 
-**Which game does this product cover?**
+**What is this page?**
 
-The product is listed for Escape from Tarkov main raids.
+A design template product listing with neutral text and images.
 
-**Does the product have a separate Arena key?**
+**Does checkout still work?**
 
-Yes. The main Tarkov raid product and Arena use separate keys.
-
-**Is Cloud DMA optional?**
-
-Yes. Cloud DMA is optional for this Tarkov product.
-
-**What are the available access periods?**
-
-You can choose 31-day monthly access or unlimited lifetime access.
+Yes. Buy buttons use the same on-site checkout paths.
 
 ## Image alt-text suggestions
-<!--
-1. Escape from Tarkov aimbot configuration interface.
-2. Tarkov player ESP interface showing character information.
-3. Escape from Tarkov loot ESP interface showing item categories.
-4. Tarkov gameplay menu displaying aimbot settings.
--->
 
-[Get Escape from Tarkov cheats](AFFILIATE_LINK_PLACEHOLDER)
+1. Placeholder screenshot — panel one.
+2. Placeholder screenshot — panel two.
+3. Placeholder screenshot — panel three.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

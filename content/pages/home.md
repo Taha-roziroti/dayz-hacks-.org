@@ -1,52 +1,37 @@
 ---
-title: "Tarkov Cheat Provider | Tarkov Hacks"
-description: "Explore Escape from Tarkov product features, related tools, detailed guides and community discussions at Tarkov Hacks."
+title: "The Isle Hacks | Isle Hack"
+description: "Explore The Isle hacks, product details, ESP features and guides covering Evrima, setup and Cloud DMA."
 slug: "/"
+seo_title: "The Isle Hacks | Isle Hack"
+primary_keyword: "The Isle hacks"
 ---
 
-<!--
-PRIMARY KEYWORD: Tarkov cheat provider
-SECONDARY KEYWORDS: Tarkov cheat shop, Tarkov hack site, Tarkov cheat store
--->
+# The Isle Hacks
 
-# Tarkov Hacks
+Isle Hack is a straight reference for **The Isle hacks**: what's on the supplier listing, how ESP is grouped in the menu, and where Cloud DMA fits if you need the full stack.
 
-Tarkov Hacks covers Escape from Tarkov cheats, product features and related gaming tools. The site brings the main Tarkov product, feature explanations and community discussions together in one place.
+We stick to published specs—no invented stats, no hype.
 
-The main product covers regular Tarkov raids, with player ESP, loot ESP, aimbot options and a range of additional in-game features. You can read through the individual features, check the available access options and explore the related product pages.
+## What's on the main listing
 
-## Tarkov cheats and the main product
+Player, NPC, and animal ESP sit under Visual Options. Crosshair, Fullbright, custom menu keys, and similar toggles live in the misc section.
 
-The Escape from Tarkov product includes aimbot controls, visual options, world visual settings and miscellaneous gameplay features. The product page lists its monthly and lifetime access options, along with its feature information.
+Access is split two ways: **Monthly** (31 days, $35) or **Lifetime** ($150).
 
-See the full [Tarkov raid product](/products/escape-from-tarkov-cheats/) for the feature list and available plans.
+[See the full feature breakdown](/the-isle-esp-cheat/).
 
-## Other products in the catalogue
+## Cloud DMA in plain terms
 
-Tarkov Hacks also has separate pages for related gaming products.
+The Isle listing calls out Cloud DMA when you want everything wired the way the vendor describes—Hyper-V on one PC, activation through their encrypted link, and the extra services they name on their page.
 
-The [HWID spoofer product](/products/hwid-spoofer/) covers hardware spoofing and its published game compatibility list.
+[Read the Cloud DMA setup details](/cloud-dma-for-the-isle/).
 
-The [Cloud DMA product](/products/cloud-dma/) covers the supplier's single-PC Hyper-V setup and lifetime access option.
+## Guides and the forum
 
-The catalogue also includes a skin changer and game accounts. Each has its own product information and access options.
+Short articles explain ESP labels, the security checklist (HVCI, Core Isolation, TPM, Secure Boot), Evrima-only wording, and how radar is named beside ESP.
 
-## Tarkov cheat guides
+The forum is for setup gripes, patch-day threads, and ban-risk talk—always with the listing open so people can quote real option names.
 
-The guide section covers the terminology used on the Tarkov product page. You'll find articles about player ESP, loot ESP, radar, Cloud DMA and the differences between the main Tarkov raid product and Arena.
+[Browse the Isle Hack article collection](/blog/).
 
-Start with the [Tarkov feature guides](/blog/) to explore the individual topics.
-
-## The Tarkov community
-
-The forum is for conversations about product features, compatibility questions, system requirements and product-related topics.
-
-You can [open the community forum](/forum/) to browse the available discussions.
-
-## Image alt-text suggestions
-<!--
-1. Escape from Tarkov gameplay with player ESP interface.
-2. Tarkov Hacks main product page featuring Escape from Tarkov.
--->
-
-[View the Escape from Tarkov product](AFFILIATE_LINK_PLACEHOLDER)
+[Explore The Isle product details](AFFILIATE_LINK_PLACEHOLDER)

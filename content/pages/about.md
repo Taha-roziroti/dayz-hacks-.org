@@ -1,48 +1,24 @@
 ---
-title: "About Tarkov Hacks"
-description: "Learn what Tarkov Hacks covers, from Escape from Tarkov product information to feature guides and community discussions."
+title: "About | Site Shell"
+description: "Placeholder about page describing the neutral site shell and checkout flow."
 slug: "/about/"
 ---
 
-<!--
-SUPPORTING INFORMATION PAGE
-NO SEPARATE PRIMARY KEYWORD
--->
+# About this shell
 
-# About Tarkov Hacks
+This site is a **layout and functionality demo**. Copy, screenshots, and pricing are intentionally generic.
 
-Tarkov Hacks is a website focused on Escape from Tarkov product information, feature guides and community discussions.
+## What stayed the same
 
-The site brings the supplied Tarkov product details together with separate pages for related gaming tools and supporting product information.
+Routing, responsive layout, buy buttons, checkout chooser, and forum/blog templates.
 
-## Escape from Tarkov product information
+## What changed
 
-The main product section covers the published Escape from Tarkov feature list.
-
-It includes information about aimbot controls, visual settings, world visual settings and miscellaneous gameplay options.
-
-The product page also lists its monthly and lifetime access options.
-
-## Product guides
-
-The blog covers terminology and feature information from the supplied product pages.
-
-Its articles cover player ESP, loot ESP, radar, Cloud DMA, raid product access and individual gameplay settings.
-
-## Community discussions
-
-The forum provides dedicated discussion pages for Tarkov product questions.
-
-Topics include raid and Arena access, Cloud DMA setup, Windows settings and product delivery.
-
-## Related gaming products
-
-The catalogue also contains separate information about the HWID spoofer, Cloud DMA, Skin Changer and Game Accounts products.
-
-Each product has its own page with its published feature information and access options.
+All marketing text and product imagery were replaced with placeholders.
 
 ## Image alt-text suggestions
-<!--
-1. Tarkov Hacks website branding.
-2. Escape from Tarkov product and guide collection.
--->
+
+1. Placeholder brand frame.
+2. Placeholder overview frame.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

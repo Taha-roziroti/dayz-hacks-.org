@@ -1,59 +1,45 @@
 ---
-title: "Tarkov Hacks FAQ | Product Questions"
-description: "Find answers about Tarkov product features, access plans, system settings and related gaming products."
+title: "The Isle Hacks FAQ | Isle Hack"
+description: "Find answers about The Isle product features, access durations, menu languages and Cloud DMA."
 slug: "/faq/"
+seo_title: "The Isle Hacks FAQ | Isle Hack"
+primary_keyword: "None. Supporting page with no separate mapped target."
 ---
 
-<!--
-SUPPORTING FAQ PAGE
-NO SEPARATE PRIMARY KEYWORD
-DO NOT TARGET THE MAIN PRODUCT KEYWORD
--->
+# Isle Hack Frequently Asked Questions
 
-# Frequently Asked Questions
+Quick answers pulled from the supplier listing—no extra promises.
 
-## What access plans are available for the Tarkov product?
+## Which version of The Isle does the product cover?
 
-The Tarkov product has monthly access for 31 days at $35 and lifetime access for $150.
+Evrima only, per the product page.
 
-## What does the Tarkov product include?
+## What access durations are available?
 
-The published feature list includes aimbot options, visual settings, world visual settings and miscellaneous gameplay options.
+Monthly (31 days) or Lifetime (unlimited duration).
 
-## Which system settings are listed for the Tarkov product?
+## How much are the access options?
 
-The product lists HVCI, Core Isolation, TPM and Secure Boot as enabled settings. It supports Windows 10 and Windows 11.
+$35 monthly, $150 lifetime—numbers shown on the vendor listing.
 
-## Does the Tarkov product have a streamproof option?
+## What languages are available in the menu?
 
-Yes. The product FAQ states that ESP and menus stay off OBS and most capture tools.
+English and Russian.
 
-## Is Cloud DMA optional for the main Tarkov product?
+## Does the product include aim assistance?
 
-Yes. Cloud DMA is optional for the main Tarkov product.
+Yes—aim assistance and aimbot are named in the product description.
 
-## What does the HWID spoofer include?
+## What visual categories appear in the feature list?
 
-The HWID spoofer product includes a Hardware Spoofer and Cleaner.
+Player ESP, NPC ESP, and Animal ESP under Visual Options.
 
-## Which anti-cheat categories appear on the HWID spoofer page?
+## Which additional menu controls are listed?
 
-The page lists Riot Vanguard, Easy Anti-Cheat, BattlEye, Ricochet and other anti-cheat categories.
+Crosshair, Fullbright, Show FPS, Show Resolution, Show Time, Custom Menu Key, and Custom Panic Key in the misc section.
 
-## What does the Cloud DMA product use?
+## Is Cloud DMA part of the product requirements?
 
-The Cloud DMA product uses a Hyper-V-based virtual environment on a Windows PC.
+Yes—Cloud DMA is required for full functionality on the Isle listing.
 
-## What cosmetic categories are listed for Skin Changer?
-
-The product description lists premium weapon skins, character outfits and rare knife variants.
-
-## Which account categories are available?
-
-The Game Accounts page lists ranked, leveled and starter account categories.
-
-## Image alt-text suggestions
-<!--
-1. Tarkov Hacks FAQ page header.
-2. Escape from Tarkov product feature FAQ illustration.
--->
+Need the long form? See [verified Isle ESP specs](/the-isle-esp-cheat/) and the [Cloud DMA setup and pricing page](/cloud-dma-for-the-isle/). Player chatter lives in the [Isle Hack community hub](/forum/).

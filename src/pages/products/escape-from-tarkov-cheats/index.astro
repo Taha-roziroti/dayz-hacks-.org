@@ -9,29 +9,19 @@ const path = '/products/escape-from-tarkov-cheats/';
 const fm = parseExactFrontmatter(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Escape from Tarkov Cheats', path },
+  { name: 'Product Alpha', path },
 ];
 const img = TARKOV_PRODUCT_IMAGES;
 const faqs = [
   {
     num: '01',
-    q: 'Which game does this product cover?',
-    a: 'The product is listed for Escape from Tarkov main raids.',
+    q: 'What is this page?',
+    a: 'A design template product listing with neutral text and images.',
   },
   {
     num: '02',
-    q: 'Does the product have a separate Arena key?',
-    a: 'Yes. The main Tarkov raid product and Arena use separate keys.',
-  },
-  {
-    num: '03',
-    q: 'Is Cloud DMA optional?',
-    a: 'Yes. Cloud DMA is optional for this Tarkov product.',
-  },
-  {
-    num: '04',
-    q: 'What are the available access periods?',
-    a: 'You can choose 31-day monthly access or unlimited lifetime access.',
+    q: 'Does checkout still work?',
+    a: 'Yes. Buy buttons use the same on-site checkout paths.',
   },
 ];
 ---
@@ -41,26 +31,26 @@ const faqs = [
   crumbs={crumbs}
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
-  secondaryCta={{ href: '/products/cloud-dma/', label: 'Open Cloud DMA product' }}
-  buyAriaLabel="Buy Escape from Tarkov cheats"
+  secondaryCta={{ href: '/products/cloud-dma/', label: 'Open hardware listing' }}
+  buyAriaLabel="Buy primary product"
   shots={[
     { src: img.heroArt.src, alt: img.heroArt.alt },
-    { src: img.menuAimbot.src, alt: 'Escape from Tarkov aimbot configuration interface.' },
-    { src: img.menuVisuals.src, alt: 'Tarkov player ESP interface showing character information.' },
-    { src: img.menuWorld.src, alt: 'Escape from Tarkov loot ESP interface showing item categories.' },
-    { src: img.menuWeapon.src, alt: 'Tarkov gameplay menu displaying aimbot settings.' },
+    { src: img.menuAimbot.src, alt: img.menuAimbot.alt },
+    { src: img.menuVisuals.src, alt: img.menuVisuals.alt },
+    { src: img.menuWorld.src, alt: img.menuWorld.alt },
+    { src: img.menuWeapon.src, alt: img.menuWeapon.alt },
   ]}
   jsonLd={[
     productSchema({
-      name: 'Escape from Tarkov Cheats',
+      name: 'Product Alpha',
       description: fm.description,
       url: path,
       offerPagePath: path,
       image: SEO_MEDIA.heroPoster,
       sku: 'escape-from-tarkov-cheats',
       offers: [
-        { name: 'Monthly', price: '35', priceCurrency: 'USD', url: path },
-        { name: 'Lifetime', price: '150', priceCurrency: 'USD', url: path },
+        { name: 'Monthly', price: '9.99', priceCurrency: 'USD', url: path },
+        { name: 'Lifetime', price: '29.99', priceCurrency: 'USD', url: path },
       ],
     }),
     faqPageSchema(faqs),

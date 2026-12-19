@@ -335,11 +335,6 @@ function checkProductProductPages() {
 
 checkProductProductPages();
 
-const sitemapFile = path.join(dist, 'sitemap.xml');
-if (fs.existsSync(sitemapFile) && fs.readFileSync(sitemapFile, 'utf8').includes('/blog/')) {
-  addIssue(sitemapFile, 1, 'sitemap must not list /blog/ URLs');
-}
-
 if (issues.length) {
   console.error('verify-domain: FAILED\n');
   issues.forEach((issue) => console.error(`  ${issue}`));

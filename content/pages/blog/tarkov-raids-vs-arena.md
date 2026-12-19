@@ -1,45 +1,30 @@
 ---
-title: "Tarkov Raids vs Arena: Product Access Explained"
-description: "Read about the raid-only scope of the supplied Tarkov product and its separate Arena key."
+title: "Guide: Mode access | Site Shell"
+description: "Placeholder article on access scopes."
 slug: "/blog/tarkov-raids-vs-arena/"
 ---
 
-<!--
-PRIMARY KEYWORD: Tarkov raids vs Arena
-SECONDARY KEYWORDS: Tarkov raid product, Arena compatibility, Tarkov raid-only product
--->
+# Mode access notes
 
-# Tarkov Raids vs Arena
+Placeholder guide text. Section headings and gallery slots match the live template.
 
-The supplied Escape from Tarkov product covers main Tarkov raids. Arena uses a separate key.
+## Overview
 
-That distinction is stated directly in the product information, which describes the main product as raid-only.
+Lorem-style paragraph one explains a concept in neutral language.
 
-## The main Tarkov raid product
+## Details
 
-The Escape from Tarkov product page covers the regular raid product.
+- Point one
+- Point two
+- Point three
 
-Its feature information includes aimbot settings, visual options, world visual settings and miscellaneous gameplay options.
+## Summary
 
-The product page also lists monthly access for 31 days and unlimited lifetime access.
-
-## Arena product access
-
-Arena is listed separately from the main Tarkov raid product.
-
-The supplier describes the two as separate key arrangements. The main product page specifically identifies its access as being for main Tarkov raids.
-
-## Product information to review
-
-The product page contains the feature list and access details for the raid product.
-
-You can read the [Tarkov product information](/products/escape-from-tarkov-cheats/) for the published settings and access options.
+Closing paragraph with a link to the [primary product](/products/escape-from-tarkov-cheats/).
 
 ## Image alt-text suggestions
-<!--
-1. Escape from Tarkov main raid gameplay.
-2. Tarkov raids product page showing the raid product heading.
-3. Tarkov Arena gameplay image.
--->
 
-[Read the Tarkov product access details](/products/escape-from-tarkov-cheats/)
+1. Placeholder guide figure A.
+2. Placeholder guide figure B.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

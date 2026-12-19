@@ -1,60 +1,30 @@
 ---
-title: "Tarkov Cheat Features Explained | Settings Guide"
-description: "Explore Tarkov gameplay settings, movement options, weapon controls and configuration features listed by the supplier."
+title: "Guide: Settings tour | Site Shell"
+description: "Placeholder walkthrough of settings groups."
 slug: "/blog/tarkov-cheat-features-explained/"
 ---
 
-<!--
-PRIMARY KEYWORD: Tarkov cheat features explained
-SECONDARY KEYWORDS: EFT cheat features, Tarkov ESP features, Tarkov loot features
--->
+# Settings tour
 
-# Tarkov Cheat Features Explained
+Placeholder guide text. Section headings and gallery slots match the live template.
 
-The supplied Escape from Tarkov product lists several settings under its Misc Options section.
+## Overview
 
-These entries cover movement, weapon handling, interaction settings, camera options and configuration controls.
+Lorem-style paragraph one explains a concept in neutral language.
 
-## Movement and character settings
+## Details
 
-The listed movement and character settings include:
+- Point one
+- Point two
+- Point three
 
-- Infinite Stamina
-- High Jump
-- Height Multiplier
-- No Inertia
-- Instant Pose Change
-- Thirdperson
-- Thirdperson Bind
-- Thirdperson Length
+## Summary
 
-The feature list also includes Zoom and Free Camera.
-
-## Weapon and interaction settings
-
-The product lists No Recoil, No Sway and Instant ADS under Misc Options.
-
-Other listed settings include No Malfunctions, Instant Reload, Instant Switch and Fast Load-Unload Mags.
-
-The interaction settings include Unlock Modification Table, Loot Through Walls, Extend Reach and Reach Distance.
-
-## Additional settings
-
-The product's miscellaneous feature list also includes No Pickup Delay, No Container Open Delay, No Visor and Thermal Vision.
-
-These names are part of the supplied feature information.
-
-## Configuration system
-
-The Tarkov product includes a Config System.
-
-Its listed options are Save, Load, Import and Export. These are the configuration actions named in the product description.
+Closing paragraph with a link to the [primary product](/products/escape-from-tarkov-cheats/).
 
 ## Image alt-text suggestions
-<!--
-1. Tarkov miscellaneous gameplay options menu.
-2. Escape from Tarkov configuration system interface.
-3. Tarkov weapon and movement settings menu.
--->
 
-[Explore the full Escape from Tarkov feature list](/products/escape-from-tarkov-cheats/)
+1. Placeholder guide figure A.
+2. Placeholder guide figure B.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

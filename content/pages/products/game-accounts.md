@@ -1,56 +1,68 @@
 ---
-title: "Game Accounts | Ranked, Leveled & Starter"
-description: "Explore ready-made game accounts, account categories and the available monthly and lifetime options."
+title: "Accounts listing | Demo"
+description: "Placeholder accounts product page with sample categories and plans."
 slug: "/products/game-accounts/"
 ---
 
-<!--
-NOINDEX, FOLLOW
-SUPPORTING CATALOGUE PAGE
-NO TARKOV-SPECIFIC ACCOUNT INVENTORY CLAIM
--->
+# Accounts listing
 
-# Game Accounts
+This is placeholder copy for **Accounts**. The page keeps the same layout, galleries, and checkout behavior as the production shell.
 
-The Game Accounts product lists ready-made accounts in ranked, leveled and starter categories.
+## Module group A
 
-The supplied product page describes an account selection and checkout process followed by credential handoff.
+Sample bullets stand in for a feature list.
 
-## Account categories
+- Control alpha
+- Control beta
+- Control gamma
+- Control delta
 
-The available account categories include:
+## Module group B
 
-- Ranked accounts
-- Leveled accounts
-- Starter accounts
+Another block of neutral options.
 
-The product page describes stock as rotating across these categories.
+- Toggle one
+- Toggle two
+- Toggle three
+- Toggle four
 
-## Credential handoff
+## Module group C
 
-The product description covers checkout followed by a secure credential handoff.
+Short notes that preserve reading rhythm on long pages.
 
-The published product information also includes support for getting started after the handoff.
+- Filter preset A
+- Filter preset B
+- Distance slider
+- Color theme slot
 
-## Access options
-
-The page lists two access options.
+## Access plans
 
 **Monthly**
 
-- Access period: 30 days
-- Price: $35
+- Period: 30 days
+- Price: $9.99
 
 **Lifetime**
 
-- Access period: One-time lifetime access
-- Price: $150
+- Period: Unlimited
+- Price: $29.99
+
+Both plans share the same placeholder feature list.
+
+## Questions
+
+**What is this page?**
+
+A design template product listing with neutral text and images.
+
+**Does checkout still work?**
+
+Yes. Buy buttons use the same on-site checkout paths.
 
 ## Image alt-text suggestions
-<!--
-1. Game Accounts product banner.
-2. Ready-made ranked game account listing.
-3. Game account category selection interface.
--->
 
-[Browse available game account options](AFFILIATE_LINK_PLACEHOLDER)
+1. Placeholder screenshot — panel one.
+2. Placeholder screenshot — panel two.
+3. Placeholder screenshot — panel three.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

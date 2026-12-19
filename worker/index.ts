@@ -6,10 +6,12 @@ interface Env {
   GA_MEASUREMENT_ID?: string;
 }
 
-const PRODUCTION_HOST = 'tarkov-hacks.org';
+const PRODUCTION_HOST = 'isle-hack.com';
 
 /** Prior clone hostnames only. */
 const LEGACY_ALIAS_HOSTS = new Set([
+  'www.isle-hack.com',
+  'tarkov-hacks.org',
   'www.tarkov-hacks.org',
   'destiny-cheats.com',
   'www.destiny-cheats.com',

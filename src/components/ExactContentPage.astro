@@ -35,6 +35,7 @@ interface Props {
   /** Optional robots override (e.g. noindex, follow). */
   robots?: string;
   /** When true, hero Buy opens the three-product chooser (homepage / general CTAs). */
+  /** @default true — all buy actions open the five-product chooser */
   chooseCheckout?: boolean;
   secondaryCta?: { href: string; label: string };
   buyLabel?: string;
@@ -53,7 +54,7 @@ const {
   articlePublishedTime,
   articleModifiedTime,
   robots,
-  chooseCheckout = false,
+  chooseCheckout = true,
   secondaryCta,
   buyLabel = 'Buy now',
   buyAriaLabel,
@@ -75,19 +76,19 @@ const shareUrl = canonicalUrl(pageSlug.endsWith('/') || pageSlug === '/' ? pageS
 const resolvedSecondary =
   secondaryCta ??
   (fm.slug.includes('cloud-dma')
-    ? { href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }
+    ? { href: '/the-isle-esp-cheat/', label: 'Isle ESP feature list' }
     : fm.slug.includes('hwid')
-      ? { href: '/products/escape-from-tarkov-cheats/', label: 'Open Tarkov raid product' }
-      : { href: '/products/cloud-dma/', label: 'Open Cloud DMA product' });
+      ? { href: '/the-isle-esp-cheat/', label: 'Isle ESP feature list' }
+      : { href: '/cloud-dma-for-the-isle/', label: 'Cloud DMA requirements' });
 const resolvedBuyAria =
   buyAriaLabel ??
   (checkoutPlan === 'cloud-dma'
-    ? 'Buy Cloud DMA'
+    ? 'Buy hardware listing'
     : checkoutPlan === 'hwid-spoofer'
-      ? 'Buy HWID Spoofer'
+      ? 'Buy utility listing'
       : checkoutPlan === 'skin-changer'
-        ? 'Buy Skin Changer'
-        : 'Buy Escape from Tarkov cheats');
+        ? 'Buy cosmetic listing'
+        : 'Buy primary product');
 
 const galleryShots = shots.map((shot, i) => ({
   src: shot.src,
@@ -97,7 +98,9 @@ const galleryShots = shots.map((shot, i) => ({
 const heroShot = galleryShots[0];
 const inlineShots = galleryShots.slice(1);
 
-const affiliateAttrs = `href="${checkoutHref}" rel="${AFFILIATE_REL}" data-checkout-buy data-plan="${checkoutPlan}"`;
+const affiliateAttrs = chooseCheckout
+  ? `href="#" data-checkout-choose data-plan="chooser"`
+  : `href="${checkoutHref}" rel="${AFFILIATE_REL}" data-checkout-buy data-plan="${checkoutPlan}"`;
 
 const leadHtml = article.leadHtml.replaceAll(
   `href="${AFFILIATE_LINK_PLACEHOLDER}"`,

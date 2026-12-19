@@ -1,47 +1,30 @@
 ---
-title: "Tarkov ESP vs Radar: Feature Comparison"
-description: "Explore the ESP and radar terms listed in the Tarkov visual options and see where each appears in the feature information."
+title: "Guide: Overlay vs radar | Site Shell"
+description: "Placeholder comparison article."
 slug: "/blog/tarkov-esp-vs-radar/"
 ---
 
-<!--
-PRIMARY KEYWORD: Tarkov ESP vs radar
-SECONDARY KEYWORDS: Tarkov radar vs ESP, difference between ESP and radar, EFT radar
--->
+# Overlay vs radar
 
-# Tarkov ESP vs Radar
+Placeholder guide text. Section headings and gallery slots match the live template.
 
-ESP and radar are both named in the Escape from Tarkov product's visual feature information.
+## Overview
 
-The feature list places Radar under Visual Options. Player ESP, Boss ESP, Bot ESP, Scav ESP and Quest ESP appear in the same section.
+Lorem-style paragraph one explains a concept in neutral language.
 
-## ESP in the Tarkov feature list
+## Details
 
-The product lists Player ESP and several other visual categories.
+- Point one
+- Point two
+- Point three
 
-Its visual settings include Box, Chams, Skeleton, Nickname, Distance, Weapon, Health and Health Gradient.
+## Summary
 
-These are the specific ESP-related labels presented on the supplied product page.
-
-## Where radar appears
-
-Radar has its own entry in the Visual Options list.
-
-It's listed alongside the other visual settings, including player categories, distance indicators and character information.
-
-## Checking feature names
-
-When reading a Tarkov feature list, check the actual names used by the product.
-
-The supplied page lists Player ESP, Boss ESP, Bot ESP, Scav ESP, Quest ESP and Radar. These names give you the published feature categories to review.
-
-The page also includes a separate World Visual Options section for loot-related features.
+Closing paragraph with a link to the [primary product](/products/escape-from-tarkov-cheats/).
 
 ## Image alt-text suggestions
-<!--
-1. Tarkov visual options menu showing ESP and radar labels.
-2. Escape from Tarkov radar interface.
-3. Tarkov player ESP configuration interface.
--->
 
-[Review the Tarkov visual and radar options](/products/escape-from-tarkov-cheats/)
+1. Placeholder guide figure A.
+2. Placeholder guide figure B.
+
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

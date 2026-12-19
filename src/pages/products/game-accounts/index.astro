@@ -23,21 +23,21 @@ const img = TARKOV_PRODUCT_IMAGES;
   secondaryCta={{ href: '/products/skin-changer-cheats/', label: 'Open Skin Changer' }}
   buyAriaLabel="Browse game account options"
   shots={[
-    { src: img.gameplayMenu.src, alt: 'Game Accounts product banner.' },
-    { src: img.raidWarehouse.src, alt: 'Ready-made ranked game account listing.' },
-    { src: img.menuWorld.src, alt: 'Game account category selection interface.' },
+    { src: img.gameplayMenu.src, alt: img.gameplayMenu.alt },
+    { src: img.raidWarehouse.src, alt: img.raidWarehouse.alt },
+    { src: img.menuWorld.src, alt: img.menuWorld.alt },
   ]}
   jsonLd={[
     productSchema({
-      name: 'Game Accounts',
+      name: 'Accounts listing',
       description: fm.description,
       url: path,
       offerPagePath: path,
       image: SEO_MEDIA.heroPoster,
       sku: 'game-accounts',
       offers: [
-        { name: 'Monthly', price: '35', priceCurrency: 'USD', url: path },
-        { name: 'Lifetime', price: '150', priceCurrency: 'USD', url: path },
+        { name: 'Monthly', price: '9.99', priceCurrency: 'USD', url: path },
+        { name: 'Lifetime', price: '29.99', priceCurrency: 'USD', url: path },
       ],
     }),
     breadcrumbSchema(crumbs),

@@ -96,15 +96,15 @@ export function pageTitle(keyword: string, suffixSite = t.site.domain): string {
 /** Product detail `<title>` — authored strings per slug (legacy routes redirect). */
 export function productPageTitle(product: Pick<ProductPage, 'title' | 'kind' | 'slug'>): string {
   if (product.slug === 'escape-from-tarkov-cheats' || product.slug === 'modules') {
-    return 'Escape from Tarkov Cheats | ESP & Aimbot';
+    return 'Product Alpha | Demo Listing';
   }
   if (product.slug === 'cloud-dma') {
-    return 'Cloud DMA for Tarkov | Hyper-V Setup';
+    return 'Hardware path | Demo Listing';
   }
   if (product.slug === 'hwid-spoofer') {
-    return 'Escape from Tarkov HWID Spoofer | HWID Tool';
+    return 'Utility Tool | Demo Listing';
   }
-  const phrase = `${product.title} | tarkov-hacks.org`;
+  const phrase = `${product.title} | Site Shell`;
   return phrase.length >= 50 && phrase.length <= 60 ? phrase : phrase.slice(0, 60);
 }
 
