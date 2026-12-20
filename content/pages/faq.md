@@ -1,45 +1,25 @@
 ---
-title: "The Isle Hacks FAQ | Isle Hack"
-description: "Find answers about The Isle product features, access durations, menu languages and Cloud DMA."
+title: "FAQ | PUBG Hacks placeholder"
+description: "Placeholder frequently asked questions for PUBG listings and checkout."
 slug: "/faq/"
-seo_title: "The Isle Hacks FAQ | Isle Hack"
-primary_keyword: "None. Supporting page with no separate mapped target."
 ---
 
-# Isle Hack Frequently Asked Questions
+# Frequently asked questions
 
-Quick answers pulled from the supplier listing—no extra promises.
+Placeholder PUBG FAQ — replace before launch.
 
-## Which version of The Isle does the product cover?
+## Checkout
 
-Evrima only, per the product page.
+**Do buy buttons work?**
 
-## What access durations are available?
+Yes. They use the same on-site checkout flow.
 
-Monthly (31 days) or Lifetime (unlimited duration).
+**Are prices final?**
 
-## How much are the access options?
+No. Amounts are placeholders.
 
-$35 monthly, $150 lifetime—numbers shown on the vendor listing.
+## Image alt-text suggestions
 
-## What languages are available in the menu?
+1. PUBG placeholder FAQ header (replace before launch).
 
-English and Russian.
-
-## Does the product include aim assistance?
-
-Yes—aim assistance and aimbot are named in the product description.
-
-## What visual categories appear in the feature list?
-
-Player ESP, NPC ESP, and Animal ESP under Visual Options.
-
-## Which additional menu controls are listed?
-
-Crosshair, Fullbright, Show FPS, Show Resolution, Show Time, Custom Menu Key, and Custom Panic Key in the misc section.
-
-## Is Cloud DMA part of the product requirements?
-
-Yes—Cloud DMA is required for full functionality on the Isle listing.
-
-Need the long form? See [verified Isle ESP specs](/the-isle-esp-cheat/) and the [Cloud DMA setup and pricing page](/cloud-dma-for-the-isle/). Player chatter lives in the [Isle Hack community hub](/forum/).
+[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

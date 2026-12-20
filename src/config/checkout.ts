@@ -5,12 +5,12 @@ export const CHECKOUT = CHECKOUT_URLS;
 export type CheckoutProduct = keyof typeof CHECKOUT;
 
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  tarkov: 'the-isle-esp-cheat',
-  destiny: 'the-isle-esp-cheat',
-  fragpunk: 'the-isle-esp-cheat',
-  bodycam: 'the-isle-esp-cheat',
-  'call-of-duty': 'the-isle-esp-cheat',
-  'cloud-dma': 'cloud-dma-for-the-isle',
+  tarkov: 'pubg-mobile-cheats',
+  destiny: 'pubg-mobile-cheats',
+  fragpunk: 'pubg-mobile-cheats',
+  bodycam: 'pubg-mobile-cheats',
+  'call-of-duty': 'pubg-mobile-cheats',
+  'cloud-dma': 'cloud-dma',
   'hwid-spoofer': 'hwid-spoofer',
   'skin-changer': 'skin-changer',
   ugc: 'ugc',

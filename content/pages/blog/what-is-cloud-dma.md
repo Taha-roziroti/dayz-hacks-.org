@@ -1,30 +1,30 @@
 ---
-title: "Guide: Remote hardware | Site Shell"
-description: "Placeholder hardware explainer."
+title: "What is Cloud DMA? | Placeholder"
+description: "Placeholder PUBG article: What is Cloud DMA?."
 slug: "/blog/what-is-cloud-dma/"
 ---
 
-# Remote hardware path
+# What is Cloud DMA?
 
-Placeholder guide text. Section headings and gallery slots match the live template.
+Placeholder PUBG guide. Replace sections and images when final copy is ready.
 
 ## Overview
 
-Lorem-style paragraph one explains a concept in neutral language.
+Neutral placeholder paragraph for a PUBG-related topic.
 
 ## Details
 
-- Point one
-- Point two
-- Point three
+- Placeholder point one
+- Placeholder point two
+- Placeholder point three
 
 ## Summary
 
-Closing paragraph with a link to the [primary product](/products/escape-from-tarkov-cheats/).
+See the [primary PUBG product](/pubg-esp-cheat/) for the main listing.
 
 ## Image alt-text suggestions
 
-1. Placeholder guide figure A.
-2. Placeholder guide figure B.
+1. PUBG placeholder guide figure A (replace before launch).
+2. PUBG placeholder guide figure B (replace before launch).
 
 [Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

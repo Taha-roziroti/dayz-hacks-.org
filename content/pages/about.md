@@ -1,24 +1,30 @@
 ---
-title: "About | Site Shell"
-description: "Placeholder about page describing the neutral site shell and checkout flow."
+title: "About | PUBG Hacks placeholder"
+description: "Placeholder about page for the PUBG site shell."
 slug: "/about/"
 ---
 
-# About this shell
+# About this site
 
-This site is a **layout and functionality demo**. Copy, screenshots, and pricing are intentionally generic.
+Placeholder PUBG guide. Replace sections and images when final copy is ready.
 
-## What stayed the same
+## Overview
 
-Routing, responsive layout, buy buttons, checkout chooser, and forum/blog templates.
+Neutral placeholder paragraph for a PUBG-related topic.
 
-## What changed
+## Details
 
-All marketing text and product imagery were replaced with placeholders.
+- Placeholder point one
+- Placeholder point two
+- Placeholder point three
+
+## Summary
+
+See the [primary PUBG product](/pubg-esp-cheat/) for the main listing.
 
 ## Image alt-text suggestions
 
-1. Placeholder brand frame.
-2. Placeholder overview frame.
+1. PUBG placeholder guide figure A (replace before launch).
+2. PUBG placeholder guide figure B (replace before launch).
 
 [Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

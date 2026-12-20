@@ -1,32 +1,43 @@
 ---
-title: "The Isle Hack Guides | ESP, Evrima & Setup"
-description: "Browse practical guides to The Isle ESP, Evrima compatibility, setup checks and feature comparisons. Start with the guide you need."
+title: "PUBG Hacks Guides | Tutorials & Explanations"
+description: "Read PUBG hacks guides covering PUBG Mobile features, ESP, aimbot terminology, emulator compatibility, and official anti-cheat information."
 slug: "/blog/"
 ---
 
-# The Isle Hack Guides
+# PUBG hacks guides
 
-Practical, US English guides for people comparing **The Isle hack** tools on **Evrima**. Each article explains terminology or pre-launch checks—then links to the [The Isle ESP cheat](/the-isle-esp-cheat/) for the verified feature list.
+Articles below explain terminology, compatibility, and policy context for the [PUBG Mobile listing](/pubg-mobile-cheats/) and [Cloud DMA](/cloud-dma/) setup.
 
-## The Isle ESP Explained
+## PUBG Mobile feature guides
 
-**[What Is ESP in The Isle?](/blog/what-is-the-isle-esp/)** — Plain-language definitions for player, dinosaur, and world overlays, plus how ESP differs from radar-style displays.
+### [What Is PUBG Mobile ESP?](/blog/what-is-pubg-mobile-esp/)
 
-## Setup and PC Requirements
+Player and item overlay terms used in the product description.
 
-**[The Isle ESP Setup Guide](/blog/the-isle-esp-setup/)** — A checklist for Evrima branch, Windows builds, security settings, and Cloud DMA planning before you follow vendor setup steps.
+### [What Is a PUBG Mobile Aimbot?](/blog/what-is-pubg-mobile-aimbot/)
 
-## Evrima Compatibility Guides
+How aim-related settings are grouped in the listing.
 
-**[The Isle Evrima Cheat Compatibility](/blog/the-isle-evrima-compatibility/)** — What “Evrima-only” means, what to recheck after updates, and how Cloud DMA fits the listing.
+## Compatibility information
 
-## ESP and Radar Comparisons
+### [PUBG Mobile emulator compatibility](/blog/pubg-mobile-emulator-compatibility/)
 
-**[The Isle ESP vs Radar](/blog/the-isle-esp-vs-radar/)** — Compare on-screen overlays with radar distance controls using only published menu groupings.
+Emulator support and Windows requirements published with the product.
 
-[View the main The Isle ESP product](/the-isle-esp-cheat/) · [Cloud DMA requirements](/cloud-dma-for-the-isle/) · [The Isle hack forum](/forum/)
+### [PUBG Mobile vs PUBG PC cheats](/blog/pubg-mobile-vs-pubg-pc-cheats/)
 
-## Image alt-text suggestions
+Why mobile emulator software is not interchangeable with native PC clients.
 
-1. The Isle hack guide illustration showing night-time ESP overlays in Evrima.
-2. The Isle hack guide illustration showing aimbot and menu key configuration panels.
+## Account security and anti-cheat information
+
+### [Can PUBG Mobile cheats get you banned?](/blog/can-pubg-mobile-cheats-get-you-banned/)
+
+Official rules on unauthorized third-party software.
+
+### [PUBG anti-cheat updates](/blog/pubg-anti-cheat-updates/)
+
+Sourced notes on Krafton enforcement announcements.
+
+## Related product information
+
+Feature lists, access durations, and setup requirements live on the product pages linked in the introduction above.

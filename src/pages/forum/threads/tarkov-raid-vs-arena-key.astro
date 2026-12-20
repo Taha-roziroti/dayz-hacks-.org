@@ -1,35 +1,4 @@
----
-import ExactContentPage from '../../../components/ExactContentPage.astro';
-import raw from '../../../../content/pages/forum/tarkov-raid-vs-arena-key.md?raw';
-import { ISLE_SHOTS, SEO_MEDIA } from '../../../config/media';
-import { breadcrumbSchema, discussionForumPostingSchema } from '../../../utils/schema';
-import { parseExactFrontmatter, parseExactArticle } from '../../../lib/exactPageContent';
-
-const path = '/forum/threads/tarkov-raid-vs-arena-key/';
-const fm = parseExactFrontmatter(raw);
-const article = parseExactArticle(raw);
-const crumbs = [
-  { name: 'Home', path: '/' },
-  { name: 'Forum', path: '/forum/' },
-  { name: 'Mode keys question', path },
-];
+﻿---
+return Astro.redirect('/forum/threads/pubg-access-keys/', 301);
 ---
 
-<ExactContentPage
-  raw={raw}
-  crumbs={crumbs}
-  ogImage={SEO_MEDIA.heroPoster}
-  columns={2}
-  hideBuy={true}
-  shots={[ISLE_SHOTS.tracersA]}
-  jsonLd={[
-    discussionForumPostingSchema({
-      name: 'Thread: Mode keys | Site Shell',
-      text: article.leadText || fm.description,
-      url: path,
-      author: 'Site Shell Community',
-      comments: 0,
-    }),
-    breadcrumbSchema(crumbs),
-  ]}
-/>

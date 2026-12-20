@@ -1,68 +1,48 @@
 ---
-title: "Hardware path | Demo Listing"
-description: "Placeholder hardware-oriented product page with sample requirements text."
+title: "Cloud DMA | PUBG placeholder"
+description: "Placeholder Cloud DMA product page."
 slug: "/products/cloud-dma/"
 ---
 
-# Hardware path listing
+# Cloud DMA (placeholder)
 
-This is placeholder copy for **Hardware path**. The page keeps the same layout, galleries, and checkout behavior as the production shell.
+Placeholder copy for **Cloud DMA** on PUBG. Replace this markdown and gallery images before launch.
 
-## Module group A
+## Feature group A
 
-Sample bullets stand in for a feature list.
+- Placeholder control one
+- Placeholder control two
+- Placeholder control three
+- Placeholder control four
 
-- Control alpha
-- Control beta
-- Control gamma
-- Control delta
+## Feature group B
 
-## Module group B
-
-Another block of neutral options.
-
-- Toggle one
-- Toggle two
-- Toggle three
-- Toggle four
-
-## Module group C
-
-Short notes that preserve reading rhythm on long pages.
-
-- Filter preset A
-- Filter preset B
-- Distance slider
-- Color theme slot
+- Placeholder toggle one
+- Placeholder toggle two
+- Placeholder toggle three
 
 ## Access plans
 
 **Monthly**
 
 - Period: 30 days
-- Price: $9.99
+- Price: $PLACEHOLDER
 
 **Lifetime**
 
 - Period: Unlimited
-- Price: $29.99
-
-Both plans share the same placeholder feature list.
+- Price: $PLACEHOLDER
 
 ## Questions
 
-**What is this page?**
+**Is this final copy?**
 
-A design template product listing with neutral text and images.
-
-**Does checkout still work?**
-
-Yes. Buy buttons use the same on-site checkout paths.
+No. Text, pricing, and screenshots are placeholders for PUBG content.
 
 ## Image alt-text suggestions
 
-1. Placeholder screenshot — panel one.
-2. Placeholder screenshot — panel two.
-3. Placeholder screenshot — panel three.
+1. PUBG placeholder screenshot — hero frame (replace before launch).
+2. PUBG placeholder screenshot — settings panel (replace before launch).
+3. PUBG placeholder screenshot — gameplay overlay (replace before launch).
 
 [Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)

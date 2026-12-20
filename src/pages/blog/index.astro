@@ -1,15 +1,24 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/blog.md?raw';
-import { ISLE_SHOTS, SEO_MEDIA } from '../../config/media';
-import { breadcrumbSchema, collectionPageSchema } from '../../utils/schema';
+import raw from '../../../content/pages/blog/index.md?raw';
+import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
+import { breadcrumbSchema, collectionPageSchema, itemListSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
 const path = '/blog/';
 const fm = parseExactFrontmatter(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Blog', path },
+  { name: 'Guides', path },
+];
+
+const guideLinks = [
+  { name: 'What Is PUBG Mobile ESP?', url: '/blog/what-is-pubg-mobile-esp/' },
+  { name: 'What Is a PUBG Mobile Aimbot?', url: '/blog/what-is-pubg-mobile-aimbot/' },
+  { name: 'PUBG Mobile Emulator Compatibility', url: '/blog/pubg-mobile-emulator-compatibility/' },
+  { name: 'Can PUBG Mobile Cheats Get You Banned?', url: '/blog/can-pubg-mobile-cheats-get-you-banned/' },
+  { name: 'PUBG Mobile vs PUBG PC Cheats', url: '/blog/pubg-mobile-vs-pubg-pc-cheats/' },
+  { name: 'PUBG Anti-Cheat Updates', url: '/blog/pubg-anti-cheat-updates/' },
 ];
 ---
 
@@ -19,13 +28,14 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[ISLE_SHOTS.jungleRadar]}
+  shots={[PUBG_SHOTS.heroCinematic, PUBG_SHOTS.menuVisuals, PUBG_SHOTS.menuAimbot]}
   jsonLd={[
     collectionPageSchema({
       name: fm.title,
       description: fm.description,
       url: path,
     }),
+    itemListSchema(guideLinks),
     breadcrumbSchema(crumbs),
   ]}
 />

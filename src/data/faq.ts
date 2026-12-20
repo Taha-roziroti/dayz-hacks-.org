@@ -44,14 +44,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'safety',
     icon: 'faqBanRisk',
     q: 'Can I lose account access?',
-    a: a('Yes. Platform integrity systems can flag third-party software. You accept that risk when you run Destiny 2 cheats.'),
+    a: a('Yes. Platform integrity systems can flag third-party software. You accept that risk when you run PUBG cheats.'),
   },
   {
     id: 'platforms',
     topic: 'setup',
     icon: 'faqPlatforms',
     q: 'Which platforms are supported?',
-    a: a('Windows 10 or 11 64-bit for the main Destiny 2 package on Steam / Official Client. Confirm HVCI, RAM, and other listed requirements on the overview before you buy.'),
+    a: a('Windows 10 or 11 64-bit for the main PUBG package on Steam / Official Client. Confirm HVCI, RAM, and other listed requirements on the overview before you buy.'),
   },
   {
     id: 'license-move',
@@ -64,14 +64,14 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'products-page',
     topic: 'products',
     icon: 'faqProductsPage',
-    q: 'Where are Destiny 2 features and prices listed?',
-    a: `${link('Destiny 2 package overview', ROUTES.home)} covers the package. Use ${link('monthly and lifetime pricing', ROUTES.pricing)}, ${link('Cloud DMA feature sheet', ROUTES.cloudDma)}, and ${link('Cloud DMA Windows checklist', ROUTES.cloudDmaRequirements)} for cost and setup notes. Checkout opens from Buy now.`,
+    q: 'Where are PUBG features and prices listed?',
+    a: `${link('PUBG package overview', ROUTES.home)} covers the package. Use ${link('monthly and lifetime pricing', ROUTES.pricing)}, ${link('Cloud DMA feature sheet', ROUTES.cloudDma)}, and ${link('Cloud DMA Windows checklist', ROUTES.cloudDmaRequirements)} for cost and setup notes. Checkout opens from Buy now.`,
   },
   {
     id: 'what-is-esp',
     topic: 'esp',
     icon: 'faqWhatIsEsp',
-    q: 'What does Destiny 2 ESP include?',
+    q: 'What does PUBG ESP include?',
     a: `Listed options include boxes, skeletons, head circles, names, health, distance, and weapons. See ${link('ESP options on the hub', ROUTES.home)} for the visual stack.`,
     scopes: ['modules'],
   },
@@ -139,7 +139,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'faqHwidWhen',
     q: 'When do I need an HWID spoofer?',
-    a: `Only if the merchant listing says hardware identity tools are required for your case. It is sold separately from the main Destiny 2 package; see checkout chooser options or ${link('order help desk', ROUTES.support)}.`,
+    a: `Only if the merchant listing says hardware identity tools are required for your case. It is sold separately from the main PUBG package; see checkout chooser options or ${link('order help desk', ROUTES.support)}.`,
     scopes: ['hwid-spoofer'],
   },
   {
@@ -214,7 +214,7 @@ export function getAllFaqs(): SiteFaqItem[] {
 
 export const SITE_FAQ_SECTION_COPY = {
   eyebrow: 'Help center',
-  title: 'FAQ on Destiny 2 plans, features, and checkout',
+  title: 'FAQ on PUBG plans, features, and checkout',
   subtitle:
     'Answers about aimbot, ESP, pricing, Cloud DMA, Windows requirements, and risk before you buy.',
 } as const;

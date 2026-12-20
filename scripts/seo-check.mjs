@@ -14,18 +14,20 @@ const TITLE_MAX = 70;
 const DESC_MIN = 80;
 const DESC_MAX = 170;
 
-/** Isle Hack core URLs only — skip legacy product/blog/forum stubs still in the build. */
+/** PUBG core URLs only — skip legacy product/blog/forum stubs still in the build. */
 function shouldSeoCheck(urlPath) {
   return (
     urlPath === '/' ||
-    urlPath.startsWith('/the-isle-esp-cheat/') ||
-    urlPath.startsWith('/cloud-dma-for-the-isle/') ||
-    urlPath.startsWith('/faq/') ||
+    urlPath.startsWith('/pubg-mobile-cheats/') ||
+    urlPath.startsWith('/cloud-dma/') ||
     urlPath === '/blog/' ||
-    urlPath.startsWith('/blog/the-isle') ||
+    urlPath.startsWith('/blog/what-is-pubg-mobile') ||
+    urlPath.startsWith('/blog/pubg-mobile') ||
+    urlPath.startsWith('/blog/can-pubg-mobile') ||
+    urlPath.startsWith('/blog/pubg-anti-cheat') ||
     urlPath === '/forum/' ||
-    urlPath.startsWith('/forum/the-isle') ||
-    urlPath.startsWith('/forum/esp-not-working/')
+    urlPath.startsWith('/forum/pubg-mobile') ||
+    urlPath.startsWith('/forum/cloud-dma-pubg-mobile')
   );
 }
 

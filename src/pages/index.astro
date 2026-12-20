@@ -1,8 +1,11 @@
 ---
 import ExactContentPage from '../components/ExactContentPage.astro';
 import raw from '../../content/pages/home.md?raw';
-import { ISLE_SHOTS, SEO_MEDIA } from '../config/media';
-import { breadcrumbSchema, organizationSchema, websiteSchema } from '../utils/schema';
+import { PUBG_SHOTS, SEO_MEDIA } from '../config/media';
+import { breadcrumbSchema, collectionPageSchema, organizationSchema, websiteSchema } from '../utils/schema';
+import { parseExactFrontmatter } from '../lib/exactPageContent';
+
+const fm = parseExactFrontmatter(raw);
 
 const crumbs = [{ name: 'Home', path: '/' }];
 ---
@@ -13,8 +16,13 @@ const crumbs = [{ name: 'Home', path: '/' }];
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   chooseCheckout={true}
-  secondaryCta={{ href: '/the-isle-esp-cheat/', label: 'The Isle ESP cheat features' }}
-  buyAriaLabel="Choose a The Isle product to buy"
-  shots={[ISLE_SHOTS.heroCinematic, ISLE_SHOTS.valleyEsp]}
-  jsonLd={[websiteSchema(), organizationSchema(), breadcrumbSchema(crumbs)]}
+  secondaryCta={{ href: '/pubg-mobile-cheats/', label: 'PUBG Mobile cheats' }}
+  buyAriaLabel="Choose a PUBG Mobile product to buy"
+  shots={[PUBG_SHOTS.heroCinematic, PUBG_SHOTS.menuVisuals, PUBG_SHOTS.menuMiscCloud]}
+  jsonLd={[
+    websiteSchema(),
+    organizationSchema(),
+    collectionPageSchema({ name: fm.title, description: fm.description, url: '/' }),
+    breadcrumbSchema(crumbs),
+  ]}
 />

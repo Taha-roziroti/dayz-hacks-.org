@@ -1,37 +1,29 @@
 ---
-title: "The Isle Hacks | Isle Hack"
-description: "Explore The Isle hacks, product details, ESP features and guides covering Evrima, setup and Cloud DMA."
+title: "PUBG Hacks | Product Overview & Guides"
+description: "Browse PUBG hacks, PUBG Mobile product features, Cloud DMA information, and guides covering compatibility and software features."
 slug: "/"
-seo_title: "The Isle Hacks | Isle Hack"
-primary_keyword: "The Isle hacks"
 ---
 
-# The Isle Hacks
+# PUBG hacks
 
-Isle Hack is a straight reference for **The Isle hacks**: what's on the supplier listing, how ESP is grouped in the menu, and where Cloud DMA fits if you need the full stack.
+This site centers on a [PUBG Mobile product listing](/pubg-mobile-cheats/) with player ESP, aimbot, Magic, item and vehicle features, speed, and no recoil, plus emulator and Windows requirements.
 
-We stick to published specs—no invented stats, no hype.
+## PUBG hacks and the PUBG Mobile product
 
-## What's on the main listing
+The listing groups player, item, vehicle, aimbot, Magic, speed, and no recoil features and includes a gameplay showcase.
 
-Player, NPC, and animal ESP sit under Visual Options. Crosshair, Fullbright, custom menu keys, and similar toggles live in the misc section.
+## Cloud DMA information
 
-Access is split two ways: **Monthly** (31 days, $35) or **Lifetime** ($150).
+Cloud DMA is the infrastructure layer: a Hyper-V virtual environment on one gaming PC with activation through an encrypted service link. See [setup and requirements](/cloud-dma/) for Windows 10 and 11 support, CPU virtualization, and memory notes.
 
-[See the full feature breakdown](/the-isle-esp-cheat/).
+## Guides and player discussions
 
-## Cloud DMA in plain terms
+The [guides hub](/blog/) covers feature terminology, emulator compatibility, and anti-cheat policy. The [discussion area](/forum/) hosts product, compatibility, and Cloud DMA questions.
 
-The Isle listing calls out Cloud DMA when you want everything wired the way the vendor describes—Hyper-V on one PC, activation through their encrypted link, and the extra services they name on their page.
+## PUBG Mobile access options
 
-[Read the Cloud DMA setup details](/cloud-dma-for-the-isle/).
+- Monthly access: 31 days, listed at $35.
+- Lifetime access: listed at $150.
+- Cloud DMA lifetime access: listed at $50.
 
-## Guides and the forum
-
-Short articles explain ESP labels, the security checklist (HVCI, Core Isolation, TPM, Secure Boot), Evrima-only wording, and how radar is named beside ESP.
-
-The forum is for setup gripes, patch-day threads, and ban-risk talk—always with the listing open so people can quote real option names.
-
-[Browse the Isle Hack article collection](/blog/).
-
-[Explore The Isle product details](AFFILIATE_LINK_PLACEHOLDER)
+[View PUBG Mobile product options](AFFILIATE_LINK_PLACEHOLDER)

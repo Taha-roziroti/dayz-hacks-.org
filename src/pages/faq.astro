@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../components/ExactContentPage.astro';
 import raw from '../../content/pages/faq.md?raw';
-import { ISLE_SHOTS, SEO_MEDIA } from '../config/media';
+import { PUBG_SHOTS, SEO_MEDIA } from '../config/media';
 import { breadcrumbSchema, faqPageSchema } from '../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../lib/exactPageContent';
 
@@ -26,6 +26,6 @@ const faqs = article.sections.map((section, i) => ({
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[ISLE_SHOTS.menuWorld]}
+  shots={[PUBG_SHOTS.menuExploits]}
   jsonLd={[faqPageSchema(faqs), breadcrumbSchema(crumbs)]}
 />

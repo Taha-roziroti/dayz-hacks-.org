@@ -1,128 +1,137 @@
 /**
- * The Isle product imagery under /images/isle/.
- * Each gallery file is used once site-wide (hero banner + 13 feature captures).
+ * PUBG product imagery under /images/pubg/.
  */
-const isle = '/images/isle';
+const pubg = '/images/pubg';
 
-const heroBanner = `${isle}/hero-banner.webp`;
-const heroPoster = `${isle}/hero-banner-960.webp`;
+const heroBanner = `${pubg}/hero-banner.webp`;
+const heroPoster = `${pubg}/hero-banner-960.webp`;
 
 function shot(name: string, alt: string) {
-  return { src: `${isle}/${name}.webp`, alt } as const;
+  return { src: `${pubg}/${name}.webp`, alt } as const;
 }
 
-export const ISLE_IMAGES = {
+export const PUBG_IMAGES = {
   heroBanner,
-  menuVisuals: `${isle}/menu-visuals.webp`,
-  menuAimbot: `${isle}/menu-aimbot.webp`,
-  menuExploits: `${isle}/menu-exploits.webp`,
-  menuMiscCloud: `${isle}/menu-misc-cloud.webp`,
-  menuWorld: `${isle}/menu-world.webp`,
-  menuMiscKeys: `${isle}/menu-misc-keys.webp`,
-  gameplayTracersA: `${isle}/gameplay-tracers-a.webp`,
-  gameplayTracersB: `${isle}/gameplay-tracers-b.webp`,
-  gameplayNightEsp: `${isle}/gameplay-night-esp.webp`,
-  gameplayEntityOverlay: `${isle}/gameplay-entity-overlay.webp`,
-  gameplayJungleRadar: `${isle}/gameplay-jungle-radar.webp`,
-  gameplayValleyEsp: `${isle}/gameplay-valley-esp.webp`,
-  gameplayCombatShowcase: `${isle}/gameplay-combat-showcase.webp`,
+  menuVisuals: `${pubg}/menu-visuals.webp`,
+  menuAimbot: `${pubg}/menu-aimbot.webp`,
+  menuExploits: `${pubg}/menu-exploits.webp`,
+  menuMiscCloud: `${pubg}/menu-misc-cloud.webp`,
+  menuWorld: `${pubg}/menu-world.webp`,
+  menuMiscKeys: `${pubg}/menu-misc-keys.webp`,
+  gameplayTracersA: `${pubg}/gameplay-tracers-a.webp`,
+  gameplayTracersB: `${pubg}/gameplay-tracers-b.webp`,
+  gameplayNightEsp: `${pubg}/gameplay-night-esp.webp`,
+  gameplayEntityOverlay: `${pubg}/gameplay-entity-overlay.webp`,
+  gameplayJungleRadar: `${pubg}/gameplay-jungle-radar.webp`,
+  gameplayValleyEsp: `${pubg}/gameplay-valley-esp.webp`,
+  gameplayCombatShowcase: `${pubg}/gameplay-combat-showcase.webp`,
 } as const;
 
-export const ISLE_SHOTS = {
-  heroCinematic: shot('hero-banner', 'The Isle Evrima gameplay showing raptors in a dark jungle river scene.'),
-  menuVisuals: shot('menu-visuals', 'The Isle ESP cheat menu showing player, dinosaur and world visual panels.'),
-  menuAimbot: shot('menu-aimbot', 'The Isle ESP cheat menu showing aimbot configuration sections.'),
-  menuExploits: shot('menu-exploits', 'The Isle ESP cheat menu showing growth, movement and combat exploit toggles.'),
+export const PUBG_SHOTS = {
+  heroCinematic: shot(
+    'hero-banner',
+    'PUBG Mobile gameplay showcase with ESP overlays on players and loot.',
+  ),
+  menuVisuals: shot(
+    'menu-visuals',
+    'PUBG Mobile product interface showing Visuals tab with Player ESP, radar, and World loot settings.',
+  ),
+  menuAimbot: shot(
+    'menu-aimbot',
+    'PUBG Mobile product interface showing Aimbot tab with aim settings.',
+  ),
+  menuExploits: shot(
+    'menu-exploits',
+    'PUBG Mobile product interface showing Misc tab with speed, Magic, and Windows security requirements.',
+  ),
   menuMiscCloud: shot(
     'menu-misc-cloud',
-    'Cloud DMA product interface showing connected Cloud DMA and AWS status indicators.',
+    'PUBG Mobile product Misc panel listing HVCI, Core Isolation, TPM, and Secure Boot requirements.',
   ),
-  menuWorld: shot('menu-world', 'The Isle ESP cheat menu showing corpse, loot and world distance settings.'),
-  menuMiscKeys: shot(
-    'menu-misc-keys',
-    'The Isle ESP cheat menu showing menu key, panic key and stream-proof options.',
+  menuWorld: shot(
+    'menu-world',
+    'PUBG Mobile Visuals menu showing World loot ESP, vehicles, and loot distance slider.',
   ),
+  menuMiscKeys: shot('menu-misc-keys', 'PUBG Mobile product interface showing configuration controls.'),
   tracersA: shot(
     'gameplay-tracers-a',
-    'The Isle Evrima gameplay showing player ESP snaplines and distance labels in the jungle.',
+    'PUBG Mobile gameplay with player ESP boxes and distance labels.',
   ),
   tracersB: shot(
     'gameplay-tracers-b',
-    'The Isle Evrima gameplay showing ESP tracer lines toward distant targets in tall grass.',
+    'PUBG Mobile gameplay showcasing ESP lines toward distant targets.',
   ),
-  nightEsp: shot(
-    'gameplay-night-esp',
-    'The Isle ESP cheat showing night-time player boxes and health bars in Evrima gameplay.',
-  ),
+  nightEsp: shot('gameplay-night-esp', 'PUBG Mobile match view with ESP overlays on players.'),
   entityOverlay: shot(
     'gameplay-entity-overlay',
-    'The Isle ESP example showing species, growth and distance indicators over a dinosaur.',
+    'PUBG Mobile gameplay highlight showing player and item ESP overlays.',
   ),
   jungleRadar: shot(
     'gameplay-jungle-radar',
-    'The Isle Evrima gameplay showing radar and ESP labels while positioned near jungle cover.',
+    'PUBG Mobile product interface showing 2D radar and Blue Zone radar options.',
   ),
-  valleyEsp: shot(
-    'gameplay-valley-esp',
-    'The Isle Evrima gameplay showing ESP overlays across an open valley with distant markers.',
-  ),
+  valleyEsp: shot('gameplay-valley-esp', 'PUBG Mobile open terrain view with ESP markers.'),
   combatShowcase: shot(
     'gameplay-combat-showcase',
-    'The Isle Evrima gameplay showing combat ESP highlights during a player encounter.',
+    'PUBG Mobile gameplay showcase demonstrating listed cheat features in match.',
   ),
 } as const;
 
-/** @deprecated Alias for existing imports */
+/** @deprecated Use PUBG_SHOTS — kept for existing page imports. */
+export const ISLE_IMAGES = PUBG_IMAGES;
+/** @deprecated Use PUBG_SHOTS */
+export const ISLE_SHOTS = PUBG_SHOTS;
+
 export const TARKOV_IMAGES = {
   heroRaid: heroBanner,
-  espPlayer: ISLE_IMAGES.gameplayEntityOverlay,
-  espLoot: ISLE_IMAGES.menuWorld,
-  espRadar: ISLE_IMAGES.gameplayJungleRadar,
-  menuAimbot: ISLE_IMAGES.menuAimbot,
-  menuWorld: ISLE_IMAGES.menuWorld,
-  menuWeapon: ISLE_IMAGES.menuMiscKeys,
-  menuMisc: ISLE_IMAGES.menuExploits,
-  gameplayEsp: ISLE_IMAGES.gameplayValleyEsp,
-  gameplayMenu: ISLE_IMAGES.menuVisuals,
-  gameplayScope: ISLE_IMAGES.gameplayNightEsp,
-  raidCorridor: ISLE_IMAGES.gameplayJungleRadar,
-  raidWarehouse: ISLE_IMAGES.gameplayCombatShowcase,
+  espPlayer: PUBG_IMAGES.gameplayEntityOverlay,
+  espLoot: PUBG_IMAGES.menuWorld,
+  espRadar: PUBG_IMAGES.gameplayJungleRadar,
+  menuAimbot: PUBG_IMAGES.menuAimbot,
+  menuWorld: PUBG_IMAGES.menuWorld,
+  menuWeapon: PUBG_IMAGES.menuMiscKeys,
+  menuMisc: PUBG_IMAGES.menuExploits,
+  gameplayEsp: PUBG_IMAGES.gameplayValleyEsp,
+  gameplayMenu: PUBG_IMAGES.menuVisuals,
+  gameplayScope: PUBG_IMAGES.gameplayNightEsp,
+  raidCorridor: PUBG_IMAGES.gameplayJungleRadar,
+  raidWarehouse: PUBG_IMAGES.gameplayCombatShowcase,
 } as const;
 
 export const SEO_MEDIA = {
   heroArt: heroBanner,
   heroPoster,
-  heroOperations: ISLE_IMAGES.gameplayValleyEsp,
-  espTactical: ISLE_IMAGES.gameplayEntityOverlay,
-  aimbotHud: ISLE_IMAGES.menuAimbot,
-  wallhackLayout: ISLE_IMAGES.menuWorld,
-  lootIntel: ISLE_IMAGES.menuWorld,
-  nightRaid: ISLE_IMAGES.gameplayNightEsp,
-  chamsPreview: ISLE_IMAGES.gameplayCombatShowcase,
-  chamsAlt: ISLE_IMAGES.gameplayTracersA,
-  dmaSetup: ISLE_IMAGES.menuMiscCloud,
-  mwTitle6: ISLE_IMAGES.menuVisuals,
-  mwTitle3: ISLE_IMAGES.menuWorld,
-  mwTitle2: ISLE_IMAGES.menuAimbot,
-  mwTitle1: ISLE_IMAGES.menuMiscKeys,
-  gameplayEsp: ISLE_IMAGES.gameplayValleyEsp,
-  gameplayScope: ISLE_IMAGES.gameplayNightEsp,
+  heroOperations: PUBG_IMAGES.gameplayValleyEsp,
+  espTactical: PUBG_IMAGES.gameplayEntityOverlay,
+  aimbotHud: PUBG_IMAGES.menuAimbot,
+  wallhackLayout: PUBG_IMAGES.menuWorld,
+  lootIntel: PUBG_IMAGES.menuWorld,
+  nightRaid: PUBG_IMAGES.gameplayNightEsp,
+  chamsPreview: PUBG_IMAGES.gameplayCombatShowcase,
+  chamsAlt: PUBG_IMAGES.gameplayTracersA,
+  dmaSetup: PUBG_IMAGES.menuMiscCloud,
+  mwTitle6: PUBG_IMAGES.menuVisuals,
+  mwTitle3: PUBG_IMAGES.menuWorld,
+  mwTitle2: PUBG_IMAGES.menuAimbot,
+  mwTitle1: PUBG_IMAGES.menuMiscKeys,
+  gameplayEsp: PUBG_IMAGES.gameplayValleyEsp,
+  gameplayScope: PUBG_IMAGES.gameplayNightEsp,
 } as const;
 
 export const TARKOV_PRODUCT_IMAGES = {
-  heroArt: ISLE_SHOTS.heroCinematic,
-  menuVisuals: ISLE_SHOTS.menuVisuals,
-  menuWorld: ISLE_SHOTS.menuWorld,
-  menuAimbot: ISLE_SHOTS.menuAimbot,
-  menuMisc: ISLE_SHOTS.menuExploits,
-  menuWeapon: ISLE_SHOTS.menuMiscKeys,
-  gameplayAimbot: ISLE_SHOTS.nightEsp,
-  gameplayScope: ISLE_SHOTS.nightEsp,
-  gameplayEsp: ISLE_SHOTS.valleyEsp,
-  espRadar: ISLE_SHOTS.jungleRadar,
-  raidCorridor: ISLE_SHOTS.jungleRadar,
-  raidWarehouse: ISLE_SHOTS.combatShowcase,
-  gameplayMenu: ISLE_SHOTS.menuVisuals,
+  heroArt: PUBG_SHOTS.heroCinematic,
+  menuVisuals: PUBG_SHOTS.menuVisuals,
+  menuWorld: PUBG_SHOTS.menuWorld,
+  menuAimbot: PUBG_SHOTS.menuAimbot,
+  menuMisc: PUBG_SHOTS.menuExploits,
+  menuWeapon: PUBG_SHOTS.menuMiscKeys,
+  gameplayAimbot: PUBG_SHOTS.nightEsp,
+  gameplayScope: PUBG_SHOTS.nightEsp,
+  gameplayEsp: PUBG_SHOTS.valleyEsp,
+  espRadar: PUBG_SHOTS.jungleRadar,
+  raidCorridor: PUBG_SHOTS.jungleRadar,
+  raidWarehouse: PUBG_SHOTS.combatShowcase,
+  gameplayMenu: PUBG_SHOTS.menuVisuals,
 } as const;
 
 export const DESTINY_PRODUCT_IMAGES = TARKOV_PRODUCT_IMAGES;
@@ -144,10 +153,10 @@ export const SEO_MEDIA_LEGACY = { opsWide: SEO_MEDIA.heroOperations, raidLane: S
 export const DEFAULT_OG_IMAGE_ABSOLUTE = heroPoster;
 
 export const BLOG_FEATURE_IMAGES = [
-  ISLE_IMAGES.gameplayNightEsp,
-  ISLE_IMAGES.menuVisuals,
-  ISLE_IMAGES.gameplayTracersA,
-  ISLE_IMAGES.gameplayJungleRadar,
+  PUBG_IMAGES.gameplayNightEsp,
+  PUBG_IMAGES.menuVisuals,
+  PUBG_IMAGES.gameplayTracersA,
+  PUBG_IMAGES.gameplayJungleRadar,
 ] as const;
 
 export function blogFeatureImage(index: number): string {

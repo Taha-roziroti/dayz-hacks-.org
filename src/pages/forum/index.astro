@@ -1,8 +1,8 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
 import raw from '../../../content/pages/forum.md?raw';
-import { ISLE_SHOTS, SEO_MEDIA } from '../../config/media';
-import { breadcrumbSchema, collectionPageSchema } from '../../utils/schema';
+import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
+import { breadcrumbSchema, collectionPageSchema, itemListSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
 const path = '/forum/';
@@ -10,6 +10,13 @@ const fm = parseExactFrontmatter(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Forum', path },
+];
+
+const threadLinks = [
+  { name: 'PUBG Mobile Cheats Detected', url: '/forum/pubg-mobile-cheats-detected/' },
+  { name: 'PUBG Mobile Cheat Not Working', url: '/forum/pubg-mobile-cheat-not-working/' },
+  { name: 'PUBG Mobile Emulator Issues', url: '/forum/pubg-mobile-emulator-issues/' },
+  { name: 'Cloud DMA PUBG Mobile Questions', url: '/forum/cloud-dma-pubg-mobile-questions/' },
 ];
 ---
 
@@ -19,13 +26,14 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[ISLE_SHOTS.combatShowcase]}
+  shots={[PUBG_SHOTS.combatShowcase]}
   jsonLd={[
     collectionPageSchema({
       name: fm.title,
       description: fm.description,
       url: path,
     }),
+    itemListSchema(threadLinks),
     breadcrumbSchema(crumbs),
   ]}
 />

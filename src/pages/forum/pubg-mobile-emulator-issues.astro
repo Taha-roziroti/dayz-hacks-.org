@@ -1,0 +1,35 @@
+---
+import ExactContentPage from '../../components/ExactContentPage.astro';
+import raw from '../../../content/pages/forum/pubg-mobile-emulator-issues.md?raw';
+import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
+import { breadcrumbSchema, discussionForumPostingSchema } from '../../utils/schema';
+import { parseExactFrontmatter, parseExactArticle } from '../../lib/exactPageContent';
+
+const path = '/forum/pubg-mobile-emulator-issues/';
+const fm = parseExactFrontmatter(raw);
+const article = parseExactArticle(raw);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Forum', path: '/forum/' },
+  { name: 'Emulator issues', path },
+];
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  columns={2}
+  hideBuy={true}
+  shots={[PUBG_SHOTS.combatShowcase]}
+  jsonLd={[
+    discussionForumPostingSchema({
+      name: fm.title,
+      text: article.leadText || fm.description,
+      url: path,
+      author: 'PUBG community',
+      comments: 0,
+    }),
+    breadcrumbSchema(crumbs),
+  ]}
+/>

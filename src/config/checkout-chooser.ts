@@ -11,8 +11,8 @@ export type ChooserOption = {
 export const CHECKOUT_CHOOSER_OPTIONS: ChooserOption[] = [
   {
     id: 'tarkov',
-    title: 'The Isle ESP',
-    desc: 'Main The Isle plan (Evrima). Opens the Novaxware product checkout.',
+    title: 'PUBG Mobile cheats',
+    desc: 'Main PUBG Mobile listing. Opens the linked product checkout.',
     href: checkoutPath('tarkov'),
   },
   {

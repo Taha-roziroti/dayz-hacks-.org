@@ -7,12 +7,12 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'Isle Hack',
-    domain: 'isle-hack.com',
-    title: 'The Isle Hacks | Isle Hack',
+    name: 'PUBG Hacks',
+    domain: 'pubg-hacks.org',
+    title: 'PUBG Hacks | Product Overview & Guides',
     description:
-      'Explore The Isle hacks, product details, ESP features and guides covering Evrima, setup and Cloud DMA.',
-    brandMarkAlt: 'The Isle',
+      'Browse PUBG hacks, PUBG Mobile product features, Cloud DMA information, and guides covering compatibility and software features.',
+    brandMarkAlt: 'PUBG placeholder logo',
   },
   forum: {
     eyebrow: 'Forum',
@@ -21,8 +21,8 @@ export const en: Translations = {
     viewAll: 'Browse all forums',
   },
   nav: [
-    { href: '/the-isle-esp-cheat/', label: 'The Isle ESP' },
-    { href: '/cloud-dma-for-the-isle/', label: 'Cloud DMA' },
+    { href: '/pubg-mobile-cheats/', label: 'PUBG Mobile' },
+    { href: '/cloud-dma/', label: 'Cloud DMA' },
     { href: '/blog/', label: 'Guides' },
     { href: '/forum/', label: 'Forum' },
   ],
@@ -584,7 +584,7 @@ export const en: Translations = {
     tagline: 'Site Shell: neutral placeholder copy with production layout and checkout wiring.',
     explore: 'Explore',
     exploreLinks: [
-      { href: '/products/escape-from-tarkov-cheats/', label: 'Product Alpha', ariaLabel: 'Primary product listing' },
+      { href: '/pubg-mobile-cheats/', label: 'PUBG Mobile cheats', ariaLabel: 'Primary PUBG Mobile product listing' },
       { href: '/products/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Hardware listing' },
       { href: '/products/hwid-spoofer/', label: 'HWID Spoofer', ariaLabel: 'Utility listing' },
       { href: '/blog/', label: 'Guides', ariaLabel: 'Guides hub' },

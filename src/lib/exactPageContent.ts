@@ -9,7 +9,7 @@ type AffiliateProduct = 'tarkov' | 'cloud-dma' | 'hwid-spoofer' | 'skin-changer'
 
 function affiliateProductForSlug(slug: string): AffiliateProduct {
   const normalized = slug.trim() || '/';
-  if (normalized.includes('cloud-dma-for-the-isle') || normalized.includes('cloud-dma')) return 'cloud-dma';
+  if (normalized.includes('cloud-dma')) return 'cloud-dma';
   if (normalized.includes('hwid')) return 'hwid-spoofer';
   if (normalized.includes('skin-changer')) return 'skin-changer';
   if (normalized.includes('ugc')) return 'ugc';

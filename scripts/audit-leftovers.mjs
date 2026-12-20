@@ -20,7 +20,8 @@ const TERMS = [
   'deadlock',
   'bodycam',
   'fortnite',
-  'pubg',
+  'the isle',
+  'evrima',
   'cs2',
   'rainbow six',
   'nba 2k',
@@ -60,9 +61,11 @@ for (const dir of SCAN_DIRS) {
 
 const affiliate = fs.readFileSync(path.join(root, 'src/config/affiliate-links.mjs'), 'utf8');
 const expectedAffiliate = [
-  'https://zadeyo.com/go/HANIA?to=%2Fproducts%2Fcall-of-duty',
-  'https://zadeyo.com/go/HANIA?to=%2Fproducts%2Fcloud-dma',
-  'https://zadeyo.com/go/HANIA?to=%2Fproducts%2Fhwid-spoofer',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fpubg-mobile-novaxware',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fugc',
 ];
 for (const url of expectedAffiliate) {
   if (!affiliate.includes(url)) {
