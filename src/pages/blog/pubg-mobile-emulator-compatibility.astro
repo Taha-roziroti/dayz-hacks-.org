@@ -10,7 +10,7 @@ const fm = parseExactFrontmatter(raw);
 const published = '2026-12-20';
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Guides', path: '/blog/' },
+  { name: 'PUBG Mobile guides', path: '/blog/' },
   { name: 'Emulator compatibility', path },
 ];
 ---
@@ -28,7 +28,7 @@ const crumbs = [
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'PUBG Mobile Emulator Compatibility',
+      headline: 'PUBG Mobile emulator compatibility',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

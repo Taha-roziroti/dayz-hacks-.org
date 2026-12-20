@@ -26,6 +26,6 @@ Mobile integrity messaging and emulator enforcement can follow a different sched
 
 ## What These Changes Mean for Players
 
-Patch cycles can increase enforcement even when vendors claim updates. Review [ban risk](/blog/can-pubg-mobile-cheats-get-you-banned/) before running tools; discuss sightings in the [forum](/forum/) with primary-source links.
+Patch cycles can increase enforcement even when vendors claim updates. Review [ban risk](/blog/pubg-mobile-cheat-ban-risk/) before running tools; discuss sightings in the [forum](/forum/) with primary-source links.
 
 *Last editorial review: December 2026.*

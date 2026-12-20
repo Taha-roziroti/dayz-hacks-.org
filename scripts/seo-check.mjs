@@ -22,12 +22,11 @@ function shouldSeoCheck(urlPath) {
     urlPath.startsWith('/cloud-dma/') ||
     urlPath === '/blog/' ||
     urlPath.startsWith('/blog/what-is-pubg-mobile') ||
+    urlPath.startsWith('/blog/what-is-cloud-dma') ||
     urlPath.startsWith('/blog/pubg-mobile') ||
-    urlPath.startsWith('/blog/can-pubg-mobile') ||
-    urlPath.startsWith('/blog/pubg-anti-cheat') ||
     urlPath === '/forum/' ||
     urlPath.startsWith('/forum/pubg-mobile') ||
-    urlPath.startsWith('/forum/cloud-dma-pubg-mobile')
+    urlPath.startsWith('/forum/cloud-dma-activation')
   );
 }
 

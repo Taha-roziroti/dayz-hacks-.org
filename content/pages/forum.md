@@ -1,18 +1,27 @@
 ---
-title: "PUBG Hacks Forum | Player Questions & Discussion"
-description: "Join discussions about PUBG product details, emulator compatibility, feature questions, and Cloud DMA requirements. Browse existing threads."
+title: "PUBG Hacks Forum | Community Discussions"
+description: "Join discussions about PUBG Mobile emulator compatibility, Cloud DMA issues, product updates and third-party tool risks."
 slug: "/forum/"
 ---
 
-# PUBG Hacks Forum
+# PUBG hacks forum
 
-Evidence-based discussion for the [PUBG Mobile listing](/pubg-mobile-cheats/) and [Cloud DMA](/cloud-dma/). Read [guides](/blog/) for policy context before posting.
+User-generated discussion for the [PUBG Mobile cheats](/pubg-mobile-cheats/) listing and [Cloud DMA for PUBG Mobile](/cloud-dma/). Read [PUBG Mobile guides](/blog/) for terminology and policy context before posting. Posts here are community reports—not verified product guarantees.
 
-## Threads
+## Latest PUBG Mobile discussions
 
-- [PUBG Mobile cheat not working](/forum/pubg-mobile-cheat-not-working/)
-- [PUBG Mobile cheats detected](/forum/pubg-mobile-cheats-detected/)
-- [PUBG Mobile emulator issues](/forum/pubg-mobile-emulator-issues/)
-- [Cloud DMA PUBG Mobile questions](/forum/cloud-dma-pubg-mobile-questions/)
+- [PUBG Mobile cheats detected?](/forum/pubg-mobile-cheats-detected/)
+- [PUBG Mobile cheat not working after update](/forum/pubg-mobile-cheat-update-issues/)
+- [PUBG Mobile ESP not showing](/forum/pubg-mobile-esp-not-showing/)
 
-When discussing enforcement, link official notices and see [ban risk](/blog/can-pubg-mobile-cheats-get-you-banned/) and [anti-cheat updates](/blog/pubg-anti-cheat-updates/).
+## Emulator and compatibility questions
+
+- [PUBG Mobile cheats on phone](/forum/pubg-mobile-cheats-on-phone/)
+
+## Cloud DMA troubleshooting
+
+- [Cloud DMA activation issues](/forum/cloud-dma-activation-issues/)
+
+## Detection and account-risk discussions
+
+Link official Krafton or **PUBG MOBILE** notices when discussing enforcement. Background: [PUBG Mobile cheat ban risk](/blog/pubg-mobile-cheat-ban-risk/).

@@ -1,17 +1,17 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/blog/what-is-pubg-mobile-aimbot.md?raw';
+import raw from '../../../content/pages/blog/pubg-mobile-cheat-ban-risk.md?raw';
 import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
 import { articleSchema, breadcrumbSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
-const path = '/blog/what-is-pubg-mobile-aimbot/';
+const path = '/blog/pubg-mobile-cheat-ban-risk/';
 const fm = parseExactFrontmatter(raw);
 const published = '2026-12-20';
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Guides', path: '/blog/' },
-  { name: 'PUBG Mobile Aimbot', path },
+  { name: 'PUBG Mobile guides', path: '/blog/' },
+  { name: 'Cheat ban risk', path },
 ];
 ---
 
@@ -24,11 +24,11 @@ const crumbs = [
   articleModifiedTime={published}
   columns={2}
   hideBuy={true}
-  shots={[PUBG_SHOTS.menuAimbot]}
+  shots={[PUBG_SHOTS.heroCinematic]}
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'What Is a PUBG Mobile Aimbot?',
+      headline: 'PUBG Mobile cheat ban risk',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

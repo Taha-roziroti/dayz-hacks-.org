@@ -10,8 +10,8 @@ const fm = parseExactFrontmatter(raw);
 const published = '2026-12-20';
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Guides', path: '/blog/' },
-  { name: 'What Is PUBG Mobile ESP?', path },
+  { name: 'PUBG Mobile guides', path: '/blog/' },
+  { name: 'ESP in PUBG Mobile', path },
 ];
 ---
 
@@ -28,7 +28,7 @@ const crumbs = [
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'What Is PUBG Mobile ESP?',
+      headline: 'What is ESP in PUBG Mobile?',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

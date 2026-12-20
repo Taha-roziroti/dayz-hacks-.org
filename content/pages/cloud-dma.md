@@ -1,35 +1,104 @@
 ---
 title: "Cloud DMA for PUBG Mobile | Requirements"
-description: "Explore Cloud DMA for PUBG Mobile, including its Hyper-V environment, Windows requirements, single-PC setup, and lifetime access."
+description: "Explore Cloud DMA for PUBG Mobile, its single-PC Hyper-V setup, Windows requirements and lifetime access option."
 slug: "/cloud-dma/"
 ---
 
 # Cloud DMA for PUBG Mobile
 
-The installer provisions a Hyper-V virtual environment on a single gaming PC and completes activation through an encrypted service link. Lifetime access and system requirements are listed on this page.
+Cloud DMA is the infrastructure layer listed in this catalog. Its product listing describes a single-PC setup using a Hyper-V-based virtual environment on Windows.
 
-## Infrastructure layer
+The installer provisions the virtual environment on the gaming PC and completes activation over an encrypted service link.
 
-Cloud DMA powers the associated software stack and is required for full [PUBG Mobile](/pubg-mobile-cheats/) functionality on supported builds.
+The product is listed with lifetime access.
 
-## Hyper-V setup
+## Cloud DMA on a single Windows PC
 
-Setup provisions a virtual environment on the Windows PC. CPU virtualization (Intel VT-x or AMD-V) must be enabled in firmware.
+The Cloud DMA product uses Hyper-V to provision its virtual environment on one gaming PC.
 
-## Windows system requirements
+Its setup includes the installer, virtual environment and activation through the service link.
 
-Windows 10 and Windows 11, 64-bit. HVCI ON, Core Isolation ON, TPM ON, Secure Boot ON. Memory: 8 GB minimum, 16 GB recommended. Stable broadband for activation and service connectivity.
+The product page also provides a Cloud DMA walkthrough and setup video for the product.
 
-## Hyper-V and hardware settings
+## Cloud DMA features
 
-Firmware virtualization and Hyper-V role enablement are required during guided setup. Windows Pro, Enterprise, or Education is recommended per the product notes.
+The product listing identifies the following feature labels:
 
-## Cloud DMA access
+- DMA
+- Kernel bypass
+- Zero
+- Compatible
+- Permanent
+- Automatic
+- Priority
+- Single
 
-Lifetime access is listed at $50, with Walkthrough and Setup video options on the product page.
+These are the feature terms displayed on the supplier Cloud DMA product page.
 
-## How Cloud DMA relates to PUBG Mobile
+## Windows and system requirements
 
-For feature categories on the mobile listing, see the linked product page. Questions belong in the [Cloud DMA discussion thread](/forum/cloud-dma-pubg-mobile-questions/).
+The Cloud DMA listing specifies Windows 10 and Windows 11, 64-bit.
 
-[View Cloud DMA product details](AFFILIATE_LINK_PLACEHOLDER)
+Its published system requirements include:
+
+- HVCI enabled
+- Core Isolation enabled
+- TPM enabled
+- Secure Boot enabled
+- CPU virtualization enabled in firmware, using Intel VT-x or AMD-V
+- Hyper-V role enabled during setup
+- Minimum 8 GB system RAM, with 16 GB recommended
+- Stable broadband internet for activation and service connectivity
+
+Windows Pro, Enterprise and Education are the editions recommended on the product page for the Hyper-V setup.
+
+## Cloud DMA setup components
+
+The published Cloud DMA setup lists GREENWARD, Static Server and AWS as required components.
+
+The product page identifies these as separate purchases. It also identifies Static Server and AWS as two distinct products.
+
+These names are part of the setup information published alongside the Cloud DMA product.
+
+## Cloud DMA lifetime access
+
+The product offers one access option.
+
+### Lifetime
+
+- Access period: Unlimited
+- Price: $50
+
+The lifetime option is displayed on the supplier Cloud DMA product page.
+
+## Cloud DMA questions
+
+### What is Cloud DMA?
+
+Cloud DMA is the infrastructure layer listed in this catalog. The product provisions a Hyper-V-based virtual environment on a Windows gaming PC.
+
+### How does activation work?
+
+The installer provisions the virtual environment on the PC, then completes activation through an encrypted service link.
+
+### Which operating systems are listed?
+
+The published requirements specify Windows 10 and Windows 11, 64-bit.
+
+### How much system memory is specified?
+
+The product listing specifies a minimum of 8 GB RAM and recommends 16 GB.
+
+### What access duration is available?
+
+The product page lists Lifetime access with unlimited access.
+
+### What is the listed price?
+
+The Lifetime option is listed at $50.
+
+## View Cloud DMA
+
+See the Cloud DMA product details, setup information and lifetime access option on the supplier storefront.
+
+**View Cloud DMA:** AFFILIATE_LINK_PLACEHOLDER

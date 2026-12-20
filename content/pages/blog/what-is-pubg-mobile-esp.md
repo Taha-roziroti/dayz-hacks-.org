@@ -1,25 +1,25 @@
 ---
-title: "What Is PUBG Mobile ESP? Explained"
-description: "Learn what PUBG Mobile ESP refers to, including player and item overlays, how feature terms differ, and what to check in a product description."
+title: "What Is ESP in PUBG Mobile? Explained"
+description: "Learn what ESP means in gaming and how the supplied PUBG MOBILE product describes its player, item and vehicle display features."
 slug: "/blog/what-is-pubg-mobile-esp/"
 ---
 
-# What Is PUBG Mobile ESP?
+# What is ESP in PUBG Mobile?
 
-ESP means on-screen overlays for players, loot, or vehicles in third-party **PUBG Mobile** listings—not an official in-game menu term.
+In third-party **PUBG MOBILE** listings, ESP (extra sensory perception) usually means on-screen overlays for players, loot, or vehicles—vendor terminology, not an official in-game menu label.
 
-## What ESP Means in PUBG Mobile
+## What ESP means in gaming
 
-Vendors use ESP for information drawn above the game view. Match toggle names to merchant screenshots before assuming labels mirror in-game settings.
+ESP features draw information above the game view (boxes, lines, labels, or icons). Behavior depends on how the supplier implements modules for emulator clients.
 
-## Player ESP and Item ESP Explained
+## Player ESP versus item and vehicle displays
 
-**Player ESP** often covers boxes, skeletons, names, health, or distance on enemies. **Item ESP** may flag weapons, crates, or vehicles with distance or rarity filters.
+The [Novaxware listing](/pubg-mobile-cheats/) groups **Player** features (including Player ESP), **Item** features, and **Vehicle** features separately. Toggle names on the supplier portal may not mirror in-game settings—match screenshots there before assuming labels.
 
-## Common ESP Feature Terminology
+## ESP terminology in the supplied product description
 
-Snaplines, glow, chams, and radar-style dots describe different render styles. Radar modules may be separate from world ESP even when marketing groups them together.
+Related marketing terms elsewhere may mention snaplines, distance readouts, or filters. This site lists only categories confirmed on the supplier page: Player, Item, Vehicle, plus other modules such as Aimbot and Magic on the product page.
 
-## Understanding Product Feature Descriptions
+## Third-party software and account risks
 
-Compare feature blocks with [Cloud DMA](/cloud-dma/) when the listing marks infrastructure as mandatory. If copy conflicts with emulator notes, use the [compatibility guide](/blog/pubg-mobile-emulator-compatibility/) or [forum](/forum/).
+ESP modules are still unauthorized third-party tools under **PUBG MOBILE** rules. Read [PUBG Mobile cheat ban risk](/blog/pubg-mobile-cheat-ban-risk/). Display issues: [PUBG Mobile ESP not showing](/forum/pubg-mobile-esp-not-showing/).

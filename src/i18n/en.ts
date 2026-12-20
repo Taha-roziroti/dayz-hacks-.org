@@ -9,9 +9,9 @@ export const en: Translations = {
   site: {
     name: 'PUBG Hacks',
     domain: 'pubg-hacks.org',
-    title: 'PUBG Hacks | Product Overview & Guides',
+    title: 'PUBG Hacks | Mobile Emulator Product Catalog',
     description:
-      'Browse PUBG hacks, PUBG Mobile product features, Cloud DMA information, and guides covering compatibility and software features.',
+      'Explore PUBG hacks for PUBG MOBILE emulator play. Review listed features, compatibility requirements and account-risk information before choosing.',
     brandMarkAlt: 'PUBG placeholder logo',
   },
   forum: {

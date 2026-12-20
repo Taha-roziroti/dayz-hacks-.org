@@ -20,7 +20,7 @@ Neutral placeholder paragraph for a PUBG-related topic.
 
 ## Summary
 
-See the [primary PUBG product](/pubg-esp-cheat/) for the main listing.
+See the [Novaxware PUBG MOBILE product page](/pubg-mobile-cheats/) for the main listing.
 
 ## Image alt-text suggestions
 

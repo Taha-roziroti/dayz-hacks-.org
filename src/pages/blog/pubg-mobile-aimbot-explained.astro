@@ -1,17 +1,17 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/blog/can-pubg-mobile-cheats-get-you-banned.md?raw';
+import raw from '../../../content/pages/blog/pubg-mobile-aimbot-explained.md?raw';
 import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
 import { articleSchema, breadcrumbSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
-const path = '/blog/can-pubg-mobile-cheats-get-you-banned/';
+const path = '/blog/pubg-mobile-aimbot-explained/';
 const fm = parseExactFrontmatter(raw);
 const published = '2026-12-20';
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Guides', path: '/blog/' },
-  { name: 'Ban risk', path },
+  { name: 'PUBG Mobile guides', path: '/blog/' },
+  { name: 'Aimbot explained', path },
 ];
 ---
 
@@ -24,11 +24,11 @@ const crumbs = [
   articleModifiedTime={published}
   columns={2}
   hideBuy={true}
-  shots={[PUBG_SHOTS.heroCinematic]}
+  shots={[PUBG_SHOTS.menuAimbot]}
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'Can PUBG Mobile Cheats Get You Banned?',
+      headline: 'PUBG Mobile aimbot explained',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

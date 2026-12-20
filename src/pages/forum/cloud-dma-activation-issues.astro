@@ -1,17 +1,17 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/forum/pubg-mobile-cheat-not-working.md?raw';
+import raw from '../../../content/pages/forum/cloud-dma-activation-issues.md?raw';
 import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
 import { breadcrumbSchema, discussionForumPostingSchema } from '../../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../../lib/exactPageContent';
 
-const path = '/forum/pubg-mobile-cheat-not-working/';
+const path = '/forum/cloud-dma-activation-issues/';
 const fm = parseExactFrontmatter(raw);
 const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Forum', path: '/forum/' },
-  { name: 'Cheat not working', path },
+  { name: 'PUBG hacks forum', path: '/forum/' },
+  { name: 'Cloud DMA activation', path },
 ];
 ---
 
@@ -21,7 +21,7 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[PUBG_SHOTS.menuVisuals]}
+  shots={[PUBG_SHOTS.menuMiscCloud]}
   jsonLd={[
     discussionForumPostingSchema({
       name: fm.title,

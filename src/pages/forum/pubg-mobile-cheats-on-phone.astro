@@ -1,17 +1,17 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/forum/pubg-mobile-emulator-issues.md?raw';
+import raw from '../../../content/pages/forum/pubg-mobile-cheats-on-phone.md?raw';
 import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
 import { breadcrumbSchema, discussionForumPostingSchema } from '../../utils/schema';
 import { parseExactFrontmatter, parseExactArticle } from '../../lib/exactPageContent';
 
-const path = '/forum/pubg-mobile-emulator-issues/';
+const path = '/forum/pubg-mobile-cheats-on-phone/';
 const fm = parseExactFrontmatter(raw);
 const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Forum', path: '/forum/' },
-  { name: 'Emulator issues', path },
+  { name: 'PUBG hacks forum', path: '/forum/' },
+  { name: 'Cheats on phone', path },
 ];
 ---
 
@@ -21,7 +21,7 @@ const crumbs = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[PUBG_SHOTS.combatShowcase]}
+  shots={[PUBG_SHOTS.heroCinematic]}
   jsonLd={[
     discussionForumPostingSchema({
       name: fm.title,

@@ -10,8 +10,8 @@ const fm = parseExactFrontmatter(raw);
 const article = parseExactArticle(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Forum', path: '/forum/' },
-  { name: 'Cheats detected', path },
+  { name: 'PUBG hacks forum', path: '/forum/' },
+  { name: 'Cheats detected?', path },
 ];
 ---
 
@@ -24,7 +24,7 @@ const crumbs = [
   shots={[PUBG_SHOTS.heroCinematic]}
   jsonLd={[
     discussionForumPostingSchema({
-      name: fm.title,
+      name: 'PUBG Mobile cheats detected?',
       text: article.leadText || fm.description,
       url: path,
       author: 'PUBG community',

@@ -1,17 +1,17 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
 import raw from '../../../content/pages/blog/what-is-cloud-dma.md?raw';
-import { SEO_MEDIA, TARKOV_PRODUCT_IMAGES } from '../../config/media';
+import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
 import { articleSchema, breadcrumbSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
 const path = '/blog/what-is-cloud-dma/';
 const fm = parseExactFrontmatter(raw);
-const published = '2026-12-17';
+const published = '2026-12-20';
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Blog', path: '/blog/' },
-  { name: 'Remote hardware path', path },
+  { name: 'PUBG Mobile guides', path: '/blog/' },
+  { name: 'What is Cloud DMA?', path },
 ];
 ---
 
@@ -24,15 +24,11 @@ const crumbs = [
   articleModifiedTime={published}
   columns={2}
   hideBuy={true}
-  shots={[
-    { src: TARKOV_PRODUCT_IMAGES.heroArt.src, alt: TARKOV_PRODUCT_IMAGES.heroArt.alt },
-    { src: TARKOV_PRODUCT_IMAGES.menuVisuals.src, alt: TARKOV_PRODUCT_IMAGES.menuVisuals.alt },
-    { src: TARKOV_PRODUCT_IMAGES.menuWorld.src, alt: TARKOV_PRODUCT_IMAGES.menuWorld.alt },
-  ]}
+  shots={[PUBG_SHOTS.menuMiscCloud, PUBG_SHOTS.menuVisuals]}
   jsonLd={[
     articleSchema({
       name: fm.title,
-      headline: 'Remote hardware path',
+      headline: 'What is Cloud DMA?',
       description: fm.description,
       url: path,
       image: SEO_MEDIA.heroPoster,

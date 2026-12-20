@@ -64,7 +64,7 @@ export const ROUTES = {
   cloudDmaRequirements: '/cloud-dma/',
   setup: PRODUCT_BASE,
   review: '/blog/',
-  banPolicy: '/blog/can-pubg-mobile-cheats-get-you-banned/',
+  banPolicy: '/blog/pubg-mobile-cheat-ban-risk/',
   blog: '/blog/',
   blogs: '/blog/',
   reviews: '/blog/',

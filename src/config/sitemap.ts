@@ -23,7 +23,12 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     path.startsWith('/best-bodycam-cheats/') ||
     path.startsWith('/destiny-2-') ||
     path === '/products/skin-changer-cheats/' ||
-    path === '/products/game-accounts/'
+    path === '/products/game-accounts/' ||
+    path.startsWith('/forum/threads/') ||
+    path.startsWith('/products/call-of-duty-cheats/') ||
+    path === '/products/hwid-spoofer/' ||
+    path === '/about/' ||
+    path === '/faq/'
   ) {
     return undefined;
   }

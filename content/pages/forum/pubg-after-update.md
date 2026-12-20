@@ -10,7 +10,7 @@ Placeholder PUBG community thread starter.
 
 ## First reply
 
-Placeholder reply with a link to [Cloud DMA for PUBG](/cloud-dma-for-pubg/).
+Placeholder reply with a link to [Cloud DMA product page](/cloud-dma/).
 
 
 ## Image alt-text suggestions
