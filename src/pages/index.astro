@@ -1,13 +1,36 @@
 ---
 import ExactContentPage from '../components/ExactContentPage.astro';
 import raw from '../../content/pages/index.md?raw';
-import { PUBG_SHOTS, SEO_MEDIA } from '../config/media';
-import { breadcrumbSchema, collectionPageSchema, organizationSchema, websiteSchema } from '../utils/schema';
+import { DAYZ_SHOTS, SEO_MEDIA } from '../config/media';
+import {
+  breadcrumbSchema,
+  faqPageSchema,
+  productSchema,
+  webPageSchema,
+} from '../utils/schema';
 import { parseExactFrontmatter } from '../lib/exactPageContent';
 
 const fm = parseExactFrontmatter(raw);
-
+const path = '/';
 const crumbs = [{ name: 'Home', path: '/' }];
+
+const homeFaqs = [
+  {
+    num: '01',
+    q: 'Is Cloud DMA required?',
+    a: 'The vendor listing states Cloud DMA is required for full functionality. It is a separate product with its own prerequisites.',
+  },
+  {
+    num: '02',
+    q: 'Can the software be guaranteed undetected?',
+    a: 'No. We do not promise undetected, ban-proof or guaranteed protection. Third-party tools carry account risk with BattlEye on DayZ.',
+  },
+  {
+    num: '03',
+    q: 'Where can I read setup prerequisites?',
+    a: 'Start with the DayZ cheat setup guide before changing system settings.',
+  },
+];
 ---
 
 <ExactContentPage
@@ -15,14 +38,27 @@ const crumbs = [{ name: 'Home', path: '/' }];
   crumbs={crumbs}
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
-  chooseCheckout={true}
-  secondaryCta={{ href: '/pubg-mobile-cheats/', label: 'PUBG Mobile cheats' }}
-  buyAriaLabel="Choose a PUBG Mobile product to buy"
-  shots={[PUBG_SHOTS.heroCinematic, PUBG_SHOTS.menuVisuals, PUBG_SHOTS.menuMiscCloud]}
+  secondaryCta={{ href: '/cloud-dma/', label: 'Cloud DMA requirements' }}
+  buyAriaLabel="View DayZ Hacks product options"
+  buyLabel="View DayZ Hacks"
+  shots={[
+    DAYZ_SHOTS.heroCinematic,
+    DAYZ_SHOTS.uiVisuals,
+    DAYZ_SHOTS.gameplayTrainLoot,
+    DAYZ_SHOTS.uiAimbot,
+    DAYZ_SHOTS.gameplayCabinEsp,
+  ]}
   jsonLd={[
-    websiteSchema(),
-    organizationSchema(),
-    collectionPageSchema({ name: fm.title, description: fm.description, url: '/' }),
+    webPageSchema({ name: fm.title, description: fm.description, url: path }),
+    productSchema({
+      name: 'DayZ hacks',
+      description: fm.description,
+      url: path,
+      offerPagePath: path,
+      image: SEO_MEDIA.heroPoster,
+      sku: 'dayz-hacks',
+    }),
+    faqPageSchema(homeFaqs),
     breadcrumbSchema(crumbs),
   ]}
 />

@@ -1,27 +1,37 @@
 ---
-title: "PUBG Hacks Forum | Community Discussions"
-description: "Join discussions about PUBG Mobile emulator compatibility, Cloud DMA issues, product updates and third-party tool risks."
+title: "DayZ Cheat Forum | Questions & Community Help"
+description: "Join DayZ cheat discussions covering setup questions, ESP troubleshooting, compatibility and product updates. Explore community topics."
 slug: "/forum/"
 ---
 
-# PUBG hacks forum
+# DayZ Cheat Forum
 
-User-generated discussion for the [PUBG Mobile cheats](/pubg-mobile-cheats/) listing and [Cloud DMA for PUBG Mobile](/cloud-dma/). Read [PUBG Mobile guides](/blog/) for terminology and policy context before posting. Posts here are community reports—not verified product guarantees.
+This forum area is for **real questions and troubleshooting**. Share only non-sensitive details—never post passwords, license keys or account credentials.
 
-## Latest PUBG Mobile discussions
+## Setup and Installation Questions
 
-- [PUBG Mobile cheats detected?](/forum/pubg-mobile-cheats-detected/)
-- [PUBG Mobile cheat not working after update](/forum/pubg-mobile-cheat-update-issues/)
-- [PUBG Mobile ESP not showing](/forum/pubg-mobile-esp-not-showing/)
+- [DayZ Cheat Setup Help](/forum/dayz-cheat-setup-help/) — Windows and loader issues.
 
-## Emulator and compatibility questions
+## ESP and Aimbot Troubleshooting
 
-- [PUBG Mobile cheats on phone](/forum/pubg-mobile-cheats-on-phone/)
+- [DayZ ESP Not Working?](/forum/dayz-esp-not-working/) — display and configuration problems.
+- [DayZ Aimbot Not Working?](/forum/dayz-aimbot-not-working/) — FOV and target selection topics.
 
-## Cloud DMA troubleshooting
+## Windows and Cloud DMA Compatibility
 
-- [Cloud DMA activation issues](/forum/cloud-dma-activation-issues/)
+- [DayZ Cheat Compatibility](/forum/dayz-cheat-compatibility/) — Hyper-V, RAM and security features.
 
-## Detection and account-risk discussions
+## Product Updates and Reports
 
-Link official Krafton or **PUBG MOBILE** notices when discussing enforcement. Background: [PUBG Mobile cheat ban risk](/blog/pubg-mobile-cheat-ban-risk/).
+- [DayZ Cheat Update Reports](/forum/dayz-cheat-update-reports/) — patch-related community notes.
+
+## Detection and Ban Discussions
+
+- [DayZ Cheat Detection Reports](/forum/dayz-cheat-detection-reports/) — user experiences, not guarantees.
+
+Read verified requirements on the [DayZ hacks product page](/) and [DayZ cheat guides](/blog/) before posting.
+
+## Image alt-text suggestions
+
+1. DayZ cheat forum discussion categories
+2. DayZ troubleshooting community interface

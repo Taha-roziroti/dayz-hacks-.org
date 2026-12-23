@@ -1,63 +1,35 @@
 ---
-title: "PUBG Mobile Guides & Explainers | Blog"
-description: "Browse PUBG Mobile guides covering emulator compatibility, Cloud DMA, ESP, aimbot terminology and account risks."
+title: "DayZ Cheat Guides | ESP, Loot & Setup"
+description: "Read DayZ cheat guides covering ESP, loot displays, setup requirements, feature differences and BattlEye risk. Browse the latest articles."
 slug: "/blog/"
 ---
 
-# PUBG Mobile guides
+# DayZ cheat guides
 
-PUBG Mobile guides on pubg-hack.org cover the terminology, requirements and product details associated with PUBG MOBILE software.
+Use these articles for **informational** explanations of ESP, loot displays, setup prerequisites, feature comparisons and BattlEye risk. They complement—but do not replace—the [DayZ hacks product page](/).
 
-The articles are organized by subject. You can read about emulator compatibility, understand the Cloud DMA product, or look up individual feature terms from the Novaxware listing.
+## DayZ ESP Guides
 
-## Emulator and compatibility
+- [What Is DayZ ESP?](/blog/what-is-dayz-esp/) — player and world overlays in plain language.
+- [DayZ Loot ESP Guide](/blog/dayz-loot-esp-guide/) — item quality and hover-only options.
 
-### PUBG Mobile emulator compatibility
+## DayZ Cheat Setup and Requirements
 
-A guide to the emulator terminology and Windows requirements published for the Novaxware PUBG MOBILE product.
+- [DayZ Cheat Setup Guide](/blog/dayz-cheat-setup-guide/) — Windows, Hyper-V and Cloud DMA checklist.
 
-[Read the PUBG Mobile emulator compatibility guide](/blog/pubg-mobile-emulator-compatibility/).
+## Understanding DayZ Cheat Features
 
-## Cloud DMA explained
+- [DayZ ESP vs Aimbot](/blog/dayz-esp-vs-aimbot/) — how visual and aim modules differ.
+- [DayZ ESP vs Radar](/blog/dayz-esp-vs-radar/) — overlays versus radar-style displays.
 
-### What is Cloud DMA?
+## DayZ Compatibility and BattlEye Information
 
-An explanation of the Cloud DMA product, its Hyper-V-based virtual environment and the setup information published on the supplier product page.
+- [DayZ BattlEye Ban Risk](/blog/dayz-battleye-ban-risk/) — policy links and limitation of vendor claims.
 
-[Read what Cloud DMA means](/blog/what-is-cloud-dma/).
+Discuss open questions in the [DayZ discussion forum](/forum/). Cloud DMA prerequisites live on the [Cloud DMA details](/cloud-dma/) page.
 
-## PUBG Mobile features
+## Image alt-text suggestions
 
-### What is ESP in PUBG Mobile?
-
-A guide to ESP terminology and the Player ESP, Item and Vehicle feature names in the Novaxware listing.
-
-[Read the PUBG Mobile ESP guide](/blog/what-is-pubg-mobile-esp/).
-
-### PUBG Mobile aimbot explained
-
-An explanation of aimbot terminology and the Aimbot feature named on the Novaxware PUBG MOBILE product page.
-
-[Read the PUBG Mobile aimbot guide](/blog/pubg-mobile-aimbot-explained/).
-
-## Account and third-party software information
-
-### PUBG Mobile cheat ban risk
-
-A guide covering PUBG MOBILE's published information about unauthorized software and account penalties.
-
-[Read the PUBG Mobile account-risk guide](/blog/pubg-mobile-cheat-ban-risk/).
-
-## PC and mobile platforms
-
-### PUBG Mobile on PC vs mobile
-
-An article about PUBG MOBILE on Windows emulators and the mobile platform, with attention to the platform details listed by the supplied product.
-
-[Read the PUBG Mobile PC versus mobile guide](/blog/pubg-mobile-on-pc-vs-mobile/).
-
-## Product pages
-
-For the actual product specifications, visit the [Novaxware PUBG MOBILE product page](/pubg-mobile-cheats/).
-
-For its infrastructure details and access information, visit the [Cloud DMA product page](/cloud-dma/).
+1. DayZ ESP guide featured image
+2. DayZ cheat setup guide thumbnail
+3. DayZ feature comparison illustration

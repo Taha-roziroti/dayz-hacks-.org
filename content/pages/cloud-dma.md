@@ -1,104 +1,60 @@
 ---
-title: "Cloud DMA for PUBG Mobile | Requirements"
-description: "Explore Cloud DMA for PUBG Mobile, its single-PC Hyper-V setup, Windows requirements and lifetime access option."
+title: "Cloud DMA for DayZ | Hyper-V Setup"
+description: "Explore Cloud DMA for DayZ, including its single-PC Hyper-V environment, Windows settings and system requirements."
 slug: "/cloud-dma/"
 ---
 
-# Cloud DMA for PUBG Mobile
+# Cloud DMA for DayZ
 
-Cloud DMA is the infrastructure layer listed in this catalog. Its product listing describes a single-PC setup using a Hyper-V-based virtual environment on Windows.
+Cloud DMA for DayZ is the infrastructure layer listed for the DayZ product. It runs through a Hyper-V-based virtual environment on one Windows PC, with activation handled through an encrypted service link.
 
-The installer provisions the virtual environment on the gaming PC and completes activation over an encrypted service link.
+The setup uses CPU virtualization and Windows features associated with Hyper-V. The Cloud DMA product information also lists the system settings and memory requirements for the environment.
 
-The product is listed with lifetime access.
+## How Cloud DMA works
 
-## Cloud DMA on a single Windows PC
+The Cloud DMA setup provisions a Hyper-V-based virtual environment on the same PC used for gaming. Activation is completed through an encrypted service link.
 
-The Cloud DMA product uses Hyper-V to provision its virtual environment on one gaming PC.
+The product is described as a single-PC setup. The system uses the computer's CPU virtualization support to run the Hyper-V environment.
 
-Its setup includes the installer, virtual environment and activation through the service link.
+## Windows and virtualization settings
 
-The product page also provides a Cloud DMA walkthrough and setup video for the product.
+The listed operating systems are Windows 10 and Windows 11, both 64-bit.
 
-## Cloud DMA features
+The setup information includes these Windows and firmware settings:
 
-The product listing identifies the following feature labels:
+- HVCI enabled.
+- Core Isolation enabled.
+- TPM enabled.
+- Secure Boot enabled.
+- Intel VT-x or AMD-V virtualization enabled in firmware.
+- Hyper-V role available during the guided setup.
 
-- DMA
-- Kernel bypass
-- Zero
-- Compatible
-- Permanent
-- Automatic
-- Priority
-- Single
+Windows Pro, Enterprise and Education are the editions recommended in the product's setup information for the Hyper-V role. The installer notes provide the edition-specific setup guidance.
 
-These are the feature terms displayed on the supplier Cloud DMA product page.
+## Cloud DMA memory and connection requirements
 
-## Windows and system requirements
+The Cloud DMA listing gives a minimum system memory requirement of 8 GB, with 16 GB recommended.
 
-The Cloud DMA listing specifies Windows 10 and Windows 11, 64-bit.
+A stable broadband connection is specified for activation and ongoing service connectivity. These details are part of the Cloud DMA system requirements.
 
-Its published system requirements include:
+## Components used with Cloud DMA
 
-- HVCI enabled
-- Core Isolation enabled
-- TPM enabled
-- Secure Boot enabled
-- CPU virtualization enabled in firmware, using Intel VT-x or AMD-V
-- Hyper-V role enabled during setup
-- Minimum 8 GB system RAM, with 16 GB recommended
-- Stable broadband internet for activation and service connectivity
+The full setup references GREENWARD, Static Server and AWS alongside Cloud DMA.
 
-Windows Pro, Enterprise and Education are the editions recommended on the product page for the Hyper-V setup.
+These names are part of the product's setup information. Static Server and AWS are listed as distinct components in that information.
 
-## Cloud DMA setup components
+## Cloud DMA and DayZ
 
-The published Cloud DMA setup lists GREENWARD, Static Server and AWS as required components.
+The DayZ product page identifies Cloud DMA as part of the setup for full functionality on supported builds.
 
-The product page identifies these as separate purchases. It also identifies Static Server and AWS as two distinct products.
+The [DayZ feature page](/) covers the ESP, aimbot, item and world settings. The [HWID spoofer page](/hwid-spoofer/) contains the listed DayZ BattlEye compatibility details.
 
-These names are part of the setup information published alongside the Cloud DMA product.
+For the Windows setup checklist, read [the DayZ setup guide](/blog/dayz-cheat-setup-guide/).
 
-## Cloud DMA lifetime access
+[View Cloud DMA Details](AFFILIATE_LINK_PLACEHOLDER)
 
-The product offers one access option.
-
-### Lifetime
-
-- Access period: Unlimited
-- Price: $50
-
-The lifetime option is displayed on the supplier Cloud DMA product page.
-
-## Cloud DMA questions
-
-### What is Cloud DMA?
-
-Cloud DMA is the infrastructure layer listed in this catalog. The product provisions a Hyper-V-based virtual environment on a Windows gaming PC.
-
-### How does activation work?
-
-The installer provisions the virtual environment on the PC, then completes activation through an encrypted service link.
-
-### Which operating systems are listed?
-
-The published requirements specify Windows 10 and Windows 11, 64-bit.
-
-### How much system memory is specified?
-
-The product listing specifies a minimum of 8 GB RAM and recommends 16 GB.
-
-### What access duration is available?
-
-The product page lists Lifetime access with unlimited access.
-
-### What is the listed price?
-
-The Lifetime option is listed at $50.
-
-## View Cloud DMA
-
-See the Cloud DMA product details, setup information and lifetime access option on the supplier storefront.
-
-**View Cloud DMA:** AFFILIATE_LINK_PLACEHOLDER
+<!-- IMAGE ALT TEXT SUGGESTIONS
+- Cloud DMA product interface showing the Hyper-V setup
+- Windows virtualization settings for a Hyper-V environment
+- Cloud DMA setup requirements shown in the product interface
+-->

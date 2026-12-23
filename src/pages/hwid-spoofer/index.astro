@@ -1,0 +1,36 @@
+---
+import ExactContentPage from '../../components/ExactContentPage.astro';
+import raw from '../../../content/pages/hwid-spoofer.md?raw';
+import { DAYZ_SHOTS, SEO_MEDIA } from '../../config/media';
+import { breadcrumbSchema, productSchema, webPageSchema } from '../../utils/schema';
+import { parseExactFrontmatter } from '../../lib/exactPageContent';
+
+const path = '/hwid-spoofer/';
+const fm = parseExactFrontmatter(raw);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'HWID spoofer for DayZ', path },
+];
+---
+
+<ExactContentPage
+  raw={raw}
+  crumbs={crumbs}
+  ogImage={SEO_MEDIA.heroPoster}
+  columns={2}
+  secondaryCta={{ href: '/cloud-dma/', label: 'Cloud DMA requirements' }}
+  buyAriaLabel="Buy HWID spoofer listing"
+  shots={[DAYZ_SHOTS.gameplayD5]}
+  jsonLd={[
+    webPageSchema({ name: fm.title, description: fm.description, url: path }),
+    productSchema({
+      name: 'HWID spoofer for DayZ',
+      description: fm.description,
+      url: path,
+      offerPagePath: path,
+      image: SEO_MEDIA.heroPoster,
+      sku: 'hwid-spoofer',
+    }),
+    breadcrumbSchema(crumbs),
+  ]}
+/>

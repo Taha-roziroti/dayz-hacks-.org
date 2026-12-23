@@ -1,60 +1,85 @@
 ---
-title: "PUBG Hacks | PUBG Mobile Products"
-description: "Explore PUBG hacks for PUBG MOBILE emulator play. Review product features, access options and Cloud DMA details."
+title: "DayZ Hacks | ESP, Aimbot & Features"
+description: "Explore DayZ hacks with player ESP, item ESP, aimbot controls and world features. See the available options and product details."
 slug: "/"
 ---
 
-# PUBG hacks
+# Dayz Hacks
 
-PUBG hacks on pubg-hack.org focus on PUBG MOBILE software from the linked supplier storefront. The catalog features the Novaxware PUBG MOBILE product, with Player ESP, Aimbot, Magic, Item, Vehicle, Speed and No Recoil listed among its features.
+Dayz Hacks brings the listed DayZ ESP, aimbot and world features together in one product. You can view player information, display item details, adjust aim settings and choose which world elements appear on screen.
 
-The product page also covers emulator support, Windows requirements and available access durations. You can review those details on the [PUBG Mobile cheats product page](/pubg-mobile-cheats/).
+The feature menu covers player ESP, infected ESP, animal ESP, vehicle ESP and item ESP. Aimbot settings include field of view, aim distance and bone selection. You can also save and load your configuration.
 
-## PUBG Mobile cheats
+## DayZ hacks features
 
-The Novaxware product is listed for PUBG MOBILE. Its feature list includes several named modules covering player information, aiming, items, vehicles and movement.
+The DayZ feature list is organized by what each option displays or controls. That makes it easier to find the settings you're looking for.
 
-The available product details include:
+### Aimbot options
 
-- Player ESP
-- Aimbot
-- Magic
-- Item
-- Vehicle
-- Speed
-- No Recoil
-- Emulator support
+The aimbot section has a toggle, customizable FOV and an aim-distance setting. You can choose which target types to ignore, with separate options for players, infected and animals.
 
-The product listing also specifies Cloud DMA as part of its setup.
+Bone selection includes Nearest, Head, Neck and Pelvis. The FOV display has Solid and Gradient styles. You can also choose a Solid or Gradient line to the target.
 
-Use the Novaxware PUBG MOBILE product details page linked above to see the listed features and access options.
+### Player ESP
 
-## Cloud DMA for PUBG Mobile
+Player ESP displays information about other players through configurable visual elements. The available options include:
 
-Cloud DMA is a separate product on the supplier catalog. Its product description covers a Hyper-V-based virtual environment running on a single Windows PC.
+- Corner boxes and standard boxes.
+- Solid and Gradient filled boxes.
+- Head dot and skeleton display.
+- Health bar.
+- Player name and distance.
+- Inventory and item in hands.
+- Traces.
+- Friends option.
+- Maximum distance setting.
 
-The Cloud DMA listing includes lifetime access and setup information covering Windows, virtualization, system memory and internet connectivity.
+You can choose the player information and visual elements shown in the ESP menu.
 
-You can find its product details on the [Cloud DMA product page](/cloud-dma/).
+### Infected, animals and world ESP
 
-## PUBG Mobile guides
+The product menu has a separate Infected ESP section. World ESP includes Animal ESP, vehicle locations and Helicrash markers.
 
-The blog covers the terminology and product details associated with PUBG MOBILE software.
+Animal health can appear as text or a bar. These settings sit alongside the player and item display options, so each feature has its own place in the menu.
 
-Topics include emulator compatibility, Cloud DMA, ESP, aimbot terminology and account-risk information. Each guide focuses on its own subject, with product links where the relevant details are available.
+### Item ESP
 
-Visit the [PUBG Mobile guides section](/blog/) to browse the articles.
+Item ESP includes an item-quality display. You can choose between text and bar styles for the quality indicator.
 
-## PUBG hacks community
+The menu also includes Battle Mode and an option to show item information only when hovering. Those controls let you choose how item details appear.
 
-The forum gives PUBG MOBILE players a place to discuss product questions and share relevant reports.
+### Miscellaneous settings
 
-The discussion areas cover detection reports, product updates, Cloud DMA activation, ESP display questions and phone compatibility.
+The miscellaneous menu includes No Clip, Always Day, local position, third-person unlock, No grass and crosshair options.
 
-Visit the [PUBG hacks forum](/forum/) to see the discussion categories.
+Each setting has its own entry in the product menu.
 
-## Explore the PUBG MOBILE product
+## DayZ hack configuration
 
-The Novaxware listing provides the feature information, system requirements and access options for the PUBG MOBILE product.
+The configuration menu includes an FPS limit and menu language settings for English and Chinese.
 
-**View PUBG Mobile cheats:** AFFILIATE_LINK_PLACEHOLDER
+You can save a configuration and load it again through the same menu. That gives you a way to keep the settings you've selected.
+
+## Windows and system setup
+
+The DayZ product listing supports Windows 10 and Windows 11. Its listed system setup includes HVCI, Core Isolation, TPM and Secure Boot enabled.
+
+The product listing also specifies Cloud DMA for full functionality on supported builds. The [Cloud DMA setup page](/cloud-dma/) covers the related Windows and virtualization details.
+
+## Browse the DayZ features
+
+The product pages cover the related setup components:
+
+- [See the DayZ HWID spoofer](/hwid-spoofer/)
+- [Read about the Cloud DMA setup](/cloud-dma/)
+- [Check the setup guide](/blog/dayz-cheat-setup-guide/)
+
+[View DayZ Hacks](AFFILIATE_LINK_PLACEHOLDER)
+
+<!-- IMAGE ALT TEXT SUGGESTIONS
+- DayZ gameplay with player ESP boxes and distance labels visible
+- DayZ aimbot settings showing FOV and bone selection
+- DayZ item ESP with item-quality display
+- DayZ world ESP menu showing animal and vehicle options
+- DayZ feature menu showing player ESP configuration
+-->

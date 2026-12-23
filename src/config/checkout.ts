@@ -5,11 +5,11 @@ export const CHECKOUT = CHECKOUT_URLS;
 export type CheckoutProduct = keyof typeof CHECKOUT;
 
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  tarkov: 'pubg-mobile-cheats',
-  destiny: 'pubg-mobile-cheats',
-  fragpunk: 'pubg-mobile-cheats',
-  bodycam: 'pubg-mobile-cheats',
-  'call-of-duty': 'pubg-mobile-cheats',
+  tarkov: 'dayz',
+  destiny: 'dayz',
+  fragpunk: 'dayz',
+  bodycam: 'dayz',
+  'call-of-duty': 'dayz',
   'cloud-dma': 'cloud-dma',
   'hwid-spoofer': 'hwid-spoofer',
   'skin-changer': 'skin-changer',

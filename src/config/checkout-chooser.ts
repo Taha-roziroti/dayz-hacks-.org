@@ -11,32 +11,32 @@ export type ChooserOption = {
 export const CHECKOUT_CHOOSER_OPTIONS: ChooserOption[] = [
   {
     id: 'tarkov',
-    title: 'PUBG Mobile cheats',
-    desc: 'Main PUBG Mobile listing. Opens the linked product checkout.',
+    title: 'DayZ Hacks',
+    desc: 'Main DayZ product listing with ESP, aimbot and world features.',
     href: checkoutPath('tarkov'),
-  },
-  {
-    id: 'hwid-spoofer',
-    title: 'HWID Spoofer',
-    desc: 'Hardware spoofer listing. Opens that product checkout.',
-    href: checkoutPath('hwid-spoofer'),
   },
   {
     id: 'cloud-dma',
     title: 'Cloud DMA',
-    desc: 'Cloud DMA infrastructure license. Opens Cloud DMA checkout.',
+    desc: 'Hyper-V Cloud DMA setup listed for DayZ.',
     href: checkoutPath('cloud-dma'),
   },
   {
-    id: 'ugc',
-    title: 'UGC',
-    desc: 'UGC product listing. Opens UGC checkout.',
-    href: checkoutPath('ugc'),
+    id: 'hwid-spoofer',
+    title: 'HWID Spoofer',
+    desc: 'Hardware spoofer with listed DayZ BattlEye compatibility.',
+    href: checkoutPath('hwid-spoofer'),
   },
   {
     id: 'skin-changer',
     title: 'Skin Changer',
-    desc: 'Skin changer listing. Opens skin changer checkout.',
+    desc: 'Skin changer product listing.',
     href: checkoutPath('skin-changer'),
+  },
+  {
+    id: 'ugc',
+    title: 'UGC',
+    desc: 'UGC product listing.',
+    href: checkoutPath('ugc'),
   },
 ];

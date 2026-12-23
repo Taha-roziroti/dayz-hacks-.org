@@ -72,7 +72,7 @@ export const ROUTES = {
   products: PRODUCT_BASE,
   productsStorefront: PRODUCT_BASE,
   productsUtilities: PRODUCT_BASE,
-  hwid: '/products/hwid-spoofer/',
+  hwid: '/hwid-spoofer/',
   faq: '/faq/',
   terms: '/terms/',
   about: '/about/',

@@ -1,48 +1,48 @@
 ---
-title: "Game accounts | PUBG placeholder"
+title: "Game accounts | DayZ placeholder"
 description: "Placeholder accounts listing."
 slug: "/products/game-accounts/"
 ---
 
 # Game accounts (placeholder)
 
-Placeholder copy for **Game accounts** on PUBG. Replace this markdown and gallery images before launch.
+Placeholder accounts catalog entry. Replace with approved DayZ account policy copy if needed.
 
 ## Feature group A
 
-- Placeholder control one
-- Placeholder control two
-- Placeholder control three
-- Placeholder control four
+- Game accounts: placeholder player overlay controls
+- Game accounts: placeholder loot and container highlights
+- Game accounts: placeholder distance and name tags
+- Game accounts: placeholder team and threat filters
 
 ## Feature group B
 
-- Placeholder toggle one
-- Placeholder toggle two
-- Placeholder toggle three
+- Game accounts: placeholder aim-assist toggles
+- Game accounts: placeholder world ESP options
+- Game accounts: placeholder misc module slots
 
 ## Access plans
 
 **Monthly**
 
 - Period: 30 days
-- Price: $PLACEHOLDER
+- Price: $PLACEHOLDER (Game accounts)
 
 **Lifetime**
 
 - Period: Unlimited
-- Price: $PLACEHOLDER
+- Price: $PLACEHOLDER (Game accounts)
 
 ## Questions
 
-**Is this final copy?**
+**Is this final copy for Game accounts?**
 
-No. Text, pricing, and screenshots are placeholders for PUBG content.
+No. Text, pricing, and screenshots for **Game accounts** are placeholders until DayZ launch copy replaces this page.
 
 ## Image alt-text suggestions
 
-1. PUBG placeholder screenshot — hero frame (replace before launch).
-2. PUBG placeholder screenshot — settings panel (replace before launch).
-3. PUBG placeholder screenshot — gameplay overlay (replace before launch).
+1. Game accounts — DayZ placeholder hero frame (replace before launch).
+2. Game accounts — DayZ placeholder settings panel (replace before launch).
+3. Game accounts — DayZ placeholder gameplay overlay (replace before launch).
 
-[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)
+[Continue to checkout — game accounts utility](AFFILIATE_LINK_PLACEHOLDER)

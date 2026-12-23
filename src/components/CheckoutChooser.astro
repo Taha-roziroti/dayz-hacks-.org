@@ -54,6 +54,7 @@ import { CHECKOUT_CHOOSER_OPTIONS } from '../config/checkout-chooser';
 
   function shouldOpenChooser(el) {
     if (!(el instanceof Element) || isInsideChooser(el)) return false;
+    if (el.closest('[data-checkout-choose]')) return true;
     if (el.matches('[data-checkout-choose]')) return true;
     if (el.matches('[data-checkout-buy]')) return true;
     if (el instanceof HTMLAnchorElement) {
@@ -91,6 +92,13 @@ import { CHECKOUT_CHOOSER_OPTIONS } from '../config/checkout-chooser';
         prefetch.rel = 'prefetch';
         prefetch.href = href;
         document.head.appendChild(prefetch);
+      });
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        const href = link.getAttribute('href');
+        if (!href || href === '#') return;
+        dialog.close();
+        window.location.assign(href);
       });
     });
   }

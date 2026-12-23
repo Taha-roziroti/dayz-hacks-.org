@@ -22,6 +22,8 @@ export const CHECKOUT_PATH_REDIRECTS = new Map([
   ['/go/the-isle-esp-cheat/', CHECKOUT_URLS.tarkov],
   ['/go/pubg-esp-cheat', CHECKOUT_URLS.tarkov],
   ['/go/pubg-esp-cheat/', CHECKOUT_URLS.tarkov],
+  ['/go/dayz', CHECKOUT_URLS.tarkov],
+  ['/go/dayz/', CHECKOUT_URLS.tarkov],
   ['/go/pubg-mobile-cheats', CHECKOUT_URLS.tarkov],
   ['/go/pubg-mobile-cheats/', CHECKOUT_URLS.tarkov],
   ['/go/destiny', CHECKOUT_URLS.tarkov],

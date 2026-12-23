@@ -48,7 +48,6 @@ renderer.link = ({ href, title, text }: Tokens.Link): string => {
   let rel = '';
   let target = '';
   if (isAffiliate) {
-    // Same-tab /go/ hop — seamless 302, no new tab flash.
     rel = ` rel="${AFFILIATE_REL}"`;
   } else if (isExternal) {
     rel = ' rel="noopener noreferrer"';
@@ -86,6 +85,11 @@ export function articleMarkdownOnly(raw: string): string {
 /** Extract suggested image alts from the supplied markdown (not shown on-page). */
 export function extractImageAltSuggestions(raw: string): string[] {
   const body = stripFrontmatter(raw);
+  const commentBlock = body.match(/<!--\s*IMAGE ALT TEXT SUGGESTIONS\s*([\s\S]*?)-->/i);
+  if (commentBlock) {
+    const bullets = [...(commentBlock[1] ?? '').matchAll(/^-\s+(.+)$/gm)].map((m) => m[1]!.trim());
+    if (bullets.length) return bullets;
+  }
   const imageAltBlock = body.match(/IMAGE ALT TEXT:\s*\n([\s\S]*?)(?=\n#{1,3}\s|$)/i);
   if (imageAltBlock) {
     const bullets = [...(imageAltBlock[1] ?? '').matchAll(/^-\s+(.+)$/gm)].map((m) => m[1]!.trim());

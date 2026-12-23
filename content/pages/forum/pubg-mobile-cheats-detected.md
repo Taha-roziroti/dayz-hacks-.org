@@ -1,25 +1,19 @@
 ---
-title: "PUBG Mobile Cheat Detection Discussion"
-description: "Discuss player reports, update changes and questions about PUBG Mobile third-party tool detection. No claim can guarantee an undetected build."
+title: "DayZ cheats detected? | Placeholder"
+description: "Placeholder DayZ forum: DayZ cheats detected? (placeholder)."
 slug: "/forum/pubg-mobile-cheats-detected/"
 ---
 
-# PUBG Mobile cheats detected?
+# DayZ cheats detected? (placeholder)
 
-Community thread for dated reports about detection messages, restrictions, or security notices related to the [PUBG Mobile cheats](/pubg-mobile-cheats/) listing. Posts are user experiences—not proof of product status.
+Placeholder thread starter about detection concerns on DayZ.
 
-## Current player questions
+## First reply
 
-Ask about patch timing, emulator channel, region, and whether [Cloud DMA](/cloud-dma/) steps were completed. Include game and product version strings when known.
+Placeholder reply linking to the [Cloud DMA hub](/cloud-dma/) for setup context.
 
-## Reports after recent game updates
 
-Note the update date and what changed (login ban, in-match kick, warning banner). Compare with supplier portal announcements when available.
+## Image alt-text suggestions
 
-## Differences between individual experiences
-
-Detection outcomes can vary by account history, platform, and timing. Do not treat one report as a universal guarantee of safety or risk.
-
-## Share a useful and detailed report
-
-Include emulator brand, Windows build, error text, and redacted screenshots. Link official Krafton or **PUBG MOBILE** URLs when citing policy. Background: [PUBG Mobile cheat ban risk](/blog/pubg-mobile-cheat-ban-risk/). Hub: [PUBG hacks forum](/forum/).
+1. DayZ cheats detected? (placeholder) — forum placeholder visual
+2. DayZ cheats detected? (placeholder) — forum placeholder thumbnail

@@ -1,7 +1,7 @@
 /**
- * PUBG product imagery under /images/pubg/.
+ * DayZ product imagery under /images/dayz/.
  */
-const pubg = '/images/pubg';
+const pubg = '/images/dayz';
 
 const heroBanner = `${pubg}/hero-banner.webp`;
 const heroPoster = `${pubg}/hero-banner-960.webp`;
@@ -10,77 +10,127 @@ function shot(name: string, alt: string) {
   return { src: `${pubg}/${name}.webp`, alt } as const;
 }
 
+export const DAYZ_SHOTS = {
+  heroCinematic: shot(
+    'hero-banner',
+    'Black-and-white DayZ landscape with survivor overlooking a field and the DayZ logo.',
+  ),
+  uiVisuals: shot(
+    'menu-visuals',
+    'DayZ hacks product interface — Visuals tab with player, world and loot ESP controls.',
+  ),
+  uiAimbot: shot('menu-aimbot', 'DayZ aimbot configuration interface with FOV, bones and filter options.'),
+  uiMiscCloud: shot(
+    'menu-misc-cloud',
+    'DayZ cheat configuration menu — Misc tab with Cloud DMA and AWS connection status.',
+  ),
+  gameplayD5: shot('gameplay-d5', 'DayZ gameplay scene used to illustrate HWID and system compatibility context.'),
+  gameplayTacticalHill: shot(
+    'gameplay-tactical-hill',
+    'DayZ tactical third-person view toward a rural building without cheat overlays.',
+  ),
+  gameplayTrainLoot: shot(
+    'gameplay-train-loot',
+    'DayZ loot ESP example at a train yard with item and player labels.',
+  ),
+  gameplayCabinEsp: shot(
+    'gameplay-cabin-esp',
+    'DayZ player ESP with skeleton, box and inventory readout inside a cabin.',
+  ),
+  gameplayForestScope: shot(
+    'gameplay-forest-scope',
+    'DayZ scoped view through forest with ESP distance tags on distant players.',
+  ),
+  gameplayBuildingWire: shot(
+    'gameplay-building-wire',
+    'DayZ player ESP wireframe boxes around survivors near a stone building.',
+  ),
+  gameplayCompoundEsp: shot(
+    'gameplay-compound-esp',
+    'DayZ compound area with red and green player ESP boxes through trees.',
+  ),
+  gameplayFieldTags: shot('gameplay-field-tags', 'DayZ open field with ESP name tags and loot highlights.'),
+  gameplayVillageLoot: shot(
+    'gameplay-village-loot',
+    'DayZ village loot ESP showing clothing and item icons between houses.',
+  ),
+  gameplayIngameMenu: shot(
+    'gameplay-ingame-menu',
+    'In-game DayZ mod menu with ESP, aimbot and loot category toggles.',
+  ),
+  gameplayRailyardSkeleton: shot(
+    'gameplay-railyard-skeleton',
+    'DayZ railyard ESP with skeleton overlay and weapon labels on targets.',
+  ),
+  gameplayRailCarEsp: shot(
+    'gameplay-rail-car-esp',
+    'DayZ rail car ESP highlighting a player skeleton behind wooden panels.',
+  ),
+  /** Legacy shot ids (same assets). */
+  menuVisuals: shot(
+    'menu-visuals',
+    'DayZ hacks product interface — Visuals tab with player, world and loot ESP controls.',
+  ),
+  menuAimbot: shot('menu-aimbot', 'DayZ aimbot configuration interface with FOV, bones and filter options.'),
+  menuMiscCloud: shot(
+    'menu-misc-cloud',
+    'DayZ cheat configuration menu — Misc tab with Cloud DMA and AWS connection status.',
+  ),
+  menuWorld: shot(
+    'gameplay-village-loot',
+    'DayZ village loot ESP showing clothing and item icons between houses.',
+  ),
+  menuExploits: shot(
+    'menu-misc-cloud',
+    'DayZ cheat configuration menu — Misc tab with Cloud DMA and AWS connection status.',
+  ),
+  menuMiscKeys: shot('gameplay-d5', 'DayZ gameplay scene used to illustrate HWID and system compatibility context.'),
+  combatShowcase: shot(
+    'gameplay-building-wire',
+    'DayZ player ESP wireframe boxes around survivors near a stone building.',
+  ),
+  entityOverlay: shot(
+    'gameplay-cabin-esp',
+    'DayZ player ESP with skeleton, box and inventory readout inside a cabin.',
+  ),
+  jungleRadar: shot(
+    'gameplay-compound-esp',
+    'DayZ compound area with red and green player ESP boxes through trees.',
+  ),
+  valleyEsp: shot('gameplay-field-tags', 'DayZ open field with ESP name tags and loot highlights.'),
+  nightEsp: shot(
+    'gameplay-forest-scope',
+    'DayZ scoped view through forest with ESP distance tags on distant players.',
+  ),
+  tracersA: shot('gameplay-train-loot', 'DayZ loot ESP example at a train yard with item and player labels.'),
+  tracersB: shot(
+    'gameplay-rail-car-esp',
+    'DayZ rail car ESP highlighting a player skeleton behind wooden panels.',
+  ),
+} as const;
+
+/** @deprecated Import DAYZ_SHOTS — kept for existing page imports. */
+export const PUBG_SHOTS = DAYZ_SHOTS;
+
 export const PUBG_IMAGES = {
   heroBanner,
   menuVisuals: `${pubg}/menu-visuals.webp`,
   menuAimbot: `${pubg}/menu-aimbot.webp`,
-  menuExploits: `${pubg}/menu-exploits.webp`,
+  menuExploits: `${pubg}/menu-misc-cloud.webp`,
   menuMiscCloud: `${pubg}/menu-misc-cloud.webp`,
-  menuWorld: `${pubg}/menu-world.webp`,
-  menuMiscKeys: `${pubg}/menu-misc-keys.webp`,
-  gameplayTracersA: `${pubg}/gameplay-tracers-a.webp`,
-  gameplayTracersB: `${pubg}/gameplay-tracers-b.webp`,
-  gameplayNightEsp: `${pubg}/gameplay-night-esp.webp`,
-  gameplayEntityOverlay: `${pubg}/gameplay-entity-overlay.webp`,
-  gameplayJungleRadar: `${pubg}/gameplay-jungle-radar.webp`,
-  gameplayValleyEsp: `${pubg}/gameplay-valley-esp.webp`,
-  gameplayCombatShowcase: `${pubg}/gameplay-combat-showcase.webp`,
+  menuWorld: `${pubg}/gameplay-village-loot.webp`,
+  menuMiscKeys: `${pubg}/gameplay-d5.webp`,
+  gameplayTracersA: `${pubg}/gameplay-train-loot.webp`,
+  gameplayTracersB: `${pubg}/gameplay-rail-car-esp.webp`,
+  gameplayNightEsp: `${pubg}/gameplay-forest-scope.webp`,
+  gameplayEntityOverlay: `${pubg}/gameplay-cabin-esp.webp`,
+  gameplayJungleRadar: `${pubg}/gameplay-compound-esp.webp`,
+  gameplayValleyEsp: `${pubg}/gameplay-field-tags.webp`,
+  gameplayCombatShowcase: `${pubg}/gameplay-building-wire.webp`,
 } as const;
 
-export const PUBG_SHOTS = {
-  heroCinematic: shot(
-    'hero-banner',
-    'PUBG Mobile gameplay showcase with ESP overlays on players and loot.',
-  ),
-  menuVisuals: shot(
-    'menu-visuals',
-    'PUBG Mobile product interface showing Visuals tab with Player ESP, radar, and World loot settings.',
-  ),
-  menuAimbot: shot(
-    'menu-aimbot',
-    'PUBG Mobile product interface showing Aimbot tab with aim settings.',
-  ),
-  menuExploits: shot(
-    'menu-exploits',
-    'PUBG Mobile product interface showing Misc tab with speed, Magic, and Windows security requirements.',
-  ),
-  menuMiscCloud: shot(
-    'menu-misc-cloud',
-    'PUBG Mobile product Misc panel listing HVCI, Core Isolation, TPM, and Secure Boot requirements.',
-  ),
-  menuWorld: shot(
-    'menu-world',
-    'PUBG Mobile Visuals menu showing World loot ESP, vehicles, and loot distance slider.',
-  ),
-  menuMiscKeys: shot('menu-misc-keys', 'PUBG Mobile product interface showing configuration controls.'),
-  tracersA: shot(
-    'gameplay-tracers-a',
-    'PUBG Mobile gameplay with player ESP boxes and distance labels.',
-  ),
-  tracersB: shot(
-    'gameplay-tracers-b',
-    'PUBG Mobile gameplay showcasing ESP lines toward distant targets.',
-  ),
-  nightEsp: shot('gameplay-night-esp', 'PUBG Mobile match view with ESP overlays on players.'),
-  entityOverlay: shot(
-    'gameplay-entity-overlay',
-    'PUBG Mobile gameplay highlight showing player and item ESP overlays.',
-  ),
-  jungleRadar: shot(
-    'gameplay-jungle-radar',
-    'PUBG Mobile product interface showing 2D radar and Blue Zone radar options.',
-  ),
-  valleyEsp: shot('gameplay-valley-esp', 'PUBG Mobile open terrain view with ESP markers.'),
-  combatShowcase: shot(
-    'gameplay-combat-showcase',
-    'PUBG Mobile gameplay showcase demonstrating listed cheat features in match.',
-  ),
-} as const;
-
-/** @deprecated Use PUBG_SHOTS — kept for existing page imports. */
 export const ISLE_IMAGES = PUBG_IMAGES;
-/** @deprecated Use PUBG_SHOTS */
-export const ISLE_SHOTS = PUBG_SHOTS;
+export const ISLE_SHOTS = DAYZ_SHOTS;
 
 export const TARKOV_IMAGES = {
   heroRaid: heroBanner,
@@ -119,19 +169,19 @@ export const SEO_MEDIA = {
 } as const;
 
 export const TARKOV_PRODUCT_IMAGES = {
-  heroArt: PUBG_SHOTS.heroCinematic,
-  menuVisuals: PUBG_SHOTS.menuVisuals,
-  menuWorld: PUBG_SHOTS.menuWorld,
-  menuAimbot: PUBG_SHOTS.menuAimbot,
-  menuMisc: PUBG_SHOTS.menuExploits,
-  menuWeapon: PUBG_SHOTS.menuMiscKeys,
-  gameplayAimbot: PUBG_SHOTS.nightEsp,
-  gameplayScope: PUBG_SHOTS.nightEsp,
-  gameplayEsp: PUBG_SHOTS.valleyEsp,
-  espRadar: PUBG_SHOTS.jungleRadar,
-  raidCorridor: PUBG_SHOTS.jungleRadar,
-  raidWarehouse: PUBG_SHOTS.combatShowcase,
-  gameplayMenu: PUBG_SHOTS.menuVisuals,
+  heroArt: DAYZ_SHOTS.heroCinematic,
+  menuVisuals: DAYZ_SHOTS.uiVisuals,
+  menuWorld: DAYZ_SHOTS.gameplayVillageLoot,
+  menuAimbot: DAYZ_SHOTS.uiAimbot,
+  menuMisc: DAYZ_SHOTS.uiMiscCloud,
+  menuWeapon: DAYZ_SHOTS.gameplayD5,
+  gameplayAimbot: DAYZ_SHOTS.gameplayForestScope,
+  gameplayScope: DAYZ_SHOTS.gameplayForestScope,
+  gameplayEsp: DAYZ_SHOTS.gameplayFieldTags,
+  espRadar: DAYZ_SHOTS.gameplayCompoundEsp,
+  raidCorridor: DAYZ_SHOTS.gameplayCompoundEsp,
+  raidWarehouse: DAYZ_SHOTS.gameplayBuildingWire,
+  gameplayMenu: DAYZ_SHOTS.uiVisuals,
 } as const;
 
 export const DESTINY_PRODUCT_IMAGES = TARKOV_PRODUCT_IMAGES;

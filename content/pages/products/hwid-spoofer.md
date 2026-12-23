@@ -1,48 +1,48 @@
 ---
-title: "HWID spoofer | PUBG placeholder"
+title: "HWID spoofer | DayZ placeholder"
 description: "Placeholder HWID spoofer page."
 slug: "/products/hwid-spoofer/"
 ---
 
 # HWID spoofer (placeholder)
 
-Placeholder copy for **HWID spoofer** on PUBG. Replace this markdown and gallery images before launch.
+Utility placeholder page — not DayZ-specific gameplay copy. Replace before listing a real spoofer offer.
 
 ## Feature group A
 
-- Placeholder control one
-- Placeholder control two
-- Placeholder control three
-- Placeholder control four
+- HWID spoofer: placeholder player overlay controls
+- HWID spoofer: placeholder loot and container highlights
+- HWID spoofer: placeholder distance and name tags
+- HWID spoofer: placeholder team and threat filters
 
 ## Feature group B
 
-- Placeholder toggle one
-- Placeholder toggle two
-- Placeholder toggle three
+- HWID spoofer: placeholder aim-assist toggles
+- HWID spoofer: placeholder world ESP options
+- HWID spoofer: placeholder misc module slots
 
 ## Access plans
 
 **Monthly**
 
 - Period: 30 days
-- Price: $PLACEHOLDER
+- Price: $PLACEHOLDER (HWID spoofer)
 
 **Lifetime**
 
 - Period: Unlimited
-- Price: $PLACEHOLDER
+- Price: $PLACEHOLDER (HWID spoofer)
 
 ## Questions
 
-**Is this final copy?**
+**Is this final copy for HWID spoofer?**
 
-No. Text, pricing, and screenshots are placeholders for PUBG content.
+No. Text, pricing, and screenshots for **HWID spoofer** are placeholders until DayZ launch copy replaces this page.
 
 ## Image alt-text suggestions
 
-1. PUBG placeholder screenshot — hero frame (replace before launch).
-2. PUBG placeholder screenshot — settings panel (replace before launch).
-3. PUBG placeholder screenshot — gameplay overlay (replace before launch).
+1. HWID spoofer — DayZ placeholder hero frame (replace before launch).
+2. HWID spoofer — DayZ placeholder settings panel (replace before launch).
+3. HWID spoofer — DayZ placeholder gameplay overlay (replace before launch).
 
-[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)
+[Continue to checkout — HWID spoofer utility](AFFILIATE_LINK_PLACEHOLDER)

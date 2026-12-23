@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
 import raw from '../../../content/pages/forum.md?raw';
-import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
+import { DAYZ_SHOTS, SEO_MEDIA } from '../../config/media';
 import { breadcrumbSchema, collectionPageSchema, itemListSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
@@ -9,15 +9,16 @@ const path = '/forum/';
 const fm = parseExactFrontmatter(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'PUBG hacks forum', path },
+  { name: 'DayZ cheat forum', path },
 ];
 
-const threadLinks = [
-  { name: 'PUBG Mobile cheats detected?', url: '/forum/pubg-mobile-cheats-detected/' },
-  { name: 'PUBG Mobile cheat not working after update', url: '/forum/pubg-mobile-cheat-update-issues/' },
-  { name: 'PUBG Mobile ESP not showing', url: '/forum/pubg-mobile-esp-not-showing/' },
-  { name: 'PUBG Mobile cheats on phone', url: '/forum/pubg-mobile-cheats-on-phone/' },
-  { name: 'Cloud DMA activation issues', url: '/forum/cloud-dma-activation-issues/' },
+const threads = [
+  { name: 'DayZ Cheat Setup Help', url: '/forum/dayz-cheat-setup-help/' },
+  { name: 'DayZ ESP Not Working?', url: '/forum/dayz-esp-not-working/' },
+  { name: 'DayZ Aimbot Not Working?', url: '/forum/dayz-aimbot-not-working/' },
+  { name: 'DayZ Cheat Compatibility', url: '/forum/dayz-cheat-compatibility/' },
+  { name: 'DayZ Cheat Update Reports', url: '/forum/dayz-cheat-update-reports/' },
+  { name: 'DayZ Cheat Detection Reports', url: '/forum/dayz-cheat-detection-reports/' },
 ];
 ---
 
@@ -27,14 +28,10 @@ const threadLinks = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[PUBG_SHOTS.combatShowcase]}
+  shots={[DAYZ_SHOTS.gameplayFieldTags, DAYZ_SHOTS.gameplayIngameMenu]}
   jsonLd={[
-    collectionPageSchema({
-      name: fm.title,
-      description: fm.description,
-      url: path,
-    }),
-    itemListSchema(threadLinks),
+    collectionPageSchema({ name: fm.title, description: fm.description, url: path }),
+    itemListSchema(threads),
     breadcrumbSchema(crumbs),
   ]}
 />

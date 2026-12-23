@@ -1,48 +1,48 @@
 ---
-title: "Cloud DMA | PUBG placeholder"
-description: "Placeholder Cloud DMA product page."
+title: "Cloud DMA | DayZ placeholder (products path)"
+description: "Placeholder Cloud DMA product page under /products/."
 slug: "/products/cloud-dma/"
 ---
 
 # Cloud DMA (placeholder)
 
-Placeholder copy for **Cloud DMA** on PUBG. Replace this markdown and gallery images before launch.
+Orphan products-path placeholder. Live Cloud DMA content is on the canonical cloud-dma route.
 
 ## Feature group A
 
-- Placeholder control one
-- Placeholder control two
-- Placeholder control three
-- Placeholder control four
+- Cloud DMA: placeholder player overlay controls
+- Cloud DMA: placeholder loot and container highlights
+- Cloud DMA: placeholder distance and name tags
+- Cloud DMA: placeholder team and threat filters
 
 ## Feature group B
 
-- Placeholder toggle one
-- Placeholder toggle two
-- Placeholder toggle three
+- Cloud DMA: placeholder aim-assist toggles
+- Cloud DMA: placeholder world ESP options
+- Cloud DMA: placeholder misc module slots
 
 ## Access plans
 
 **Monthly**
 
 - Period: 30 days
-- Price: $PLACEHOLDER
+- Price: $PLACEHOLDER (Cloud DMA)
 
 **Lifetime**
 
 - Period: Unlimited
-- Price: $PLACEHOLDER
+- Price: $PLACEHOLDER (Cloud DMA)
 
 ## Questions
 
-**Is this final copy?**
+**Is this final copy for Cloud DMA?**
 
-No. Text, pricing, and screenshots are placeholders for PUBG content.
+No. Text, pricing, and screenshots for **Cloud DMA** are placeholders until DayZ launch copy replaces this page.
 
 ## Image alt-text suggestions
 
-1. PUBG placeholder screenshot — hero frame (replace before launch).
-2. PUBG placeholder screenshot — settings panel (replace before launch).
-3. PUBG placeholder screenshot — gameplay overlay (replace before launch).
+1. Cloud DMA — DayZ placeholder hero frame (replace before launch).
+2. Cloud DMA — DayZ placeholder settings panel (replace before launch).
+3. Cloud DMA — DayZ placeholder gameplay overlay (replace before launch).
 
-[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)
+[Continue to checkout — Cloud DMA products path](AFFILIATE_LINK_PLACEHOLDER)

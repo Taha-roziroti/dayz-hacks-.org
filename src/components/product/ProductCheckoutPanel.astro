@@ -64,7 +64,7 @@ const spooferCheckout = checkoutForSlug('hwid-spoofer');
               <span class="truncate">Cloud DMA product page</span>
               <Icon name="arrowRight" size={17} />
             </Button>
-            <Button as="a" href={spooferCheckout} rel={AFFILIATE_REL} variant="outline" size="sm" class="w-full justify-between rounded-xl">
+            <Button as="button" type="button" data-checkout-choose data-plan="chooser" variant="outline" size="sm" class="w-full justify-between rounded-xl">
               <span class="truncate">Buy identity utility</span>
               <Icon name="compareCloudBackup" size={17} />
             </Button>

@@ -61,11 +61,11 @@ for (const dir of SCAN_DIRS) {
 
 const affiliate = fs.readFileSync(path.join(root, 'src/config/affiliate-links.mjs'), 'utf8');
 const expectedAffiliate = [
-  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fpubg-mobile-novaxware',
-  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
-  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
-  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer',
-  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fugc',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fdayz&sf=zadeyo',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
+  'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fugc&sf=zadeyo',
 ];
 for (const url of expectedAffiliate) {
   if (!affiliate.includes(url)) {

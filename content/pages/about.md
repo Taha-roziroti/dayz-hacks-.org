@@ -1,30 +1,30 @@
 ---
-title: "About | PUBG Hacks placeholder"
-description: "Placeholder about page for the PUBG site shell."
+title: "About | DayZ Hacks placeholder"
+description: "Placeholder about page for the DayZ site shell."
 slug: "/about/"
 ---
 
 # About this site
 
-Placeholder PUBG guide. Replace sections and images when final copy is ready.
+About-page shell copy for the DayZ catalog (placeholder).
 
 ## Overview
 
-Neutral placeholder paragraph for a PUBG-related topic.
+This about page holds neutral placeholder text for a DayZ hacks catalog. The layout and checkout paths match production wiring.
 
 ## Details
 
-- Placeholder point one
-- Placeholder point two
-- Placeholder point three
+- About page placeholder detail — site mission
+- About page placeholder detail — content policy
+- About page placeholder detail — support channels
 
 ## Summary
 
-See the [Novaxware PUBG MOBILE product page](/pubg-mobile-cheats/) for the main listing.
+See the [DayZ cheats hub](/pubg-mobile-cheats/) for the primary product placeholder.
 
 ## Image alt-text suggestions
 
-1. PUBG placeholder guide figure A (replace before launch).
-2. PUBG placeholder guide figure B (replace before launch).
+1. About page — DayZ placeholder banner
+2. About page — DayZ placeholder inline figure
 
-[Continue to checkout](AFFILIATE_LINK_PLACEHOLDER)
+[Continue to checkout — about page](AFFILIATE_LINK_PLACEHOLDER)

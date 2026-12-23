@@ -1,7 +1,7 @@
 ---
 import ExactContentPage from '../../components/ExactContentPage.astro';
-import raw from '../../../content/pages/blog.md?raw';
-import { PUBG_SHOTS, SEO_MEDIA } from '../../config/media';
+import raw from '../../../content/pages/blog/index.md?raw';
+import { DAYZ_SHOTS, SEO_MEDIA } from '../../config/media';
 import { breadcrumbSchema, collectionPageSchema, itemListSchema } from '../../utils/schema';
 import { parseExactFrontmatter } from '../../lib/exactPageContent';
 
@@ -9,16 +9,16 @@ const path = '/blog/';
 const fm = parseExactFrontmatter(raw);
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'PUBG Mobile guides', path },
+  { name: 'DayZ cheat guides', path },
 ];
 
 const guideLinks = [
-  { name: 'PUBG Mobile emulator compatibility', url: '/blog/pubg-mobile-emulator-compatibility/' },
-  { name: 'What is Cloud DMA?', url: '/blog/what-is-cloud-dma/' },
-  { name: 'What is ESP in PUBG Mobile?', url: '/blog/what-is-pubg-mobile-esp/' },
-  { name: 'PUBG Mobile aimbot explained', url: '/blog/pubg-mobile-aimbot-explained/' },
-  { name: 'PUBG Mobile cheat ban risk', url: '/blog/pubg-mobile-cheat-ban-risk/' },
-  { name: 'PUBG Mobile on PC vs mobile', url: '/blog/pubg-mobile-on-pc-vs-mobile/' },
+  { name: 'What Is DayZ ESP?', url: '/blog/what-is-dayz-esp/' },
+  { name: 'DayZ Loot ESP Guide', url: '/blog/dayz-loot-esp-guide/' },
+  { name: 'DayZ ESP vs Aimbot', url: '/blog/dayz-esp-vs-aimbot/' },
+  { name: 'DayZ ESP vs Radar', url: '/blog/dayz-esp-vs-radar/' },
+  { name: 'DayZ Cheat Setup Guide', url: '/blog/dayz-cheat-setup-guide/' },
+  { name: 'DayZ BattlEye Ban Risk', url: '/blog/dayz-battleye-ban-risk/' },
 ];
 ---
 
@@ -28,13 +28,9 @@ const guideLinks = [
   ogImage={SEO_MEDIA.heroPoster}
   columns={2}
   hideBuy={true}
-  shots={[PUBG_SHOTS.heroCinematic, PUBG_SHOTS.menuVisuals, PUBG_SHOTS.menuAimbot]}
+  shots={[DAYZ_SHOTS.gameplayCompoundEsp]}
   jsonLd={[
-    collectionPageSchema({
-      name: fm.title,
-      description: fm.description,
-      url: path,
-    }),
+    collectionPageSchema({ name: fm.title, description: fm.description, url: path }),
     itemListSchema(guideLinks),
     breadcrumbSchema(crumbs),
   ]}

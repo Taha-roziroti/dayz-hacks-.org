@@ -26,7 +26,7 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     path === '/products/game-accounts/' ||
     path.startsWith('/forum/threads/') ||
     path.startsWith('/products/call-of-duty-cheats/') ||
-    path === '/products/hwid-spoofer/' ||
+    path === '/pubg-mobile-cheats/' ||
     path === '/about/' ||
     path === '/faq/'
   ) {

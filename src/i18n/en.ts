@@ -7,12 +7,12 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'PUBG Hacks',
-    domain: 'pubg-hacks.org',
-    title: 'PUBG Hacks | Mobile Emulator Product Catalog',
+    name: 'DayZ Hacks',
+    domain: 'dayz-hacks.org',
+    title: 'DayZ Hacks | Placeholder product catalog',
     description:
-      'Explore PUBG hacks for PUBG MOBILE emulator play. Review listed features, compatibility requirements and account-risk information before choosing.',
-    brandMarkAlt: 'PUBG placeholder logo',
+      'Explore DayZ hacks and related utilities in this placeholder catalog. Review listed features, compatibility notes and account-risk information before choosing.',
+    brandMarkAlt: 'DayZ placeholder logo',
   },
   forum: {
     eyebrow: 'Forum',
@@ -21,7 +21,8 @@ export const en: Translations = {
     viewAll: 'Browse all forums',
   },
   nav: [
-    { href: '/pubg-mobile-cheats/', label: 'PUBG Mobile' },
+    { href: '/', label: 'DayZ hacks' },
+    { href: '/hwid-spoofer/', label: 'HWID spoofer' },
     { href: '/cloud-dma/', label: 'Cloud DMA' },
     { href: '/blog/', label: 'Guides' },
     { href: '/forum/', label: 'Forum' },
@@ -584,9 +585,9 @@ export const en: Translations = {
     tagline: 'Site Shell: neutral placeholder copy with production layout and checkout wiring.',
     explore: 'Explore',
     exploreLinks: [
-      { href: '/pubg-mobile-cheats/', label: 'PUBG Mobile cheats', ariaLabel: 'Primary PUBG Mobile product listing' },
-      { href: '/products/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Hardware listing' },
-      { href: '/products/hwid-spoofer/', label: 'HWID Spoofer', ariaLabel: 'Utility listing' },
+      { href: '/', label: 'DayZ hacks', ariaLabel: 'DayZ product landing page' },
+      { href: '/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'Cloud DMA product page' },
+      { href: '/hwid-spoofer/', label: 'HWID Spoofer', ariaLabel: 'HWID spoofer product page' },
       { href: '/blog/', label: 'Guides', ariaLabel: 'Guides hub' },
       { href: '/forum/', label: 'Forum', ariaLabel: 'Community forum' },
     ],

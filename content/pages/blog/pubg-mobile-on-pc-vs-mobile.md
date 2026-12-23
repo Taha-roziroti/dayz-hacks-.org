@@ -1,29 +1,30 @@
 ---
-title: "PUBG Mobile on PC vs Phone: Key Differences"
-description: "Compare PUBG MOBILE on an emulator with native mobile play, including platform differences and compatibility details to verify."
+title: "DayZ platform notes | Placeholder"
+description: "Placeholder DayZ article: DayZ platform notes (placeholder)."
 slug: "/blog/pubg-mobile-on-pc-vs-mobile/"
 ---
 
-# PUBG Mobile on PC vs mobile
+# DayZ platform notes (placeholder)
 
-**PUBG MOBILE** on a phone and **PUBG MOBILE** through a Windows emulator share the mobile client family but differ in hardware, controls, and update surfaces. This is separate from **PUBG: BATTLEGROUNDS** on PC.
+Article shell for **DayZ platform notes (placeholder)** (DayZ placeholder).
 
-## Playing PUBG MOBILE on a phone
+## Overview
 
-Native Android or iOS installs use touch controls and mobile storefront updates. Third-party phone tools are not described on the [Novaxware listing](/pubg-mobile-cheats/) reviewed here.
+Placeholder comparison slot for DayZ client platforms — edit when you define supported environments.
 
-## Playing PUBG MOBILE through a Windows emulator
+## Details
 
-Emulators host the mobile client on Windows with keyboard/mouse or mapped input. The catalog product is positioned for this emulator path with published Windows and security requirements.
+- DayZ platform notes (placeholder) — placeholder detail A
+- DayZ platform notes (placeholder) — placeholder detail B
+- DayZ platform notes (placeholder) — placeholder detail C
 
-## Platform and control differences
+## Summary
 
-Matchmaking pools, graphics settings, and input methods can differ between phone and emulator channels. Anti-cheat and integrity checks may treat emulator clients differently over time.
+Product listing placeholder: [DayZ cheats hub](/pubg-mobile-cheats/) (blog pubg-mobile-on-pc-vs-mobile).
 
-## Emulator compatibility questions
+## Image alt-text suggestions
 
-Whether a product works on your emulator build is supplier-specific. See [PUBG Mobile emulator compatibility](/blog/pubg-mobile-emulator-compatibility/) and ask in [PUBG Mobile cheats on phone](/forum/pubg-mobile-cheats-on-phone/).
+1. DayZ platform notes (placeholder) — DayZ placeholder figure A
+2. DayZ platform notes (placeholder) — DayZ placeholder figure B
 
-## What to verify about third-party products
-
-Confirm title (**PUBG MOBILE** vs **PUBG: BATTLEGROUNDS**), platform (emulator vs phone), [Cloud DMA](/cloud-dma/) dependencies, and account risk ([ban risk guide](/blog/pubg-mobile-cheat-ban-risk/)). Emulator compatibility and phone compatibility are not interchangeable.
+[Continue to checkout — blog pubg-mobile-on-pc-vs-mobile](AFFILIATE_LINK_PLACEHOLDER)
